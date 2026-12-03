@@ -1,0 +1,17 @@
+# Changelog
+
+## 1.1 (Dec. 3, 2026)
+
+- KenPom first. Game win chances and projected scores now come from KenPom ratings (our estimate; method in `tools/kenpom_odds.py`). Torvik is the second opinion in game details. Cover shows KenPom No. 6.
+- "Wildcat Hoops" brand in one color, bloom red.
+- Paw prints and claw marks replace most cactus art. The footer trail is paws; the legend sun has claw marks. The cover keeps its light-blue saguaros.
+- New Inside the Den section on Tradition: the WC hand sign, the Zoo always stands, tees for threes, dirt sheets, Point Guard U, Rufus the $9.41 bobcat, Wilbur and Wilma, Tempe Normal, guarding A Mountain.
+- Rumor Mill rebuilt from the Bear Down Wildcats board and On3 thread titles, each with a reality check.
+- Fan guide: Where the Fans Talk, with the free Bear Down Wildcats board, On3, GOAZCATS, Desert Swarm, podcasts, X and newsletters. Wildcat Authority now listed on On3.
+- News: Dec. 3 ESPN mock draft (Holt 3, Krivas 5, Kharchenkov 8); Nov. 30 ruling on the NCAA subpoena for AD Desireé Reed-Francois; Godfrey hearing Dec. 16.
+- Accuracy fixes: official fight song is "Fight! Wildcats! Fight!"; Bear Down Gym dedicated 1927; six honored jerseys with correct years; Territorial Cup is football; naming deal wording; ESPN+ wording; Lloyd's Lute quote in the Final Four chapter.
+- Favicons, home-screen icons and web manifest. README and changelog.
+
+## 1.0 (Dec. 3, 2026)
+
+- First edition, modeled on the LSU Hoops program: cover with Road to Kansas City and poll ride, schedule with St. John's scouting report, roster and staff cards, stats, March odds, How Arizona Plays, The Legend of Bear Down, storylines and Rumor Mill, Future Wildcats, Tradition, fan guide.

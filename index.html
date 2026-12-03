@@ -1,0 +1,1251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Arizona Hoops Gameday Program</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#0C234B">
+<meta name="apple-mobile-web-app-title" content="Wildcat Hoops">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Graduate&family=Rye&family=Big+Shoulders+Display:wght@700;800;900&family=Source+Sans+3:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>try{const t=localStorage.getItem("zona-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+/* VOICE everyday fan guide with gameday swagger, Tucson edition
+   IDEA the printed program sold on the McKale concourse, crossed with a team app: cover, game center, roster spread, stat sheet
+   PICTURE cover: a basketball setting behind the Catalinas with saguaros and a ticket stub; schedule: win-odds bars; stats: team vs opponent bars
+   COLOUR Arizona Blue #0C234B fields, Arizona Red #AB0520 accent, Sky #81D3EB highlights on navy, white pages; night is Midnight navy
+   TYPE Graduate block numerals, Big Shoulders Display headlines, Source Sans 3 text, Rye for the Bear Down legend
+   LAYOUT top tabs on desktop, bottom tab bar on phones, slim red status strip always visible */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#07142b);--ink:light-dark(#0b1a33,#eef3fa);--soft:light-dark(#4d5d75,#aebbd0);--line:light-dark(#d9e1ec,#22385c);--panel:light-dark(#f3f6fa,#0f2142);--pur:#0C234B;--purd:#081A38;--gold:#81D3EB;--red:#AB0520;--hi:light-dark(#0C234B,#81D3EB);--win:light-dark(#17663a,#8be0a8);--loss:light-dark(#AB0520,#ff9b9b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:110px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Big Shoulders Display","Source Sans 3",sans-serif;font-weight:800;line-height:1.05;letter-spacing:.005em;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,5vw,50px)}
+h2:focus{outline:none}
+h3{font-size:24px}
+p{margin:0 0 12px;max-width:68ch}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.skip{position:absolute;left:-999px;top:0;z-index:99;background:var(--red);color:#fff;padding:12px 16px;font-weight:700}
+.skip:focus{left:8px;top:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px,env(safe-area-inset-left,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.num{font-family:Graduate,"Big Shoulders Display",serif}
+header{position:sticky;top:0;z-index:20}
+.topnav{background:var(--purd);border-bottom:3px solid var(--red);position:relative;padding:0 50px}
+.topnav .wrap{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 2px;padding:0 16px}
+.brand{flex:none;font-family:Graduate,serif;color:#EF4056;font-size:18px;padding:0 12px 0 0;white-space:nowrap;text-decoration:none}
+.brand i{font-style:normal;color:inherit}
+.topnav a.t{flex:none;white-space:nowrap;color:#dfe7f3;text-decoration:none;font:800 17px "Big Shoulders Display",sans-serif;padding:13px 9px;min-height:48px;border-bottom:3px solid transparent;margin-bottom:-3px}
+.topnav a.t[aria-current=page]{color:#fff;border-bottom-color:var(--gold)}
+.strip{background:var(--red);color:#fff;font:700 15px "Source Sans 3";padding:6px max(5vw,16px)}
+.strip .wrap{display:flex;gap:6px 8px;flex-wrap:wrap;align-items:center;justify-content:center;text-align:center}
+.strip .wrap>span:nth-child(1),.strip .wrap>span:nth-child(2),.strip .wrap>span:nth-child(4){margin-right:10px}
+.strip a{font-weight:800;color:#fff}
+.form{display:inline-flex;gap:3px}
+.form i{font-style:normal;width:20px;height:20px;display:inline-grid;place-items:center;background:var(--purd);color:#fff;font:800 12px "Source Sans 3"}
+.form i.l{background:#fff;color:var(--red)}
+.bottom{display:none}
+.page{display:none}.page.on{display:block}
+.hero{background:linear-gradient(180deg,#0C234B 0%,#0C234B 62%,#1E5288 100%);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.kicker{color:var(--gold);font:800 19px "Big Shoulders Display",sans-serif}
+.hero h2{font-size:clamp(42px,6.5vw,76px);margin:6px 0 14px}
+.hero p{color:#dfe7f3;font-size:17px}
+.score{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}
+.score div{background:var(--purd);border:2px solid var(--red);padding:8px 16px;text-align:center}
+.score b{display:block;font:400 clamp(28px,4vw,40px) Graduate,serif;color:#fff}
+.score span{font:600 14px "Source Sans 3";color:#dfe7f3}
+.art svg{width:100%;height:auto;display:block}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;background:var(--red);color:#fff;font:800 18px "Big Shoulders Display",sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #fff;margin-left:8px}
+.btn.line{background:transparent;color:var(--ink);border:2px solid var(--hi)}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);padding:18px}
+.card h3{margin-bottom:8px}
+.lede{font-size:18px;color:var(--soft);margin-top:10px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0;justify-content:center}
+.chip{min-height:44px;padding:0 16px;border:2px solid var(--hi);background:transparent;color:var(--ink);font:800 17px "Big Shoulders Display",sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--pur);color:#fff;border-color:var(--pur)}
+.seg{display:flex;width:max-content;margin:16px auto 0;border:2px solid var(--hi)}
+.seg button{min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--ink);font:800 18px "Big Shoulders Display",sans-serif;cursor:pointer}
+.seg button[aria-selected=true]{background:var(--pur);color:#fff}
+.roster{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.pc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center;text-align:left;background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--pur);padding:14px;cursor:pointer;color:var(--ink);font:inherit;min-height:110px;width:100%}
+.pc:hover{border-left-color:var(--red)}
+.pc b{font:800 23px "Big Shoulders Display",sans-serif;display:block}
+.pc small{display:block;color:var(--soft);font-size:14px}
+.pc .line{display:block;font:700 14px "Source Sans 3";margin-top:4px}
+.pc .role{display:inline-block;margin-top:6px;font:700 13px "Source Sans 3";background:var(--red);color:#fff;padding:2px 8px}
+.pc.out{opacity:.8;border-left-color:var(--soft)}
+.staff{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+@media(max-width:900px){.staff{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.staff{grid-template-columns:1fr}}
+.staff.sup{max-width:1040px;margin-left:auto;margin-right:auto}
+.staff.lead{grid-template-columns:repeat(2,minmax(0,1fr));max-width:840px;margin-left:auto;margin-right:auto}
+@media(max-width:560px){.staff.lead{grid-template-columns:1fr}.staff.sup{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.staff.sup .cc{padding:12px 8px;min-height:0}.staff.sup .ct b{font-size:19px}.staff.sup .ct small:not(.cr){display:none}.staff.sup .cb{width:48px;height:48px;font-size:24px}}
+.nw{white-space:nowrap}
+.cc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center;text-align:left;background:var(--panel);border:1px solid var(--line);border-top:5px solid var(--pur);padding:14px;cursor:pointer;color:var(--ink);font:inherit;width:100%;text-decoration:none;min-height:140px}
+.cc:hover,.cc:focus-visible{border-top-color:var(--red)}
+.cc.head{border-top-color:var(--red);background:linear-gradient(160deg,#1E5288,#0C234B);color:#fff}
+.cc.head small{color:#dfe7f3}.cc.head em{color:var(--gold)}.cc.head .cr{color:var(--gold)}
+.cc.support{border-top-color:#1E5288}
+.cc.lead{border-top-color:var(--red)}
+.staff.sup .cc{grid-template-columns:1fr;text-align:center;justify-items:center;align-content:start}
+.cb{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--pur);color:#fff;font:400 20px Graduate,serif;border:3px solid var(--red);flex:none}
+.cc.support .cb,.cc.lead .cb,.cb.support,.cb.lead{background:var(--panel);font-family:inherit;font-size:28px}
+.cb.big{width:64px;height:64px;font-size:22px}
+.ct b{font:800 23px "Big Shoulders Display",sans-serif;display:block}
+.ct small{display:block;color:var(--soft);font-size:14px}
+.ct .cr{font-weight:700;color:var(--hi);text-transform:uppercase;letter-spacing:.04em;font-size:12px}
+.ct em{display:block;font-style:normal;font-weight:700;font-size:13px;color:var(--hi);margin-top:6px}
+.cbig{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0}.cbig.n2{grid-template-columns:repeat(2,minmax(0,1fr))}.cbig.n3{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:600px){.cbig,.cbig.n3{grid-template-columns:repeat(2,minmax(0,1fr))}.cbig.n3>div:last-child{grid-column:1/-1}}
+.cbig div{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--red);padding:10px;text-align:center}
+.cbig b{display:block;font:400 26px Graduate,serif;color:var(--hi)}
+.cbig span{font-size:13px;color:var(--soft)}
+.crec td,.crec th{vertical-align:top}
+.crec td.num{white-space:nowrap;font-weight:700}
+@media(max-width:600px){.crec thead{display:none}.crec{table-layout:fixed;width:100%}.crec tr{display:grid;grid-template-columns:minmax(0,1fr) auto auto;column-gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}.crec th,.crec td{border:0!important;padding:2px 4px!important;background:none!important}.crec td:last-child{grid-column:1/-1;color:var(--soft);font-size:14px;white-space:normal!important;text-align:left!important;min-width:0}.crec td:last-child:empty{display:none}}
+.cpath{list-style:none;padding:0;margin:8px 0;border-left:3px solid var(--red)}
+.cpath li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;padding:5px 0 5px 12px;position:relative}
+.cpath li::before{content:"";position:absolute;left:-7px;top:11px;width:11px;height:11px;border-radius:50%;background:var(--pur);border:2px solid var(--red)}
+.cpath li:last-child b,.cpath li:last-child span{color:var(--hi);font-weight:800}
+.cpath b{font-size:14px}
+.cq{margin:14px 0;padding:12px 16px;border-left:4px solid var(--red);background:var(--panel);font:800 20px "Big Shoulders Display",sans-serif}
+.cq small{display:block;font:500 13px "Source Sans 3";color:var(--soft);margin-top:4px}
+.dyk{background:var(--pur);color:#fff;padding:10px 14px;margin:12px 0}
+.dyk b{color:var(--gold)}
+dialog{border:0;padding:0;max-width:760px;width:calc(100% - 24px);background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgb(4 12 30 / .74)}
+.dh{background:var(--pur);color:#fff;padding:18px 20px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;border-bottom:4px solid var(--red)}
+.dh .num{font-size:56px;color:#fff;line-height:1}
+.dh h3{font-size:32px}
+.dh small{color:#dfe7f3;font-size:15px;display:block}
+.x{background:transparent;border:2px solid #fff;color:#fff;width:44px;height:44px;font-size:20px;cursor:pointer}
+.db{padding:20px;max-height:72svh;overflow:auto}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-bottom:16px}
+.facts div{background:var(--panel);padding:8px 10px}
+.facts span{display:block;font-size:13px;color:var(--soft)}
+.facts b{font-size:17px}
+.db h4{font:800 20px "Big Shoulders Display",sans-serif;margin:16px 0 6px;color:var(--hi)}
+.db ul{margin:0;padding-left:20px}
+.db li{margin-bottom:6px}
+.next{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;background:var(--pur);color:#fff;padding:20px;margin:16px auto;max-width:980px;align-items:center;border-left:6px solid var(--red)}
+.next h3{font-size:clamp(30px,4vw,42px);margin:4px 0}
+.next small{color:#dfe7f3;font-size:15px;display:block}
+.next>div:last-child{text-align:center;border-left:1px solid #2c4c80;padding-left:20px}
+@media(max-width:820px){.next>div:last-child{border-left:0;padding-left:0;border-top:1px solid #2c4c80;padding-top:16px}}
+.cd{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+.cd div{background:var(--purd);border:2px solid var(--red);padding:6px 12px;text-align:center;min-width:68px}
+.cd b{font:400 28px Graduate,serif;color:#fff;display:block}
+.cd span{font-size:13px;color:#dfe7f3}
+.games{display:grid;gap:8px;max-width:980px;margin:0 auto}
+.month{max-width:980px;margin:20px auto 8px!important;font:800 21px "Big Shoulders Display",sans-serif;color:var(--hi)}
+#schedSum{max-width:980px;margin-left:auto;margin-right:auto}
+.gm{display:grid;grid-template-columns:7.2em minmax(0,1fr) minmax(0,14em) 5.2em;gap:12px;align-items:center;padding:10px 14px;border:1px solid var(--line);border-left:6px solid var(--line);background:var(--panel);width:100%;text-align:left;font:inherit;color:var(--ink);cursor:pointer;min-height:60px}
+.gm.big{border-left-color:var(--red)}
+.gm:hover{background:light-dark(#e8eef7,#152a4f)}
+.gm .d{font:800 17px "Big Shoulders Display",sans-serif;white-space:nowrap}
+.gm .o b{font-weight:700}
+.gm .o small{display:block;color:var(--soft);font-size:14px}
+.gm .r{font:800 19px "Big Shoulders Display",sans-serif;white-space:nowrap;text-align:right}
+.gm .r.w{color:var(--win)}.gm .r.l{color:var(--loss)}
+.gm .r small{display:block;font:600 13px "Source Sans 3";color:var(--soft)}
+.tag{display:inline-block;font:700 12px "Source Sans 3";background:var(--pur);color:#fff;padding:1px 6px;margin-left:6px;vertical-align:2px}
+.tag.sec{background:transparent;color:var(--red);border:1px solid var(--red)}
+:root[data-theme=dark] .tag.sec{color:#ff9b9b;border-color:#ff9b9b}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tag.sec{color:#ff9b9b;border-color:#ff9b9b}}
+.wpw{display:block}
+.wp{display:block;height:12px;background:var(--line);position:relative}
+.wp i{position:absolute;inset:0 auto 0 0;background:var(--hi)}
+.wp em{position:absolute;left:50%;top:-3px;bottom:-3px;width:2px;background:var(--soft)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.sumrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:12px;margin:16px 0}
+.sumrow div{background:var(--panel);border:1px solid var(--line);padding:12px}
+.sumrow b{display:block;font:400 clamp(24px,3vw,32px) Graduate,serif;color:var(--hi);line-height:1.15}
+.sumrow span{font-size:14px;color:var(--soft)}
+.vs{display:grid;gap:12px;margin-top:12px}
+.vs .r{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3.6em 3.6em;gap:10px;align-items:center;font-size:15px}
+.vs .bars{display:grid;gap:3px}
+.vs .bars i{display:block;height:9px;background:var(--hi)}
+.vs .bars i.op{background:var(--red);opacity:.7}
+.vs .r b,.vs .r span{text-align:right;white-space:nowrap}
+.scroll{overflow-x:auto;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+caption{text-align:left;font:800 20px "Big Shoulders Display",sans-serif;padding:10px 8px;color:var(--hi)}
+th,td{padding:8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:var(--bg)}
+thead th{font:800 16px "Big Shoulders Display",sans-serif;background:var(--panel)}
+thead th:first-child{background:var(--panel)}
+th button{all:unset;cursor:pointer;padding:6px 2px}
+th button:focus-visible{outline:3px solid var(--gold)}
+th[aria-sort] button::after{content:" ▾"}
+th[aria-sort=ascending] button::after{content:" ▴"}
+.mt{width:100%}
+.mt td:nth-child(3){color:var(--soft)}
+.src{font-size:14px;color:var(--soft);margin-top:10px}
+.press{background:var(--purd);padding:12px}
+.press svg{width:100%;height:auto;display:block}
+.callout{background:var(--red);color:#fff;padding:16px 18px;margin-top:16px}
+.callout b{font:800 21px "Big Shoulders Display",sans-serif;display:block}
+.timeline{border-left:4px solid var(--red);padding-left:18px;display:grid;gap:14px}
+.timeline div b{font:800 19px "Big Shoulders Display",sans-serif;display:block}
+.odds{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(2,minmax(0,1fr));gap:14px;margin-top:16px;align-items:start}
+@media(max-width:820px){.odds{grid-template-columns:minmax(0,1fr)}}
+.odds b.bn{font:400 clamp(34px,5vw,48px) Graduate,serif;color:var(--hi);display:block;line-height:1.1}
+.gauge{height:18px;background:var(--line);margin:10px 0 4px;position:relative}
+.gauge i{position:absolute;inset:0 auto 0 0;background:var(--pur)}
+:root[data-theme=dark] .gauge i{background:var(--gold)}
+.make .mk{margin-top:12px}
+.make .mk span{display:flex;justify-content:space-between;font-size:15px}
+.make .mk small{font-size:13px;color:var(--soft)}
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.terms div{border:1px solid var(--line);padding:12px}
+.terms b{font:800 19px "Big Shoulders Display",sans-serif;display:block}
+.log{display:grid;gap:16px}
+.log>div{border-left:4px solid var(--red);padding-left:14px}
+.log b{font:800 20px "Big Shoulders Display",sans-serif;display:block}
+.log ul{margin:6px 0 0;padding-left:18px}
+.topnav .thm{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:28px;height:28px;min-height:0;padding:0;margin:0;font-size:14px;border-color:rgb(129 211 235 / .55);display:grid;place-items:center}
+.topnav .thm .tl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.thm{flex:none;margin-left:8px;min-height:36px;padding:4px 12px;border-radius:999px;border:1px solid var(--gold);background:transparent;color:var(--gold);font:700 14px "Source Sans 3",sans-serif;cursor:pointer}
+.thm:hover{background:rgb(129 211 235 / .18)}
+.thm-m{display:flex;margin:4px auto 8px;min-height:44px;padding:6px 18px;font-size:16px;color:var(--hi);border-color:var(--hi)}
+.more{display:none}
+/* Bear Down legend: desert night */
+.legend{background:#06122a;color:#e9eef7}
+.legend .lg-hero{background:radial-gradient(ellipse at 50% 108%,#e8774a 0%,#AB0520 22%,#3a1a4a 42%,#06122a 72%);text-align:center;padding-bottom:40px}
+.legend .sun{width:clamp(120px,18vw,180px);height:auto;display:block;margin:0 auto 6px}
+@media(prefers-reduced-motion:no-preference){.legend .sun .rays{transform-origin:90px 70px;animation:spin 60s linear infinite}}
+.legend h2{font-family:Rye,"Big Shoulders Display",serif;font-weight:400;font-size:clamp(40px,7vw,78px);color:#ffe2b8;letter-spacing:.01em;text-shadow:0 3px 0 #6b0313}
+.legend .kicker{font-family:Rye,serif;font-weight:400;letter-spacing:.04em;color:#ffe2b8}
+.lg-sub{font-size:19px;max-width:60ch;margin:14px auto 0;color:#f3e6dc}
+.lg-icons{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:22px auto 0;max-width:720px}
+@media(max-width:620px){.lg-icons{grid-template-columns:repeat(4,1fr)}}
+.lg-icons button{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;background:#0d2147;border:1px solid #2a4a7d;border-radius:10px;padding:8px 2px;font:700 13px "Source Sans 3";color:#e9eef7;text-align:center}.lg-icons .e{font-size:24px;line-height:1}
+.lg-icons button:hover,.lg-icons button:focus-visible{border-color:#81D3EB;color:#81D3EB;outline:none}
+.lg-rec{max-width:760px;margin:26px auto 0}
+.lg-rec .home{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.lg-rec .home div{background:#0d2147;border:2px solid #AB0520;padding:14px 8px}
+.lg-rec .home b{display:block;font:400 clamp(26px,4vw,40px) Graduate,serif;color:#fff}
+.lg-rec .home span{font:700 14px "Source Sans 3";color:#cfe9f4;letter-spacing:.04em;text-transform:uppercase}
+.lg-rec .road{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 18px;margin-top:12px;font-size:15px;color:#cfd8e6}
+.lg-rec .road b{color:#ffe2b8}
+.saga{position:relative;max-width:760px;margin:10px auto 0;padding-top:8px}
+.saga::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:3px;background:linear-gradient(#AB0520,#1E5288 60%,#AB0520);transform:translateX(-50%)}
+.bk{position:relative;margin:52px auto 0;background:#0d2147;border:1px solid #2a4a7d;padding:38px 26px 20px;text-align:center;scroll-margin-top:110px}
+.bk .ic{position:absolute;top:-28px;left:50%;transform:translateX(-50%);width:56px;height:56px;border-radius:50%;background:#0C234B;border:3px solid #AB0520;display:grid;place-items:center;font-size:28px;line-height:1;box-shadow:0 0 0 6px #06122a}
+.bk .era{font:700 13px "Source Sans 3";letter-spacing:.08em;color:#81D3EB;text-transform:uppercase}
+.bk h3{font-family:Rye,serif;font-weight:400;font-size:clamp(24px,3vw,30px);color:#fff;margin:4px 0 2px}
+.bk .when{font-size:14px;color:#aebbd0;margin-bottom:12px}
+.bk p{color:#e2e9f4;margin:0 auto 10px;max-width:60ch;text-align:left}
+.bk .tagb{display:inline-block;font:800 12px "Source Sans 3";letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-bottom:8px;background:#AB0520;color:#fff}
+.bk .tagb.blue{background:#1E5288}
+.szn{width:100%;max-width:520px;border-collapse:collapse;margin:12px auto;font-size:14px}
+.legend .szn th,.legend .szn td{background:none!important;position:static!important;border:0;border-top:1px solid #23406e;padding:6px;text-align:center;color:#cfd8e6;vertical-align:middle;white-space:nowrap}
+.legend .szn th{font-weight:700;color:#fff}
+.legend .szn .rc{font:400 18px Graduate,serif;color:#81D3EB}
+.legend .szn td.nt{white-space:normal;font-size:13px;color:#aebbd0}
+.bk blockquote{margin:14px auto;max-width:520px;padding:12px 16px;border:0;border-top:2px solid #AB0520;border-bottom:2px solid #AB0520;background:#0a1a38;font:800 23px "Big Shoulders Display",sans-serif;color:#ffe2b8;text-align:center}
+.bk blockquote small{display:block;font:500 13px "Source Sans 3";color:#aebbd0;margin-top:4px}
+.bk .wacky{background:#81D3EB;color:#06122a;padding:10px 14px;font-size:15px;margin:12px auto 0;max-width:560px;text-align:center}
+.bk .wacky b{font-family:"Big Shoulders Display",sans-serif;font-size:18px}
+.bk.dark{background:#050d1f;border-color:#3b2a4a}
+.bk.dark h3{color:#cfd8e6}
+.bk.dark .ic{border-color:#5a6a85}
+.bk.gold{background:linear-gradient(160deg,#1E5288,#0C234B);border:2px solid #AB0520}
+.lg-lore{max-width:760px;margin:52px auto 0;background:#0d2147;border:2px solid #AB0520;padding:22px;text-align:center}
+.lg-lore h3{font-family:Rye,serif;font-weight:400;color:#ffe2b8;font-size:26px;margin:0}
+.lg-lore dl{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 20px;margin:16px 0 0}
+.lg-lore dt{font:800 21px "Big Shoulders Display",sans-serif;color:#fff}
+.lg-lore dd{margin:2px 0 0;color:#cfd8e6;font-size:15px}
+.legend .src{color:#aebbd0}
+.legend a{color:#81D3EB}
+@media(max-width:620px){.saga::before{display:none}.bk{padding:34px 16px 16px}.lg-rec .home{gap:8px}.lg-rec .home span{font-size:11px}.lg-lore dl{grid-template-columns:1fr}.legend .szn th,.legend .szn td{padding:6px 3px}}
+.ff{display:grid;gap:4px;margin-top:6px}
+.ffr{display:grid;grid-template-columns:minmax(0,1fr) 5.5em 5.5em;gap:8px;align-items:center;padding:6px 8px;background:var(--panel)}
+.ffh{order:-1;background:none;font:800 16px "Big Shoulders Display",sans-serif;padding-block:0}
+.ffh span{text-align:right}
+.ffl small{display:block;font-size:12px;color:var(--soft)}
+.ffv{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.ffv.win{color:var(--hi);font-weight:800}
+.ffv.win::before{content:"▲ ";font-size:11px}
+.db h4 .hint{font:500 14px "Source Sans 3";color:var(--soft);margin-left:6px}
+.road{margin-top:30px;text-align:center}
+.road h3{font-size:28px}
+.roadg{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:6px;margin-top:12px;text-align:center}
+.rg{border:0;cursor:pointer;padding:6px 2px 5px;min-height:64px;font:inherit;display:grid;align-content:center;gap:1px;position:relative;background:var(--panel);color:var(--ink)}
+.rg small{font-size:11px;line-height:1.1;opacity:.85}
+.rg b{font:800 15px "Big Shoulders Display",sans-serif;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rg em{font:400 13px Graduate,serif;font-style:normal}
+.rg.w{background:var(--pur);color:#fff}
+.rg.w em{color:var(--gold)}
+.rg.l{background:#111;color:#fff}
+.rg.sec{box-shadow:inset 0 -4px 0 var(--red)}
+.rg.nx{outline:3px solid var(--red);outline-offset:2px}
+.rg:hover{filter:brightness(1.08)}
+.roadkey{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;font-size:14px;color:var(--soft);margin-top:10px}
+.rk{display:inline-block;width:14px;height:14px;vertical-align:-2px;margin-right:5px}
+.rk.w{background:var(--pur)}.rk.l{background:#111}.rk.u{background:linear-gradient(90deg,color-mix(in srgb,var(--pur) 15%,var(--panel)),color-mix(in srgb,var(--pur) 70%,var(--panel)))}.rk.sec{background:var(--panel);box-shadow:inset 0 -4px 0 var(--red)}
+@media(max-width:600px){.roadg{grid-template-columns:repeat(auto-fill,minmax(60px,1fr))}.score{flex-wrap:nowrap;gap:8px}.score div{padding:6px 8px;flex:1 1 0}.score b{font-size:24px}.score span{font-size:12px}.hero h2{font-size:42px}.hero .art{max-width:300px;margin:0 auto}}
+.wkh{text-align:center;margin:8px 0 12px}
+.scs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px;max-width:980px;margin:0 auto 20px}
+.sc{border:1px solid var(--line);background:var(--bg);overflow:hidden}
+.sch{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--c1);color:var(--c2);padding:14px 16px;border-bottom:4px solid var(--c3)}
+.sch h3{font-size:32px;margin:2px 0}
+.sch small{display:block;font-size:14px;opacity:.92}
+.scwp{font:400 30px Graduate,serif;text-align:right;white-space:nowrap}
+.scwp small{font:600 12px "Source Sans 3"}
+.scteam{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line)}
+.scteam div{background:var(--panel);padding:8px 12px}
+.scteam span{display:block;font-size:13px;color:var(--soft)}
+.scteam b{font-size:16px}
+.sc h4{font:800 20px "Big Shoulders Display",sans-serif;margin:14px 16px 6px;color:var(--hi)}
+.sc h4 .hint{font:500 13px "Source Sans 3";color:var(--soft);margin-left:6px}
+.sc>ul:not(.lineup){margin:0 16px 8px;padding-left:20px}
+.sc .bench,.sc .src{margin:8px 16px}
+.sc .src{margin-bottom:14px}
+.lineup{list-style:none;margin:0;padding:0 8px}
+.lineup li{border-bottom:1px solid var(--line)}
+.pl{display:grid;grid-template-columns:auto minmax(0,1fr) auto 20px;gap:10px;align-items:center;width:100%;background:none;border:0;padding:6px 8px;text-align:left;font:inherit;color:var(--ink);cursor:pointer;min-height:56px}
+.pl:hover{background:var(--panel)}
+.pl .jersey{width:40px;height:45px}
+.pln b{display:block;font:800 19px "Big Shoulders Display",sans-serif}
+.pln small{display:block;font-size:13px;color:var(--soft)}
+.pll{font:700 15px "Source Sans 3";white-space:nowrap}
+.chev{color:var(--hi);font-size:18px}
+.pld{padding:4px 10px 12px 58px}
+.pld p{margin:6px 0 0;font-size:15px}
+.plst{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:6px}
+.plst div{background:var(--panel);padding:6px 8px}
+.plst span{display:block;font-size:12px;color:var(--soft)}
+.plst b{font-size:15px}
+@media(max-width:480px){.pld{padding-left:10px}.pll{font-size:13px}.sch h3{font-size:27px}}
+.plink{color:#fff;text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:4px;text-decoration-thickness:2px}
+.plink span[aria-hidden]{color:var(--gold);font-size:.7em}
+@media(max-width:900px){
+ .strip,.bottom a,.bottom button,.bottom svg,.more{transition:padding .2s ease,min-height .2s ease,font-size .2s ease,bottom .2s ease}
+ header.compact .strip{padding-block:4px;font-size:13px}
+ header.compact .strip .wrap{flex-wrap:nowrap;justify-content:center;overflow:hidden;white-space:nowrap}
+ header.compact .s-co,header.compact .s-ed,header.compact .s-l5,header.compact .form{display:none}
+ header.compact .s-nx{overflow:hidden;text-overflow:ellipsis;min-width:0}
+ .bottom.compact a,.bottom.compact button{min-height:44px;padding:4px 0}
+ .bottom.compact .lbl{display:none}
+ .bottom.compact~.more,.more.low{bottom:calc(47px + env(safe-area-inset-bottom,0px))}
+}
+@media(prefers-reduced-motion:reduce){.strip,.bottom a,.bottom button,.more{transition:none}}
+.hwp{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;margin-top:20px;align-items:stretch}
+.hwp .press{display:flex;flex-direction:column;justify-content:center}
+.hwp .cap{color:#dfe7f3;font-size:14px;text-align:center;margin:8px 0 0}
+.hwpt{display:grid;gap:16px}
+.hwp4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:16px}
+.hwp4 .card h3,.hwpt .card h3{font-size:23px}
+@media(max-width:1100px){.hwp4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.hwp{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.hwp4{grid-template-columns:minmax(0,1fr)}}
+.xc{display:flex;justify-content:center;gap:8px;margin:6px 0 14px}
+details.sec{border:1px solid var(--line);margin-top:12px;background:var(--bg)}
+details.sec>summary{list-style:none;cursor:pointer;padding:14px 18px;background:var(--panel);font:800 23px "Big Shoulders Display",sans-serif;display:flex;justify-content:center;align-items:center;gap:10px;min-height:52px}
+details.sec>summary::-webkit-details-marker{display:none}
+details.sec>summary::after{content:"＋";font-size:20px;color:var(--hi)}
+details.sec[open]>summary::after{content:"－"}
+.secb{padding:16px 18px}
+.kpitr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+@media(max-width:820px){.kpitr{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:901px) and (max-width:1340px){.topnav a.t{font-size:16px;padding:13px 6px}.brand{font-size:16px;padding-right:6px}}
+.page h2,.lede,.page .wrap>h3,.page .wrap>.src,.cols>div>h2{text-align:center;margin-left:auto;margin-right:auto}
+.lede{max-width:62ch}
+.hero .wrap>div:first-child{text-align:center}
+.hero p{margin-left:auto;margin-right:auto}
+.score{justify-content:center}
+.next{text-align:left}
+.emo{font-style:normal;margin-right:.3em}
+.ico{width:1.05em;height:1.05em;vertical-align:-.12em;display:inline-block}
+.jersey{width:64px;height:72px;flex:none}
+.pc .jersey{width:62px;height:70px}
+.dh .jersey{width:70px;height:78px}
+.trail{display:flex;justify-content:center;align-items:flex-end;gap:clamp(14px,3vw,30px);height:40px;margin-top:28px}
+.trail svg{width:22px;height:34px;color:#81D3EB;opacity:.85}
+.trail svg:nth-child(odd){transform:translateY(-6px) scale(.8)}
+.trail.paws{align-items:center;height:34px}.trail.paws svg{width:24px;height:24px;color:var(--red);opacity:.9}.trail.paws svg:nth-child(odd){transform:translateY(-5px) rotate(-14deg) scale(.85)}.trail.paws svg:nth-child(even){transform:rotate(12deg)}
+.claw{display:block;width:120px;height:40px;margin:6px auto 0;color:var(--red)}
+.trail svg:nth-child(n+8){display:none}
+@media(max-width:600px){.trail svg:nth-child(n+6){display:none}}
+.rafters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,42%),190px));justify-content:center;gap:18px;margin-top:18px}
+.raf{text-align:center;background:var(--purd);color:#fff;padding:18px 10px 14px;border-top:6px solid var(--red)}
+.raf svg{width:clamp(70px,20vw,96px);height:auto;aspect-ratio:64/72;display:block;margin:0 auto 8px}
+.raf b{font:800 21px "Big Shoulders Display",sans-serif;display:block}
+.raf small{color:#dfe7f3;font-size:14px;display:block}
+.facts2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-top:16px}
+.facts2 div{background:var(--panel);border:1px solid var(--line);padding:14px;text-align:center}
+.facts2 b{display:block;font:400 clamp(26px,3vw,34px) Graduate,serif;color:var(--hi);line-height:1.1}
+.facts2 span{font-size:15px;color:var(--soft)}
+.rumor{background:var(--panel);border-top:4px solid var(--red)}
+.rumors{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:16px}
+.rm{background:var(--bg);border:1px solid var(--line);border-left:6px solid var(--red);padding:16px;display:grid;gap:8px;align-content:start}
+.rm h3{font-size:25px}
+.heat{display:flex;gap:4px;align-items:center;font:700 13px "Source Sans 3";color:var(--soft)}
+.heat i{width:18px;height:8px;background:var(--line)}
+.heat i.on{background:#e0531f}
+.rm .real{border-top:1px dashed var(--line);padding-top:8px;font-size:15px}
+.rm .real b{color:var(--hi)}
+.rm .src{margin:0}
+.stale{background:var(--panel);border-bottom:1px solid var(--line);padding:8px max(5vw,16px);font-size:15px}
+.dose{display:grid;gap:10px;margin-top:10px}
+.dose div{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:10px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.dose b{font:800 17px "Big Shoulders Display",sans-serif;color:var(--hi);white-space:nowrap}
+.polls{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:10px;align-items:end;height:170px}
+.polls div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;height:100%}
+.polls i{display:block;width:100%;background:var(--hi);min-height:4px;border-top:4px solid var(--red)}
+.polls b{font:400 18px Graduate,serif;color:var(--hi)}
+.polls span{font-size:13px;color:var(--soft);white-space:nowrap}
+.pick{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.pick button{min-height:44px;padding:0 16px;border:2px solid var(--hi);background:transparent;color:var(--ink);font:800 18px "Big Shoulders Display",sans-serif;cursor:pointer}
+.pick button[aria-pressed=true]{background:var(--pur);color:#fff;border-color:var(--pur)}
+.mypick{font:700 13px "Source Sans 3";color:var(--hi)}
+footer{background:var(--purd);color:#cfd8e6;font-size:14px;border-top:4px solid var(--red)}
+@media(max-width:820px){.hero .wrap,.cols,.next{grid-template-columns:minmax(0,1fr)}.art{max-width:440px;margin:0 auto}}
+@media(max-width:900px){
+ .topnav{display:none}
+ .strip{padding-block:8px}
+ .bottom{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--purd);border-top:3px solid var(--red);padding-bottom:env(safe-area-inset-bottom,0px)}
+ .bottom a,.bottom button{display:grid;place-items:center;gap:2px;min-height:58px;color:#fff;text-decoration:none;font:700 13px "Source Sans 3";background:none;border:0;cursor:pointer;padding:6px 0}
+ .bottom svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2}
+ .bottom [aria-current=page]{color:var(--gold)}
+ body{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+ .more{position:fixed;left:0;right:0;bottom:calc(61px + env(safe-area-inset-bottom,0px));z-index:29;background:var(--bg);border-top:3px solid var(--red);padding:8px 16px 12px;box-shadow:0 -6px 20px rgb(0 0 0 / .25)}
+ .more.open{display:grid}
+ .more a{min-height:48px;display:flex;align-items:center;font:800 20px "Big Shoulders Display",sans-serif;text-decoration:none;border-bottom:1px solid var(--line)}
+}
+@media(max-width:600px){.gm{grid-template-columns:minmax(0,1fr) 5.2em}.gm .d{grid-column:1/-1;font-size:16px}.gm .wpw{grid-column:1/-1;order:3}.vs .r{grid-template-columns:6.5em minmax(0,1fr) 3.3em 3.3em;font-size:14px}th,td{padding:6px;font-size:14px}.dh{gap:10px}.dh .num{font-size:40px}.dh h3{font-size:25px}.btn.ghost{margin:8px 0 0}.db{padding:16px}}
+@media(prefers-reduced-motion:no-preference){.ball{transform-origin:200px 196px;animation:spin 24s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-jersey" viewBox="0 0 64 72"><path d="M20 2h24l4 6 14 8-6 16-8-4v42H16V28l-8 4-6-16 14-8z" fill="#0C234B" stroke="#AB0520" stroke-width="2.5" stroke-linejoin="round"/><path d="M24 2c2 7 14 7 16 0" fill="none" stroke="#AB0520" stroke-width="2.5"/><path d="M16 64h32" stroke="#AB0520" stroke-width="2"/></symbol>
+ <symbol id="i-cactus" viewBox="0 0 22 34"><path d="M9 34V6a2 2 0 0 1 4 0v28zM9 20H5a3 3 0 0 1-3-3v-6a1.5 1.5 0 0 1 3 0v5h4zM13 16h3v-4a1.5 1.5 0 0 1 3 0v5a3 3 0 0 1-3 3h-3z" fill="currentColor"/></symbol>
+ <symbol id="i-paw" viewBox="0 0 32 32"><g fill="currentColor"><ellipse cx="16" cy="21.5" rx="7.5" ry="6.5"/><ellipse cx="6.5" cy="12.5" rx="3.2" ry="4.2" transform="rotate(-20 6.5 12.5)"/><ellipse cx="12.5" cy="6.8" rx="3.2" ry="4.4" transform="rotate(-6 12.5 6.8)"/><ellipse cx="19.5" cy="6.8" rx="3.2" ry="4.4" transform="rotate(6 19.5 6.8)"/><ellipse cx="25.5" cy="12.5" rx="3.2" ry="4.2" transform="rotate(20 25.5 12.5)"/></g></symbol>
+ <symbol id="i-claw" viewBox="0 0 120 40"><g fill="none" stroke="currentColor" stroke-linecap="round"><path d="M8 32 C40 22 70 14 112 6" stroke-width="5"/><path d="M14 38 C44 29 74 21 108 14" stroke-width="3.5" opacity=".8"/><path d="M4 26 C36 16 66 8 100 2" stroke-width="3" opacity=".6"/></g></symbol>
+ <symbol id="i-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#e8822a"/><path d="M2 12h20M12 2v20M5 5c4 4 4 10 0 14M19 5c-4 4-4 10 0 14" stroke="#0C234B" stroke-width="1.5" fill="none"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+ <nav class="topnav" aria-label="Program pages"><div class="wrap">
+  <a class="brand" href="#cover">Wildcat <i>Hoops</i></a>
+  <a class="t" href="#cover">Cover</a><a class="t" href="#schedule">Schedule</a><a class="t" href="#roster">Roster</a><a class="t" href="#stats">Stats</a><a class="t" href="#tourney">March odds</a><a class="t" href="#style">How we play</a><a class="t" href="#legend">Bear Down 100</a><a class="t" href="#story">Storylines</a><a class="t" href="#future">Future Wildcats</a><a class="t" href="#history">Tradition</a><a class="t" href="#guide">Fan guide</a>
+ <button type="button" class="thm" data-thm>🌓 Auto</button></div></nav>
+ <div class="strip" aria-label="Season status"><div class="wrap" id="strip"></div></div>
+ <div class="stale" id="stale" hidden></div>
+</header>
+
+<main id="main" tabindex="-1">
+<section class="page" id="p-cover" aria-labelledby="h-cover">
+ <div class="hero band"><div class="wrap">
+  <div>
+   <div class="kicker">Official gameday program · 2026-27 season</div>
+   <h2 id="h-cover" tabindex="-1">The encore, in year 100 of Bear Down</h2>
+   <p>Last April ended in the Final Four. Three starters left. The opener was a loss to UCLA. Then came eight straight wins, a fourth Maui title and a climb back to No. 6, with an NCAA eligibility fight running in the background.</p>
+   <div class="score" id="score"></div>
+   <a class="btn" href="#schedule">Next game</a><a class="btn ghost" href="#roster">Meet the Wildcats</a>
+  </div>
+  <div class="art" aria-hidden="true">
+   <svg viewBox="0 0 400 400">
+    <defs>
+     <radialGradient id="bg1" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="#ffb04a"/><stop offset="1" stop-color="#c85b12"/></radialGradient>
+     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0C234B"/><stop offset=".55" stop-color="#7a1a3d"/><stop offset=".8" stop-color="#e8774a"/><stop offset="1" stop-color="#f6b26b"/></linearGradient>
+     <clipPath id="bc"><circle cx="200" cy="196" r="120"/></clipPath>
+     <clipPath id="frame"><rect x="20" y="20" width="360" height="300" rx="10"/></clipPath>
+    </defs>
+    <g clip-path="url(#frame)">
+     <rect x="20" y="20" width="360" height="300" fill="url(#sky)"/>
+     <g fill="#fff" opacity=".7"><circle cx="60" cy="50" r="1.5"/><circle cx="110" cy="38" r="1"/><circle cx="330" cy="60" r="1.5"/><circle cx="290" cy="36" r="1"/><circle cx="350" cy="100" r="1"/></g>
+     <g class="ball">
+      <circle cx="200" cy="196" r="120" fill="url(#bg1)"/>
+      <g fill="none" stroke="#0C234B" stroke-width="5" clip-path="url(#bc)">
+       <line x1="200" y1="76" x2="200" y2="316"/><line x1="80" y1="196" x2="320" y2="196"/>
+       <path d="M110 110 q55 86 0 172"/><path d="M290 110 q-55 86 0 172"/>
+      </g>
+      <circle cx="160" cy="150" r="32" fill="#fff" opacity=".12"/>
+     </g>
+     <path d="M20 262 L70 230 L105 246 L150 212 L190 238 L232 206 L270 232 L310 214 L350 236 L380 226 V320 H20Z" fill="#1E5288"/>
+     <path d="M20 284 L80 262 L130 276 L190 254 L250 274 L310 258 L380 272 V320 H20Z" fill="#0C234B"/>
+     <g fill="#081A38">
+      <path d="M70 320V214a7 7 0 0 1 14 0v106zM70 268H58a9 9 0 0 1-9-9v-22a5 5 0 0 1 10 0v19h11zM84 256h10v-28a5 5 0 0 1 10 0v31a9 9 0 0 1-9 9H84z"/>
+      <path d="M318 320V236a6 6 0 0 1 12 0v84zM318 280h-9a8 8 0 0 1-8-8v-16a4 4 0 0 1 8 0v14h9zM330 270h8v-20a4 4 0 0 1 8 0v24a8 8 0 0 1-8 8h-8z"/>
+     </g>
+    </g>
+    <g transform="translate(70 312) rotate(-4)">
+     <rect width="260" height="84" fill="#fff" stroke="#AB0520" stroke-width="3"/>
+     <rect x="190" width="2" height="84" fill="#0C234B" opacity=".35"/>
+     <text x="16" y="26" font-family="Big Shoulders Display" font-weight="800" font-size="16" fill="#AB0520">NEXT GAME · ADMIT ONE</text>
+     <text id="tkO" x="16" y="56" font-family="Graduate" font-size="20" fill="#0C234B"></text>
+     <text id="tkD" x="16" y="75" font-family="Source Sans 3" font-weight="600" font-size="13" fill="#0C234B"></text>
+     <text id="tkV" x="226" y="54" text-anchor="middle" font-family="Graduate" font-size="19" fill="#AB0520"></text>
+    </g>
+   </svg>
+  </div>
+ </div>
+ <div class="trail" aria-hidden="true" id="trail1"></div>
+ </div>
+ <div class="band"><div class="wrap grid3">
+  <div class="card"><h3><i class="emo" aria-hidden="true">🏀</i>Who to watch</h3><p>Three Wildcats have scored 30 in a game this season, and Arizona is the only team in the country with three. Ivan Kharchenkov leads at 21.3 points. Motiejus Krivas had 31 and 17 in the Maui final. Freshman Caleb Holt just dropped 31.</p><a href="#roster">Full roster</a></div>
+  <div class="card"><h3><i class="emo" aria-hidden="true">📈</i>How good are they?</h3><p>KenPom ranks Arizona No. 6 with the No. 4 offense in the country. Torvik agrees (No. 5) and puts the NCAA Tournament odds at 99.9%.</p><a href="#tourney">March odds</a></div>
+  <div class="card"><h3><i class="emo" aria-hidden="true">⚖️</i>The big story</h3><p>Clemson transfer RJ Godfrey won a court order in Tucson, and the NCAA still will not clear him. He has not played a minute. The next hearing is Dec. 16.</p><a href="#story">Storylines</a></div>
+ </div>
+ <div class="wrap road">
+  <h3><i class="emo" aria-hidden="true">🛣️</i>Road to Kansas City</h3>
+  <p class="src" id="roadSum"></p>
+  <div class="roadg" id="road"></div>
+  <p class="roadkey"><span><i class="rk w"></i>Win</span><span><i class="rk l"></i>Loss</span><span><i class="rk u"></i>Upcoming: darker means more likely to win</span><span><i class="rk sec"></i>Big 12 game</span></p>
+ </div>
+ <div class="wrap cols" style="margin-top:28px">
+  <div><h3><i class="emo" aria-hidden="true">☕</i>The weekly dose</h3><p class="src" id="doseWk"></p><div class="dose" id="dose"></div></div>
+  <div><h3><i class="emo" aria-hidden="true">🪜</i>Poll ride</h3><p class="src">Where Arizona has ranked each Monday this season.</p><div class="polls" id="polls"></div><p class="src">No. 5 in the preseason. Source: AP Top 25.</p></div>
+ </div></div>
+</section>
+
+<section class="page" id="p-schedule" aria-labelledby="h-schedule"><div class="band"><div class="wrap">
+ <h2 id="h-schedule" tabindex="-1"><i class="emo" aria-hidden="true">📅</i>Schedule</h2>
+ <div id="nextCard"></div>
+ <div id="scout"></div>
+ <div class="sumrow" id="schedSum"></div>
+ <p class="src" id="pickSum" style="text-align:center"></p>
+ <div class="seg" role="tablist" aria-label="Schedule view"><button role="tab" id="segU" aria-selected="true" aria-controls="schedList">Upcoming</button><button role="tab" id="segR" aria-selected="false" aria-controls="schedList">Results</button></div>
+ <div class="filters" id="schedFilters" role="group" aria-label="Filter games"></div>
+ <p class="src" id="schedNote" style="text-align:center"></p>
+ <div class="games" id="schedList" role="tabpanel" aria-live="polite"></div>
+</div></div></section>
+
+<section class="page" id="p-roster" aria-labelledby="h-roster"><div class="band"><div class="wrap">
+ <h2 id="h-roster" tabindex="-1"><i class="emo" aria-hidden="true">🐾</i>Meet the Wildcats</h2>
+ <p class="lede">Three starters from the Final Four team left. Krivas and Kharchenkov came back. Tap any player for his background, season stats, best games and highlight videos.</p>
+ <div class="filters" role="group" aria-label="Filter by position">
+  <button class="chip pf" data-f="all" aria-pressed="true">Everyone</button><button class="chip pf" data-f="rot" aria-pressed="false">Main rotation</button><button class="chip pf" data-f="G" aria-pressed="false">Guards</button><button class="chip pf" data-f="F" aria-pressed="false">Forwards</button><button class="chip pf" data-f="C" aria-pressed="false">Centers</button>
+ </div>
+ <div class="roster" id="rosterGrid"></div>
+ <h3 style="margin-top:36px;text-align:center"><i class="emo" aria-hidden="true">📋</i>Coaching Staff</h3>
+ <p class="src" style="text-align:center;margin:4px auto 0">Tap anyone for a full card.</p>
+ <div class="staff" id="staff"></div>
+ <h3 style="margin-top:32px;text-align:center"><i class="emo" aria-hidden="true">🗂️</i>Front Office &amp; Support</h3>
+ <div class="staff sup" id="staffSup"></div>
+ <h3 style="margin-top:32px;text-align:center"><i class="emo" aria-hidden="true">🏛️</i>Arizona Leadership</h3>
+ <div class="staff lead" id="staffLead"></div>
+ <p class="src" style="text-align:center;margin:12px auto 0"><span class="nw">📋 Coach</span> · <span class="nw">🏢 Basketball operations</span> · <span class="nw">🎥 Video</span> · <span class="nw">💪 Performance</span> · <span class="nw">🩺 Trainer</span> · <span class="nw">🎬 Creative</span> · <span class="nw">🏛️ AD</span> · <span class="nw">🎓 President</span></p>
+</div></div></section>
+
+<section class="page" id="p-stats" aria-labelledby="h-stats"><div class="band"><div class="wrap">
+ <h2 id="h-stats" tabindex="-1"><i class="emo" aria-hidden="true">📊</i>A top-five offense that lives in the paint</h2>
+ <p class="lede">KenPom ranks Arizona's offense fourth in the country, and Torvik agrees. The Wildcats shoot 59.5% inside the arc and get to the line often. The gap: they rarely force turnovers.</p>
+ <div class="sumrow" id="statSum"></div>
+ <div class="xc"><button class="chip" id="expAll">Expand All</button><button class="chip" id="colAll">Collapse All</button></div>
+ <details class="sec" open><summary><span><i class="emo" aria-hidden="true">💡</i>What the numbers say</span></summary><div class="secb"><div class="grid3" id="insights"></div></div></details>
+ <details class="sec" open><summary><span><i class="emo" aria-hidden="true">⚔️</i>Arizona vs opponents, per game</span></summary><div class="secb" style="max-width:760px;margin:0 auto"><p class="src"><span style="color:var(--hi)">■</span> Arizona &nbsp; <span style="color:var(--red)">■</span> Opponents</p>
+   <div class="vs" id="vsBars"></div>
+   <p class="src">9 games through Dec. 1. Source: Sports-Reference.</p></div></details>
+ <details class="sec"><summary><span><i class="emo" aria-hidden="true">🧮</i>Advanced ratings</span></summary><div class="secb"><p>Net rating is points scored minus points allowed per 100 possessions, adjusted for the opponent. It is the best single number for how good a team is. Ranks are out of 365 teams; lower is better.</p>
+   <div class="kpitr"><div class="scroll"><table class="mt"><caption>KenPom</caption><thead><tr><th scope="col">Metric</th><th scope="col">Value</th><th scope="col">Rank</th></tr></thead><tbody id="kp"></tbody></table></div>
+   <div class="scroll"><table class="mt"><caption>Bart Torvik T-Rank and four factors</caption><thead><tr><th scope="col">Metric</th><th scope="col">Arizona</th><th scope="col">Rank</th></tr></thead><tbody id="tr"></tbody></table></div></div>
+   <p class="src" id="advNote"></p></div></details>
+ <details class="sec"><summary><span><svg class="ico" style="width:1em;height:1.1em;margin-right:.3em" viewBox="0 0 64 72" aria-hidden="true"><use href="#i-jersey"/></svg>Player stats</span></summary><div class="secb"><p class="src">Tap a column heading to sort. Per game, 9 games through Dec. 1.</p>
+ <div class="scroll"><table id="ptab"><caption class="sr">Arizona player stats per game</caption><thead><tr id="phead"></tr></thead><tbody id="pbody"></tbody></table></div>
+ <p class="src">Source: Sports-Reference, through Dec. 1. RJ Godfrey has not been cleared to play.</p></div></details>
+</div></div></section>
+
+<section class="page" id="p-tourney" aria-labelledby="h-tourney"><div class="band"><div class="wrap">
+ <h2 id="h-tourney" tabindex="-1"><i class="emo" aria-hidden="true">🏆</i>Arizona is a lock for March. The fight is for a top-two seed.</h2>
+ <p class="lede">KenPom has Arizona No. 6 in the country. Torvik, the free model with bracket odds, gives a 99.9% chance to make the 76-team field and a No. 2 seed on average. The Big 12 slate, with two Houston games, decides the line.</p>
+ <div class="odds" id="oddsCards"></div>
+ <div class="cols" style="margin-top:28px">
+  <div>
+   <h3>Where the projections sit</h3>
+   <div class="scroll" style="margin-top:10px"><table class="mt"><caption class="sr">Tournament projections</caption><thead><tr><th scope="col">Source</th><th scope="col">Projection</th><th scope="col">As of</th></tr></thead><tbody id="proj"></tbody></table></div>
+   <h3 style="margin-top:22px">Odds to win it all</h3>
+   <div class="scroll" style="margin-top:10px"><table class="mt"><caption class="sr">National title odds</caption><thead><tr><th scope="col">Book</th><th scope="col">Odds</th><th scope="col">Implied</th></tr></thead><tbody id="title"></tbody></table></div>
+   <p class="src">Prices from VegasInsider, about a month old. Arizona opened at +1500. Implied chance is 100 divided by (odds + 100) and includes the book's margin. Information only, not betting advice.</p>
+  </div>
+  <div>
+   <h3>How the 2027 field works</h3>
+   <div class="timeline" style="margin-top:12px">
+    <div><b>76 teams, up from 68</b>The NCAA expanded the field starting in 2027. Every conference champion gets in, plus at-large teams chosen by the committee.</div>
+    <div><b>Opening Round: 12 games</b>The 12 lowest-seeded conference champions and the 12 lowest-seeded at-large teams play first. A top seed skips this round.</div>
+    <div><b>March 16</b>The men's tournament begins on the Tuesday after Selection Sunday.</div>
+    <div><b>Big 12 Tournament first</b>March 9 to 13 at T-Mobile Center in Kansas City. Torvik gives Arizona a 16.1% chance to win the league's automatic bid.</div>
+   </div>
+   <div class="callout"><b>The hardest stops left</b>At Houston on March 6 (21% from KenPom ratings) and Houston at McKale on Feb. 6 (41%). The road games at Iowa State and Texas Tech grade as coin flips.</div>
+  </div>
+ </div>
+</div></div></section>
+
+<section class="page" id="p-style" aria-labelledby="h-style"><div class="band"><div class="wrap">
+ <h2 id="h-style" tabindex="-1"><i class="emo" aria-hidden="true">🐾</i>How Arizona plays</h2>
+ <p class="lede">Feed the 7-foot-2 center, let three scorers attack the rim, run after every miss, and live at the free-throw line.</p>
+ <div class="hwp">
+  <div class="press"><svg viewBox="0 0 400 260" role="img" aria-label="Half-court diagram: guard entry pass to Krivas on the low block while Holt cuts and Kharchenkov spaces the corner">
+    <rect x="10" y="10" width="380" height="240" fill="#0C234B" stroke="#81D3EB" stroke-width="3"/>
+    <path d="M140 10 v120 h120 v-120" fill="none" stroke="#81D3EB" stroke-width="2"/>
+    <circle cx="200" cy="130" r="40" fill="none" stroke="#81D3EB" stroke-width="2" stroke-dasharray="6 6"/>
+    <path d="M30 10 v60 a175 175 0 0 0 340 0 v-60" fill="none" stroke="#81D3EB" stroke-width="2"/>
+    <circle cx="200" cy="34" r="9" fill="none" stroke="#AB0520" stroke-width="3"/>
+    <line x1="200" y1="10" x2="200" y2="25" stroke="#AB0520" stroke-width="3"/>
+    <g stroke="#fff" stroke-width="2.5" fill="none"><path d="M200 212 Q 190 150 168 96" marker-end="url(#ar)"/><path d="M318 150 Q 270 120 236 62" stroke-dasharray="6 5" marker-end="url(#ar)"/></g>
+    <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#fff"/></marker></defs>
+    <g font-family="Big Shoulders Display" font-weight="800" font-size="15" text-anchor="middle">
+     <circle cx="200" cy="222" r="14" fill="#AB0520"/><text x="200" y="227" fill="#fff">23</text>
+     <circle cx="158" cy="84" r="14" fill="#AB0520"/><text x="158" y="89" fill="#fff">13</text>
+     <circle cx="318" cy="160" r="14" fill="#AB0520"/><text x="318" y="165" fill="#fff">3</text>
+     <circle cx="62" cy="60" r="14" fill="#AB0520"/><text x="62" y="65" fill="#fff">8</text>
+     <circle cx="90" cy="180" r="14" fill="#AB0520"/><text x="90" y="185" fill="#fff">7</text>
+    </g>
+   </svg><p class="cap">Mandaquit (23) feeds Krivas (13) on the block. Holt (3) cuts behind the defense. Kharchenkov (8) and Dixon (7) space the floor.</p></div>
+  <div class="hwpt">
+   <div class="card"><h3><i class="emo" aria-hidden="true">🏀</i>Offense: paint, then the line</h3><p>Arizona scored 56 paint points against Cal Poly and 46 against UNO. It makes 59.5% of its twos, 24th nationally, and draws fouls at a rate that ranks 66th. Krivas shoots 72.6% from the field.</p><p style="margin:0">The flip side: Arizona takes fewer threes than almost anyone (289th in three-point rate). UCLA packed the lane in the opener and dared the Wildcats to shoot. They went 7 of 30.</p></div>
+   <div class="card"><h3><i class="emo" aria-hidden="true">🛡️</i>Defense: protect the rim</h3><p style="margin:0">Opponents make 43.7% of their twos, 19th best in the country. Last season opponents shot 36.7% with Krivas on the floor, the lowest mark in the nation. The weak spot is turnovers: Arizona's forced turnover rate ranks 245th, and teams get decent looks from three.</p></div>
+  </div>
+ </div>
+ <div class="hwp4">
+  <div class="card"><h3><i class="emo" aria-hidden="true">🏃</i>Run</h3><p style="margin:0">Adjusted tempo ranks about 40th. Against UNO, Arizona scored 27 fast-break points and 27 points off turnovers.</p></div>
+  <div class="card"><h3><i class="emo" aria-hidden="true">🦾</i>Ironmen</h3><p style="margin:0">Lloyd leans on his first five. All five starters played at least 33 minutes in the Maui final. Bench minutes are the thing to watch in January.</p></div>
+  <div class="card"><h3><i class="emo" aria-hidden="true">🤲</i>Care</h3><p style="margin:0">Arizona has stayed under 10 turnovers in three of nine games. The bad days: 15 against UConn and 16 against Ole Miss.</p></div>
+  <div class="card"><h3><i class="emo" aria-hidden="true">🔄</i>Comebacks</h3><p style="margin:0">Down 13 to Ole Miss with the Maui title on the line, Arizona won the second half 51-33. Tommy Lloyd's teams do not panic.</p></div>
+ </div>
+</div></div></section>
+
+<section class="page legend" id="p-legend" aria-labelledby="h-legend">
+ <div class="lg-hero band"><div class="wrap">
+  <svg class="sun" viewBox="0 0 180 140" aria-hidden="true"><g class="rays" stroke="#ffe2b8" stroke-width="3" stroke-linecap="round" opacity=".7"><path d="M90 6v16M90 118v16M26 70h16M138 70h16M45 25l11 11M124 104l11 11M135 25l-11 11M56 104l-11 11"/></g><circle cx="90" cy="70" r="36" fill="#f6b26b"/><path d="M0 104 L40 86 L64 96 L96 78 L126 94 L152 84 L180 96 V140 H0Z" fill="#0C234B"/><g fill="none" stroke="#AB0520" stroke-width="5" stroke-linecap="round"><path d="M66 58 Q88 74 100 104"/><path d="M80 48 Q102 66 114 96"/><path d="M94 40 Q116 58 126 86"/></g></svg>
+  <div class="kicker">1926 to now</div>
+  <h2 id="h-legend" tabindex="-1">The Legend of Bear Down</h2>
+  <p class="lg-sub">A dying quarterback's last words became a gym, a song and a battle cry. A century later, the Wildcats are back in the Final Four conversation.</p>
+  <div class="lg-rec" id="lgRec"></div>
+  <nav class="lg-icons" id="lgNav" aria-label="Jump to a chapter"></nav>
+ </div></div>
+ <div class="band"><div class="wrap">
+  <div class="saga" id="saga"></div>
+  <div class="lg-lore">
+   <h3>🐾 Bear Down Lore 🐾</h3>
+   <dl id="lore"></dl>
+  </div>
+  <p class="src" style="text-align:center">Every date, record and quote here comes from published reports: University of Arizona, Arizona Athletics, Arizona Daily Star, AP, ESPN, CBS Sports, Sports Illustrated and the Arizona Alumni Association. The narration is ours.</p>
+ </div></div>
+</section>
+
+<section class="page" id="p-story" aria-labelledby="h-story"><div class="band"><div class="wrap cols">
+ <div>
+  <h2 id="h-story" tabindex="-1"><i class="emo" aria-hidden="true">📰</i>Storylines</h2>
+  <h3 style="margin-top:20px">The RJ Godfrey case</h3>
+  <p>Godfrey is a 6-8 forward who played two seasons at Clemson, one at Georgia, then a senior year back at Clemson, where he averaged 12.0 points. He came to Arizona in August hoping to use the NCAA's new "five-for-five" rule for one more season.</p>
+  <p>The NCAA says the rule does not apply to him. Instead of suing the NCAA, Godfrey sued Arizona and the Board of Regents for breach of contract. On Nov. 17 a Pima County judge ordered the school to certify him. Hours before the UConn game, the NCAA told Arizona he still could not play.</p>
+  <p>On Nov. 23 a second judge denied a temporary restraining order because the NCAA had not yet been served. On Nov. 30 Judge Jeffrey Bergin denied Arizona's motion to quash an NCAA subpoena for athletic director Desireé Reed-Francois and pushed the hearing back two weeks, to Dec. 16. Lloyd has called his support "unwavering."</p>
+  <div class="callout"><b>Watch Dec. 16</b>The earliest Godfrey can play depends on that hearing. The Monday edition will have it.</div>
+ </div>
+ <div>
+  <h3>How this roster happened</h3>
+  <div class="timeline" style="margin-top:12px">
+   <div><b>April 3</b>Lloyd turns down North Carolina at the Final Four and signs a five-year extension averaging $7.5 million.</div>
+   <div><b>April 4</b>Michigan beats Arizona 91-73 in the national semifinal. The season ends 36-3.</div>
+   <div><b>April 13</b>Point guards Derek Dixon (North Carolina) and JJ Mandaquit (Washington) commit within an hour of each other.</div>
+   <div><b>Late April</b>Krivas and Kharchenkov announce they are coming back. Koa Peat and Brayden Burries stay in the NBA draft.</div>
+   <div><b>Summer</b>European signings Maksim Brnovic and Endurance Aiyamenkhue arrive. Arizona tours Lithuania in August.</div>
+   <div><b>Nov. 2</b>No. 22 UCLA beats No. 5 Arizona 84-75 in Las Vegas despite 38 points from Kharchenkov.</div>
+   <div><b>Nov. 18</b>Arizona beats No. 3 UConn 85-79 at McKale.</div>
+   <div><b>Nov. 25</b>Fourth Maui Invitational title. Krivas has 31 points and 17 rebounds in the final.</div>
+   <div><b>Dec. 1</b>Holt scores 31 with Kharchenkov resting a sore knee. Arizona is 8-1.</div>
+  </div>
+ </div>
+</div></div><div class="band rumor"><div class="wrap">
+ <h2><i class="emo" aria-hidden="true">🔥</i>The Rumor Mill</h2>
+ <p class="lede">The hottest takes from the Wildcat message boards, columnists and social media, ranked by how hot they run, with a reality check under each one. <b>Treat it as chatter, not news.</b></p>
+ <div class="rumors" id="rumors"></div>
+ <p class="src">Takes are paraphrased from the linked pieces. The program does not repeat claims about crimes, personal conduct, health or family. Refreshed in each Monday edition.</p>
+</div></div>
+</section>
+
+<section class="page" id="p-future" aria-labelledby="h-future"><div class="band"><div class="wrap">
+ <h2 id="h-future" tabindex="-1"><i class="emo" aria-hidden="true">⭐</i>The 2027 class starts with a five-star from the Valley</h2>
+ <p class="lede">Lloyd landed his third five-star guard in three straight classes on Nov. 16. More signings can come in the spring.</p>
+ <div class="roster" id="recruits" style="margin-top:18px"></div>
+ <p class="src">Sources: Arizona Daily Wildcat, AllSportsTucson, USA Today, ESPN recruiting. Checked Dec. 3.</p>
+</div></div></section>
+
+<section class="page" id="p-history" aria-labelledby="h-history"><div class="band"><div class="wrap">
+ <h2 id="h-history" tabindex="-1"><i class="emo" aria-hidden="true">🏛️</i>Tradition</h2>
+ <p class="lede">One national title, five Final Fours, and a coach with a statue outside the arena.</p>
+ <div class="grid3" style="margin-top:18px">
+  <div class="card"><h3>Lute</h3><p>Lute Olson went 589-187 in 24 seasons and took Arizona to 23 straight NCAA Tournaments. The floor at McKale is Lute Olson Court, and his statue outside holds the 1997 trophy.</p></div>
+  <div class="card"><h3>1997</h3><p>A No. 4 seed with a two-game losing streak beat No. 1 Kansas, No. 1 North Carolina and No. 1 Kentucky. No champion before or since has beaten three No. 1 seeds.</p></div>
+  <div class="card"><h3>Five Final Fours</h3><p>1988, 1994, 1997, 2001 under Olson, and 2026 under Lloyd. The 2001 team lost the title game to Duke.</p></div>
+  <div class="card"><h3>25 straight</h3><p>From 1985 to 2009 Arizona made 25 NCAA Tournaments in a row, tied for third-longest in NCAA history.</p></div>
+  <div class="card"><h3>Lloyd's start</h3><p>148 wins in his first five seasons, the most by any coach in NCAA history. National Coach of the Year in 2022 and again in 2026.</p></div>
+  <div class="card"><h3>Four Maui titles</h3><p>2000, 2014, 2022 and 2026. Lloyd has won it in both of his trips as Arizona's head coach.</p></div>
+ </div>
+</div></div><div class="band den"><div class="wrap">
+ <h2><i class="emo" aria-hidden="true">🐾</i>Inside the Den</h2>
+ <svg class="claw" viewBox="0 0 120 40" aria-hidden="true"><use href="#i-claw"/></svg>
+ <p class="lede">The things every Wildcat fan knows and nobody explains.</p>
+ <div class="grid3" style="margin-top:18px">
+  <div class="card"><h3>The WC</h3><p>Right hand up. Middle, ring and pinky fingers make the W; thumb and index finger make the C. Two Arizona swimmers, Simon Burnett and Greg Owen, started it. It became an official university mark in 2015. Say "Bear Down" and you get "Go Cats" back.</p></div>
+  <div class="card"><h3>The Zoo always stands</h3><p>The ZonaZoo stands from tip to horn. The rest of McKale sits down after the other team makes its first basket. Every Arizona three sends T-shirts into the stands: tees for threes.</p></div>
+  <div class="card"><h3>Dirt sheets</h3><p>Students read printed "dirt sheets" on the opponent before tip. After Arizona's first basket they rip them up and throw the pieces in the air.</p></div>
+  <div class="card"><h3>Point Guard U</h3><p>Bibby, Gardner, Stoudamire, Mustafa Shakur, T.J. McConnell and more. Lloyd kept the line going with Kerr Kriisa and Jaden Bradley. This year it is a pair: Dixon and Mandaquit.</p></div>
+  <div class="card"><h3>Rufus, the $9.41 cat</h3><p>Arizona's first mascot was a live bobcat, bought for $9.41 in 1915 and later renamed Rufus for university president Rufus von KleinSmid. Wilbur came in 1959. Wilma met him on a blind date in 1986, and they married before the ASU game that November.</p></div>
+  <div class="card"><h3>Who is in the suit</h3><p>Nobody says. The students inside Wilbur and Wilma stay secret until the last home basketball game of their run, when they take off the heads.</p></div>
+  <div class="card"><h3>Red, not navy</h3><p>The uniforms are mostly navy. The fans wear red. Wear Red nights, like the Jan. 16 ASU game, turn McKale into one color.</p></div>
+  <div class="card"><h3>Tempe Normal</h3><p>Arizona State started as Tempe Normal School, and some Wildcat fans still call it that. Bear Down Gym opened in 1927 with a win over Tempe.</p></div>
+  <div class="card"><h3>Guard A Mountain</h3><p>The big "A" on Sentinel Peak went up in 1916. In rivalry week, students keep watch on it so ASU fans cannot paint it.</p></div>
+ </div>
+ <p class="src" style="text-align:center">Sources: University of Arizona; Arizona Athletics; Daily Wildcat; Arizona Daily Star; AllSportsTucson; GOAZCATS.</p>
+</div></div>
+<div class="band" style="background:var(--purd);color:#fff"><div class="wrap">
+ <h2 style="color:#fff"><svg class="ico" style="width:1.1em;height:1.2em;margin-right:.3em;vertical-align:-.2em" viewBox="0 0 64 72" aria-hidden="true"><use href="#i-jersey"/></svg>Up in the rafters</h2>
+ <p class="lede" style="color:#dfe7f3">Arizona honors jerseys, not numbers, so a number can be worn again. Six men's jerseys hang at McKale. Only Elliott's 32 has stayed off the floor.</p>
+ <div class="rafters" id="rafters"></div>
+ <p class="src" style="color:#cfd8e6;text-align:center">Sources: Arizona Daily Wildcat, AllSportsTucson, Arizona Sports, Arizona Daily Star.</p>
+</div></div>
+<div class="band"><div class="wrap">
+ <h2><i class="emo" aria-hidden="true">📣</i>McKale</h2>
+ <p class="lede">Named for J.F. "Pop" McKale, the coach who carried Button Salmon's last words to the team.</p>
+ <div class="facts2">
+  <div><b>Feb. 1, 1973</b><span>Opening day. Arizona's home ever since.</span></div>
+  <div><b>14,688</b><span>Official capacity</span></div>
+  <div><b>59</b><span>NCAA Tournament games hosted, 1975 to 2011</span></div>
+  <div><b>$27.7M</b><span>15-year deal that made it McKale Center at ALKEME Arena in February 2026</span></div>
+ </div>
+ <div class="cols" style="margin-top:24px">
+  <div><h3>A building that scares people</h3><p>When UConn visited in November, the student section was full 90 minutes before tip, and Dan Hurley was booed from the moment he walked out. He had called the trip a bucket-list game. Arizona won for its fifth straight home win over a top-five team.</p><p>Watch the schedule for "Wear Red" and "Wear White" nights. The Jan. 16 Arizona State game is a Wear Red night.</p></div>
+  <div><h3>The name fight</h3><p>The university calls the ALKEME deal the largest publicly known arena naming deal in the Big 12. The company's CEO is a UA graduate who said keeping McKale in the name was "super important." Fan reaction on social media was mostly negative, and plenty say they will only ever call it McKale.</p></div>
+ </div>
+</div></div>
+</section>
+
+<section class="page" id="p-guide" aria-labelledby="h-guide"><div class="band"><div class="wrap">
+ <h2 id="h-guide" tabindex="-1"><i class="emo" aria-hidden="true">🎟️</i>New fan guide</h2>
+ <div class="cols" style="margin-top:16px">
+  <div>
+   <h3>How the season works</h3>
+   <div class="timeline" style="margin-top:12px">
+    <div><b>November and December</b>Non-conference games. Wins over UConn and at Auburn count on Selection Sunday.</div>
+    <div><b>Jan. 2 to March 6</b>18 Big 12 games, including two each against Arizona State, BYU and Houston.</div>
+    <div><b>March 9 to 13</b>Big 12 Tournament at T-Mobile Center, Kansas City.</div>
+    <div><b>Selection Sunday, then March 16</b>76 teams make the NCAA Tournament this year.</div>
+   </div>
+  </div>
+  <div>
+   <h3>How to watch</h3>
+   <p>National games land on FOX, ESPN, ESPN2, CBS Sports Network or TNT. Some home games stream on ESPN+. Every game is on Wildcats Radio 1290 AM. All times in this program are Tucson time (Arizona stays on MST all year). Every game on the Schedule page has an add-to-calendar link.</p>
+   <h3 style="margin-top:20px">Follow along</h3>
+   <p><a href="https://arizonawildcats.com/sports/mens-basketball">ArizonaWildcats.com</a>, <a href="https://tucson.com/sports/arizonawildcats/basketball/">Arizona Daily Star</a>, <a href="https://allsportstucson.com/">AllSportsTucson</a>, <a href="https://www.azdesertswarm.com/">Arizona Desert Swarm</a>, <a href="https://www.on3.com/boards/forums/arizona-basketball-forum.1257/">Wildcat Authority (now on On3)</a>, <a href="https://arizona.rivals.com/">GOAZCATS (Rivals)</a>, <a href="https://www.si.com/college/arizona">Arizona Wildcats On SI</a>, <a href="https://arizonasports.com/ncaa/arizona-wildcats/uofa-basketball/">Arizona Sports</a>, <a href="https://wildcat.arizona.edu/">Daily Wildcat</a>, <a href="https://barttorvik.com/team.php?team=Arizona&amp;year=2027">Bart Torvik</a>.</p>
+   <h3 style="margin-top:20px">Where the fans talk</h3>
+   <p><a href="https://www.beardownwildcats.com/viewforum.php?f=8">Bear Down Wildcats</a> is the free, independent board: a full-season thread, a thread for each player, and game threads. Wildcat Authority (On3) and GOAZCATS (Rivals) run premium boards, but anyone can read their thread titles. Desert Swarm posts an open thread for every game.</p>
+   <p>Podcasts: Locked On Wildcats with Mike Luke, and The Wildcat Scoop with Jason Scheer. On X, <a href="https://x.com/AZBandCatSports">@AZBandCatSports</a> covers the athletic department. Free newsletters: the <a href="https://wildcat.arizona.edu/">Daily Wildcat</a> and Wildcat Authority.</p>
+  </div>
+ </div>
+ <h3 style="margin-top:28px">Words you will hear</h3>
+ <div class="terms" style="margin-top:12px" id="terms"></div>
+</div></div></section>
+
+<section class="page" id="p-about" aria-labelledby="h-about"><div class="band"><div class="wrap cols">
+ <div>
+  <h2 id="h-about" tabindex="-1"><i class="emo" aria-hidden="true">📘</i>About this program</h2>
+  <p class="callout" style="margin-top:12px"><b>Editor's desk</b>This page is unlisted. It has no menu link and opens only from its private address.</p><p>A weekly gameday program for the 2026-27 Arizona men's basketball season. A new edition comes out every Monday. Every figure comes from a named source with the date it was checked.</p>
+  <h3 style="margin-top:20px">Changelog</h3>
+  <div class="log" id="log" style="margin-top:10px"></div>
+ </div>
+ <div>
+  <h3>Monday edition checklist</h3>
+  <p class="src">One update a week, Monday afternoon after the AP poll comes out. About 30 minutes.</p>
+  <ol>
+   <li>Results: move last week's games to results with scores, box scores, top performers and a one-line recap.</li>
+   <li>Polls: add this week's AP rank.</li>
+   <li>Stats: refresh player and team per-game stats.</li>
+   <li>Ratings and odds: KenPom first. Pull AdjO, AdjD and tempo for every remaining opponent from the KenPom home page and recompute win chances. Then Torvik, NET and bracket projections.</li>
+   <li>Weekly dose: replace with this week's 4 to 6 headlines.</li>
+   <li>This week: scouting notes for the coming week's opponents.</li>
+   <li>Godfrey case: check for a ruling.</li>
+   <li>Edition stamp, changelog entry, test on phone and desktop, publish.</li>
+  </ol>
+  <h3 style="margin-top:20px">Sources and dates</h3>
+  <div class="scroll"><table class="mt"><caption class="sr">Data sources</caption><thead><tr><th scope="col">Data</th><th scope="col">Source</th><th scope="col">Checked</th></tr></thead><tbody id="srcs"></tbody></table></div>
+  <h3 style="margin-top:20px">Accessibility</h3>
+  <p>Built to work with screen readers, keyboard only, large text, dark mode and reduced motion. On phones the menu moves to a bottom tab bar within thumb reach.</p>
+ </div>
+</div></div></section>
+</main>
+
+<div class="more" id="moreMenu" aria-label="More pages"><button type="button" class="thm thm-m" data-thm>🌓 Auto</button><a href="#tourney">March odds</a><a href="#style">How we play</a><a href="#legend">Bear Down 100</a><a href="#story">Storylines</a><a href="#future">Future Wildcats</a><a href="#history">Tradition</a><a href="#guide">Fan guide</a></div>
+<nav class="bottom" aria-label="Main">
+ <a href="#cover" aria-label="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M6 5.5c3 3 3 10 0 13M18 5.5c-3 3-3 10 0 13"/></svg><span class="lbl">Home</span></a>
+ <a href="#schedule" aria-label="Games"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="lbl">Games</span></a>
+ <a href="#roster" aria-label="Roster"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3l-4 4 3 2v12h12V9l3-2-4-4h-3a2 2 0 0 1-4 0z"/></svg><span class="lbl">Roster</span></a>
+ <a href="#stats" aria-label="Stats"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span class="lbl">Stats</span></a>
+ <button id="moreBtn" aria-label="More pages" aria-expanded="false" aria-controls="moreMenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="lbl">More</span></button>
+</nav>
+
+<dialog id="dlg" aria-labelledby="dName"><div class="dh"><span class="num" id="dNum"></span><div><h3 id="dName"></h3><small id="dSub"></small></div><button class="x" id="dX" aria-label="Close">✕</button></div><div class="db" id="dBody"></div></dialog>
+<div class="sr" aria-live="polite" id="announce"></div>
+
+<footer class="band" style="text-align:center"><div class="trail paws" aria-hidden="true" id="trail2" style="margin:0 0 18px"></div><div class="wrap" id="foot"></div></footer>
+
+<script>
+{
+const VERSION="1.1";
+const TEAM_NAME="Arizona";
+const TZ="America/Phoenix";
+const EDITION={label:"Week of Nov. 30",date:"2026-11-30",next:"2026-12-07",nextLabel:"Mon. Dec. 7",thru:"Dec. 1",weekEnd:"2026-12-07T00:00:00-07:00"};
+const RANK={ap:"No. 6",coach:"No. 6",asof:"AP poll, Nov. 30"};
+const POLLS=[["Pre","5"],["Nov. 9","12"],["Nov. 16","12"],["Nov. 23","8"],["Nov. 30","6"]];
+const NEWS=[
+["Dec. 1","Arizona beats LSU New Orleans 97-63. Freshman Caleb Holt scores a career-high 31 with 8 steals, tying the school's freshman record. Ivan Kharchenkov sits as a precaution with a sore right knee."],
+["Dec. 3","ESPN's Jeremy Woo releases his first full 2027 mock draft: Holt No. 3, Krivas No. 5, Kharchenkov No. 8. Three Wildcats in the top eight."],
+["Nov. 30","Judge Jeffrey Bergin denies Arizona's motion to quash an NCAA subpoena for AD Desireé Reed-Francois. Godfrey's hearing moves two weeks, to Dec. 16."],
+["Nov. 30","Krivas is Big 12 Player of the Week and Holt is Freshman of the Week. Arizona moves up to No. 6 in the AP poll."],
+["Nov. 25","Arizona wins its fourth Maui Invitational, rallying from 13 down to beat Ole Miss 84-73. Krivas posts career highs of 31 points and 17 rebounds."],
+["Nov. 23","A Pima County judge denies RJ Godfrey's restraining order request because the NCAA had not been served."],
+["Nov. 18","Arizona beats No. 3 UConn 85-79. Hours earlier, the NCAA refused to clear Godfrey despite a court order."],
+["Nov. 16","Five-star guard Adan Diggs of Goodyear Millennium commits and signs."],
+["Next","Saturday at No. 15 St. John's, Madison Square Garden, 10 a.m. Tucson time on FOX. KenPom ratings make it a coin flip (St. John's by 1). Torvik has the Red Storm by 5."]
+];
+/* Rumor Mill: real fan and media chatter, labeled as such. Heat 1-5. Never crimes, sexual, drugs, health beyond reported injuries, or family claims; never invent. */
+const RUMORS=[
+{h:5,t:"The NCAA will run out the clock on RJ",c:"The board consensus: if Godfrey is not eligible by Jan. 1, he does not play for Arizona this season. The NCAA does not need to win, it only needs to wait.",src:"Bear Down Wildcats board, 2026-27 season thread",u:"https://www.beardownwildcats.com/viewtopic.php?t=8545",r:"The calendar is the NCAA's friend. The hearing moved from early December to Dec. 16 after the subpoena fight, and Godfrey has now missed nine games."},
+{h:5,t:"The athletic director is the real fight",c:"Fans split over AD Desireé Reed-Francois (\"DRF\") and the Godfrey case. One side wants the school to fight harder. The other says the school has done what the court asked.",src:"Bear Down Wildcats board; On3 Arizona board thread titles",u:"https://www.beardownwildcats.com/viewtopic.php?t=8545",r:"The NCAA asked for her messages about Godfrey from roughly the last six months. On Nov. 30 a judge refused Arizona's request to block that subpoena (Arizona Daily Star)."},
+{h:4,t:"Three top-10 picks means Final Four or bust",c:"With Holt, Krivas and Kharchenkov all on draft boards, the board line is that anything short of a Final Four is a letdown.",src:"Bear Down Wildcats board; ESPN, Dec. 3",u:"https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks",r:"ESPN's Jeremy Woo has Holt No. 3, Krivas No. 5 and Kharchenkov No. 8 in his Dec. 3 mock. It is still December."},
+{h:4,t:"Holt might be the best freshman Arizona has ever had",c:"The board is already ranking him against Bibby, Gordon, Bayless, Ayton, Markkanen and Burries. The one worry: he gambles for steals.",src:"Bear Down Wildcats board, Caleb Holt thread",u:"https://www.beardownwildcats.com/viewtopic.php?t=8647",r:"Nine games: 19.3 points and 7 rebounds (ESPN). His 8 steals against UNO tied the school freshman record. Ayton and Bibby did it over a full season."},
+{h:3,t:"Kentucky or Kansas will come for Tommy",c:"Board worry: when a blue blood opens, especially Kansas after Bill Self, Lloyd gets the call. The reply: \"Jedd Fisch he is not.\"",src:"Bear Down Wildcats board, Tommy Lloyd thread",u:"https://www.beardownwildcats.com/viewtopic.php?t=6603",r:"North Carolina already tried in April. Lloyd stayed and signed a five-year deal through 2030-31."},
+{h:3,t:"Ivan is the guy every team but his hates",c:"Fans love Kharchenkov's edge and expect the rest of the Big 12 to hate him by February.",src:"Bear Down Wildcats board, Ivan thread",u:"https://www.beardownwildcats.com/viewtopic.php?t=8507",r:"He leads Arizona at 21.3 points. He sat out UNO with a sore knee; Lloyd called it precaution."}
+];
+const RAFTERS=[["32","Sean Elliott","1985-89","1989 AP Player of the Year and Wooden Award winner. Jersey honored in 1996. The only number nobody has worn since 1989."],["25","Steve Kerr","1983-88","Jersey honored in 1999. Five NBA titles as a player."],["10","Mike Bibby","1996-98","Freshman point guard on the 1997 title team. Jersey honored in 2004."],["22","Jason Gardner","1999-2003","Point guard on the 2001 national runner-up. Jersey honored in 2005."],["31","Jason Terry","1995-99","Guard on the 1997 champions and a 1999 consensus All-American. Jersey honored in 2015."],["34","Miles Simon","1994-98","Most outstanding player of the 1997 Final Four. Jersey honored in 2016."]];
+const SAGA=[
+{era:"Oct. 1926",ic:"🏈",sh:"1926",t:"Tell the Team",w:"St. Mary's Hospital, Tucson",cls:"gold",tg:"The origin",p:["John Byrd \"Button\" Salmon was the student body president and the football team's quarterback. On Oct. 3, 1926, he was badly hurt in a car rollover on the way back from Phoenix.","Coach J.F. \"Pop\" McKale visited him in the hospital. Before leaving one evening, McKale asked if he had a message for his teammates. Salmon died the next morning. McKale carried the words to the team."],q:["Tell them ... tell the team to bear down.","Button Salmon, October 1926"],x:"His headstone in Evergreen Cemetery says only SALMON, 1903 to 1926. More than 1,000 people drove from campus to the burial."},
+{era:"1927 and 1952",ic:"🎺",sh:"Song",t:"A Roof and a Song",w:"Bear Down Gym",tg:"The tradition",p:["The new gym took its name from Salmon's last words, and BEAR DOWN went up in big letters on its roof. It was dedicated on Jan. 21, 1927, with a 29-18 win over Tempe in front of about 3,000 fans. Arizona played there until 1973.","In 1952 band director Jack Lee saw the rooftop sign and wrote \"Bear Down, Arizona!\" It is the song every Wildcat knows, though the official fight song is the older \"Fight! Wildcats! Fight!\""],x:"In 1939 the state made the words Bear Down the university's exclusive property. The gym later played a college dorm in Revenge of the Nerds (1984)."},
+{era:"Feb. 1973",ic:"🏟️",sh:"McKale",t:"McKale Opens",w:"Feb. 1, 1973",tg:"The building",p:["The new arena took Pop McKale's name. It cost $8.1 million and seats 14,688. From 1975 to 2011 it hosted 59 NCAA Tournament games."]},
+{era:"1983 to 1996",ic:"🧑‍🏫",sh:"Lute",t:"Lute Arrives",w:"From Iowa to Tucson",tg:"The builder",p:["Lute Olson came from Iowa and made Arizona a destination job. His second team made the NCAA Tournament, and Arizona kept going for 25 straight years.","Sean Elliott and Steve Kerr took Arizona to its first Final Four in 1988. A second followed in 1994."],r:[["1988","Final Four","","Sean Elliott, Steve Kerr"],["1994","Final Four","",""]]},
+{era:"March 1997",ic:"🏆",sh:"1997",t:"Three No. 1 Seeds",w:"Arizona's only national title",cls:"gold",tg:"The summit",p:["Arizona entered the tournament as a No. 4 seed on a two-game losing streak. Then it beat No. 1 Kansas, survived Providence in overtime, beat No. 1 North Carolina, and beat No. 1 Kentucky for the title.","Freshman Mike Bibby ran the point. Miles Simon was the Final Four's most outstanding player. No champion before or since has beaten three No. 1 seeds."],r:[["Sweet 16","Kansas (1)","85-82",""],["Elite Eight","Providence (10)","96-92","Overtime"],["Final Four","North Carolina (1)","W",""],["Final","Kentucky (1)","W","National champions"]],x:"CBS caught Bennett Davison messing up Lute's famously perfect hair after the Kentucky win."},
+{era:"2001",ic:"🥈",sh:"2001",t:"One More Run",w:"Fourth Final Four",tg:"The near miss",p:["Olson's fourth Final Four team reached the title game and lost to Duke. Nobody knew it would be 25 years until the next one."]},
+{era:"2007 to 2021",ic:"⏳",sh:"Drought",t:"The Long Wait",w:"Three coaches, no Final Four",cls:"dark",tg:"The drought",p:["Olson retired in 2007 after 589 wins. The three coaches who followed him reached the Elite Eight five times and lost all five.","Arizona fired Sean Miller on April 7, 2021, after 12 seasons. Lute Olson had died the previous August at 85."]},
+{era:"April 2021",ic:"🧳",sh:"Tommy",t:"The Gonzaga Guy",w:"April 14, 2021",tg:"The hire",p:["Arizona hired Tommy Lloyd, Mark Few's top assistant for 20 seasons and the man behind Gonzaga's international recruiting. He beat out former Wildcats Damon Stoudamire, Jason Terry and Miles Simon for the job.","His first team went 33-4. Nobody in NCAA history has won more games in his first two seasons."],r:[["2021-22","Pac-12","33-4","Sweet 16"],["2022-23","Pac-12","28-7","Round of 64"],["2023-24","Pac-12","27-9","Sweet 16"],["2024-25","Big 12","24-13","Sweet 16"]]},
+{era:"March 2026",ic:"🔥",sh:"Final 4",t:"The Drought Ends",w:"San Jose to Indianapolis",cls:"gold",tg:"The return",p:["The 2025-26 team was the first unanimous No. 1 in program history and won the Big 12 regular season and tournament. In the Sweet 16 it beat Arkansas 109-88, the first NCAA Tournament team ever with six players scoring 14 or more.","Then Arizona beat Purdue 79-64 for its first Final Four since 2001. Fans chanted \"Tommy! Tommy!\" while Lloyd cut down the net. Michigan ended it 91-73 in the semifinal."],r:[["2025-26","Big 12","36-3","Final Four. School record for wins."]],q:["I know there's a good-looking guy with white hair looking down on us right now that's happy.","Tommy Lloyd on Lute Olson, after beating Purdue"]},
+{era:"April 2026",ic:"🏠",sh:"Stays",t:"Staying Home",w:"The North Carolina offer",tg:"The decision",p:["North Carolina fired Hubert Davis and went after Lloyd. On the eve of the Final Four, Lloyd announced he was staying, on a five-year deal averaging $7.5 million. He now reports straight to the university president."],q:["I'm staying at Arizona.","Tommy Lloyd, April 3, 2026"],x:"Rumors had Michael Jordan calling Lloyd for UNC. Lloyd said those calls never happened."},
+{era:"October 2026",ic:"💯",sh:"100",t:"Bear Down 100",w:"Homecoming",tg:"The centennial",p:["The university marked 100 years of Bear Down with a year-long Bear Down 100 campaign and a homecoming built around Button Salmon's words."]},
+{era:"Now",ic:"🐾",sh:"Now",t:"Year Six",w:"Updated each Monday",cls:"gold",tg:"In progress",p:["A loss to UCLA in the opener. Then eight straight wins, including No. 3 UConn and a fourth Maui title. Ranked No. 6 with the Big 12 opener at Iowa State on Jan. 2."],r:[["2026-27","Big 12","8-1","In progress"]]}
+];
+const LORE=[["Bear Down","Button Salmon's last message, carried to the team by Pop McKale in 1926. Fans use it as hello and goodbye."],["The roof","BEAR DOWN is painted on top of Bear Down Gym. The sign inspired the song."],["Bear Down, Arizona!","Words and music by Jack Lee, 1952. The song everyone sings, though the official fight song is \"Fight! Wildcats! Fight!\" (1929)."],["Wildcats","Since 1914, when a Los Angeles Times writer said Arizona's football team showed the fight of wildcats."],["Lute Olson Court","The McKale floor, renamed for Olson. His statue outside holds the 1997 trophy."],["Wear Red, Wear White","Color nights on the McKale schedule. Check the Schedule page."],["Tommy! Tommy!","The chant as Lloyd cut down the West Region net in San Jose."]];
+const ERAS={home:[["Lute Olson","589-187"],["Tommy Lloyd","156-37"],["Final Fours","5"]],ff:["1988","1994","1997","2001","2026"]};
+const RECRUITS=[["Adan Diggs","Combo guard","6-4","Goodyear, Ariz. (Millennium High)","Five-star. 247Sports ranks him No. 6 overall and the No. 1 combo guard in 2027. He was the top player in the 2028 class before reclassifying. Chose Arizona over Kentucky, Arkansas and USC, and played high school ball with current Wildcat Cameron Holmes."]];
+/* Weekly scouting for each opponent in the coming week. Refresh every Monday. */
+const SCOUT=[
+{o:"St. John's",rec:"8-1",conf:"Big East",coach:"Rick Pitino",c1:"#BA0C2F",c2:"#ffffff",c3:"#0b1a33",
+ team:[["Points per game","91.3 (9th)"],["Allowed per game","69.4"],["KenPom-based projection","St. John's 84-83"],["Arizona win chance","46% (Torvik 33%)"]],
+ lineupLabel:"Probable starters",
+ players:[
+  {n:"7",name:"Keyshawn Hall",pos:"F",cl:"Gr.",from:"6-7 · Cleveland · Auburn transfer",line:"17.7 pts",st:[["Rebounds","6.1"],["Assists","3.3"],["FG%","49.6"],["3P%","31.4"],["FT%","84.2"]],note:"Leading scorer. He played for the Auburn team Arizona beat 97-68 in Tucson last December."},
+  {n:"11",name:"Ian Jackson",pos:"G",cl:"Jr.",from:"6-5 · Bronx, N.Y. · North Carolina transfer",line:"16.2 pts",st:[["Rebounds","2.9"],["FG%","49.5"],["3P%","35.8"],["FT%","95.8"]],note:"Nearly automatic at the line. Scored 17 in the win over Iowa State."},
+  {n:"24",name:"Tounde Yessoufou",pos:"G",cl:"So.",from:"6-5 · Cotonou, Benin · Baylor transfer",line:"15.2 pts",st:[["Rebounds","6.2"],["Steals","2.3"],["3P%","40.5"]],note:"Scored 18 of his 23 in the second half against Iowa State. The best shooter of the starters."},
+  {n:"4",name:"Quinn Ellis",pos:"G",cl:"Sr.",from:"6-5 · Sheffield, England · Olimpia Milano",line:"7.3 ast",st:[["Points","10.1"],["Steals","2.4"],["FG%","57.8"]],note:"Runs the offense. Arizona's guards have to handle his ball pressure."},
+  {n:"17",name:"Ruben Prey",pos:"F",cl:"Jr.",from:"6-11 · Lisbon, Portugal · Joventut Badalona",line:"5.1 reb",st:[["Points","7.3"],["Assists","2.0"]],note:"The tallest starter. He draws the Krivas assignment."}
+ ],
+ bench:"No. 31 Lefteris Liotopoulos (G, 6-4, Jr.): 9.1 points, 56% from three off the bench. No. 0 Babacar Sane (F, 6-7, Sr.): 6.3 points. No. 8 Zsombor Maronka (F, 6-10, Sr.): 4.4 points.",
+ keys:["Feed Krivas. St. John's tallest starter is 6-11, and Krivas has scored 20 or more in four games.","Kharchenkov's knee. He sat Tuesday as a precaution; Lloyd expects him to be fine.","Pitino is 2-2 all-time against Arizona. The schools split their two meetings.","St. John's lost 93-90 to Louisville in Las Vegas after rallying from 24 down, then beat Iowa State the next morning. Tough and deep."],
+ src:"Sports-Reference (through Dec. 1); Red Storm roster; AP (Nov. 27); Zona Zealots; KenPom ratings; Bart Torvik"}
+];
+
+/* Games. Completed: s=[Arizona,Opp]; box rows are FG,FGA,3P,3PA,FT,FTA,ORB,TRB,AST,STL,BLK,TOV,PF (Sports-Reference). Upcoming: wp/pj = our estimate from KenPom adjusted ratings (expected points = AdjO x opp AdjD / D-I avg 108.14, possessions = tempo x opp tempo / avg 68.20, 3.2-point home edge, normal SD 11); tw/tpj = Torvik win chance and projected score [Arizona, Opp]. Recompute with the KenPom home page each Monday. Times are MST (UTC-7). */
+const G=[
+{d:"Nov. 2",t:"2026-11-02T20:00:00-07:00",o:"vs No. 22 UCLA",l:"N",tv:"TNT",n:"T-Mobile Arena, Las Vegas",s:[75,84],big:1,lsu:[22,60,7,30,24,30,9,39,13,3,7,10,19],opp:[27,71,10,29,20,25,11,37,16,5,7,5,26],top:["Ivan Kharchenkov: career-high 38 points, 10 rebounds","Derek Dixon: 18 points"],rec:"Arizona's first season-opening loss in 20 years. UCLA led by 16 in the second half; Kharchenkov scored 10 straight to cut it, and Dixon pulled Arizona within three with 66 seconds left. The Bruins packed the paint and Arizona went 7 of 30 from three."},
+{d:"Nov. 5",t:"2026-11-05T20:30:00-07:00",o:"Cal Poly",l:"H",tv:"",s:[104,84],lsu:[36,66,4,14,28,36,15,44,22,14,3,13,18],opp:[29,66,16,37,10,21,11,28,15,6,0,19,27],top:["Motiejus Krivas: 30 points on 10 of 13 shooting, 8 rebounds","Caleb Holt: 21 points, 8 rebounds","Cameron Holmes: 13 points","Ivan Kharchenkov: 16 points, 10 rebounds, 7 assists","Bryce James: first college points, a corner three"],rec:"The home opener. Arizona led 59-41 at half and won the paint 56-26."},
+{d:"Nov. 10",t:"2026-11-10T19:00:00-07:00",o:"Northern Arizona",l:"H",tv:"",s:[90,59],lsu:[37,60,8,25,8,12,5,26,26,11,2,6,12],opp:[21,51,9,26,8,10,3,21,9,1,2,15,15],top:["Ivan Kharchenkov: 20 points, 7 rebounds, 7 assists","Caleb Holt: 17 points"],rec:"Arizona shot 65.4% in the first half and led 46-22 at the break. 26 assists on 37 baskets."},
+{d:"Nov. 13",t:"2026-11-13T19:00:00-07:00",o:"at Auburn",l:"A",tv:"",big:1,s:[80,69],lsu:[28,63,6,14,18,22,9,40,8,9,3,14,15],opp:[23,66,11,31,12,20,11,32,13,12,14,10,21],top:["Caleb Holt: 24 points, 9 rebounds, 5 steals in his home state","Ivan Kharchenkov: 19 points, 8 rebounds","Motiejus Krivas: 16 points, 12 rebounds"],rec:"Ended Auburn's long home winning streak against non-SEC teams and gave Arizona its first road win over an SEC team since 2016. Auburn blocked 14 shots."},
+{d:"Nov. 18",t:"2026-11-18T19:00:00-07:00",o:"No. 3 UConn",l:"H",tv:"",big:1,s:[85,79],lsu:[27,52,10,22,21,25,10,32,14,7,6,15,19],opp:[23,68,8,30,25,27,18,35,12,8,3,10,18],top:["Ivan Kharchenkov: 20 points, 7 assists","Caleb Holt: 19 points","Motiejus Krivas: 18 points, 12 rebounds, 4 blocks","Derek Dixon: 16 points"],rec:"A Wear Red night. Arizona led by 18 at half, UConn cut it to 62-54, and Arizona pushed back to 14. Fifth straight home win over a top-five team."},
+{d:"Nov. 23",t:"2026-11-23T21:30:00-07:00",o:"vs Colorado State",l:"N",tv:"ESPN2",n:"Maui Invitational, Lahaina",s:[96,83],lsu:[35,64,12,27,14,19,6,27,19,7,3,7,16],opp:[27,59,12,33,17,19,3,27,18,4,2,11,20],top:["Ivan Kharchenkov: 24 points, 6 rebounds, 6 assists, 4 steals","Caleb Holt: 20 points, 9 rebounds","JJ Mandaquit: career-high 15 points, 4 of 6 from three","All five starters in double figures"],rec:"Colorado State got within 72-65 with eight minutes left. Arizona answered with a 6-0 run capped by a Krivas steal and breakaway dunk."},
+{d:"Nov. 24",t:"2026-11-24T15:00:00-07:00",o:"vs Providence",l:"N",tv:"ESPN2",n:"Maui Invitational semifinal",s:[84,66],lsu:[27,53,10,19,20,24,6,34,20,7,4,12,15],opp:[25,66,7,28,9,14,12,30,10,8,2,10,23],top:["Caleb Holt: 21 points, 6 rebounds","Motiejus Krivas: 20 points, 4 blocks","Ivan Kharchenkov: 15 points, 8 assists"],rec:"Arizona opened 12-2, led 46-24 at half and made 10 of 19 threes."},
+{d:"Nov. 25",t:"2026-11-25T12:30:00-07:00",o:"vs Ole Miss",l:"N",tv:"ESPN",n:"Maui Invitational final",big:1,s:[84,73],lsu:[28,48,8,17,20,31,9,36,15,5,2,16,17],opp:[28,66,7,19,10,15,9,24,10,10,2,8,28],top:["Motiejus Krivas: career-highs of 31 points and 17 rebounds, 11 of 13 shooting","Ivan Kharchenkov: 18 points, 13 after hurting his knee","Caleb Holt: 14 points","JJ Mandaquit: 11 points, 5 assists in front of a Hawaii crowd"],rec:"Down 13 in the first half, Arizona won the second half 51-33 for its fourth Maui title. Three Ole Miss players fouled out guarding Krivas."},
+{d:"Dec. 1",t:"2026-12-01T19:00:00-07:00",o:"LSU New Orleans",l:"H",tv:"ESPN+",s:[97,63],lsu:[33,63,7,23,24,29,7,43,16,13,7,8,13],opp:[26,73,3,19,8,13,9,29,11,6,1,16,20],top:["Caleb Holt: career-high 31 points, 8 steals (ties school freshman record)","Motiejus Krivas: 20 points, 10 rebounds, 3 blocks","Derek Dixon: 15 points, 3 threes","JJ Mandaquit: 9 points, 9 assists, 0 turnovers"],rec:"With Kharchenkov resting, freshman Maksim Brnovic made his first start. Arizona scored 60 in the first half, its best half of the season, and never trailed."},
+{d:"Sat. Dec. 5",t:"2026-12-05T10:00:00-07:00",o:"at No. 15 St. John's",l:"A",tv:"FOX",n:"Madison Square Garden · Hall of Fame Series",big:1,wp:46,pj:[83,84],tw:33,tpj:[81,86]},
+{d:"Sat. Dec. 12",t:"2026-12-12T12:30:00-07:00",o:"Tennessee Tech",l:"H",tv:"CBSSN",wp:98,pj:[102,78],tw:96,tpj:[103,78]},
+{d:"Sat. Dec. 19",t:"2026-12-19T16:30:00-07:00",o:"vs Arkansas",l:"N",tv:"ESPN",n:"Phoenix · Sweet 16 rematch",big:1,wp:74,pj:[84,77],tw:76,tpj:[83,75]},
+{d:"Mon. Dec. 21",t:"2026-12-21T19:00:00-07:00",o:"Northern Illinois",l:"H",tv:"",n:"Teacher Appreciation Night",wp:99,pj:[92,66],tw:99,tpj:[95,64]},
+{d:"Mon. Dec. 28",t:"2026-12-28T19:00:00-07:00",o:"Incarnate Word",l:"H",tv:"truTV",wp:100,pj:[97,62],tw:100,tpj:[99,59]},
+{d:"Sat. Jan. 2",t:"2027-01-02T18:00:00-07:00",o:"at Iowa State",l:"A",tv:"",sec:1,n:"Big 12 opener",big:1,wp:51,pj:[75,75],even:1,tw:50,tpj:[76,75]},
+{d:"Wed. Jan. 6",t:"2027-01-06T19:00:00-07:00",o:"UCF",l:"H",tv:"",sec:1,wp:93,pj:[91,75],tw:93,tpj:[94,75]},
+{d:"Sat. Jan. 9",t:"2027-01-09T10:00:00-07:00",o:"at Kansas State",l:"A",tv:"",sec:1,wp:94,pj:[91,74],tw:86,tpj:[88,75]},
+{d:"Tue. Jan. 12",t:"2027-01-12T21:00:00-07:00",o:"BYU",l:"H",tv:"",sec:1,wp:83,pj:[90,80],tw:81,tpj:[90,79]},
+{d:"Sat. Jan. 16",t:"2027-01-16T16:00:00-07:00",o:"Arizona State",l:"H",tv:"ESPN or ESPN2",sec:1,n:"Rivalry · Wear Red",big:1,wp:93,pj:[85,69],tw:90,tpj:[84,70]},
+{d:"Fri. Jan. 22",t:"2027-01-22T18:00:00-07:00",o:"at Texas Tech",l:"A",tv:"",sec:1,wp:51,pj:[74,74],even:1,tw:42,tpj:[73,75]},
+{d:"Tue. Jan. 26",t:"2027-01-26T20:00:00-07:00",o:"Utah",l:"H",tv:"",sec:1,n:"Coaches vs. Cancer Night",wp:98,pj:[85,63],tw:97,tpj:[86,64]},
+{d:"Sat. Jan. 30",t:"2027-01-30T18:00:00-07:00",o:"at West Virginia",l:"A",tv:"ESPN or ESPN2",sec:1,wp:55,pj:[76,75],tw:53,tpj:[77,76]},
+{d:"Tue. Feb. 2",t:"2027-02-02T17:00:00-07:00",o:"at Cincinnati",l:"A",tv:"",sec:1,wp:58,pj:[78,76],tw:56,tpj:[78,76]},
+{d:"Sat. Feb. 6",t:"2027-02-06T14:00:00-07:00",o:"Houston",l:"H",tv:"",sec:1,n:"Wear White · tip 2:00 or 2:30",big:1,wp:41,pj:[75,77],tw:51,tpj:[77,76]},
+{d:"Mon. Feb. 8",t:"2027-02-08T19:00:00-07:00",o:"TCU",l:"H",tv:"",sec:1,wp:84,pj:[86,75],tw:86,tpj:[87,74]},
+{d:"Sat. Feb. 13",t:"2027-02-13T18:00:00-07:00",o:"at Arizona State",l:"A",tv:"",sec:1,n:"Rivalry",big:1,wp:81,pj:[82,72],tw:80,tpj:[82,72]},
+{d:"Tue. Feb. 16",t:"2027-02-16T19:00:00-07:00",o:"at Oklahoma State",l:"A",tv:"ESPN or ESPN2",sec:1,wp:61,pj:[84,81],tw:56,tpj:[83,82]},
+{d:"Sat. Feb. 20",t:"2027-02-20T14:00:00-07:00",o:"Kansas",l:"H",tv:"",sec:1,n:"Tip 2:00 or 2:30",big:1,wp:57,pj:[82,80],tw:65,tpj:[83,79]},
+{d:"Mon. Feb. 22",t:"2027-02-22T19:00:00-07:00",o:"at BYU",l:"A",tv:"",sec:1,wp:64,pj:[87,83],tw:54,tpj:[85,83]},
+{d:"Sat. Feb. 27",t:"2027-02-27T12:00:00-07:00",o:"Baylor",l:"H",tv:"",sec:1,wp:83,pj:[83,73],tw:84,tpj:[85,74]},
+{d:"Wed. Mar. 3",t:"2027-03-03T19:00:00-07:00",o:"Colorado",l:"H",tv:"",sec:1,n:"Senior Night",wp:93,pj:[86,70],tw:93,tpj:[87,70]},
+{d:"Sat. Mar. 6",t:"2027-03-06T18:00:00-07:00",o:"at Houston",l:"A",tv:"",sec:1,n:"Regular-season finale · tip 6:00 or 6:30",big:1,wp:21,pj:[71,80],tw:21,tpj:[72,80]},
+{d:"Mar. 9-13",t:"",o:"Big 12 Tournament",l:"N",tv:"ESPN networks",n:"T-Mobile Center, Kansas City",big:1}
+];
+const done=G.filter(g=>g.s),todo=G.filter(g=>!g.s);
+const won=g=>g.s[0]>g.s[1];
+const W=done.filter(won).length,L=done.length-W;
+
+/* Players: per-game stats from Sports-Reference through Dec. 1 (g,min,pts,reb,ast,stl,blk,tov,fg,3p,ft) */
+const P=[
+{n:"8",name:"Ivan Kharchenkov",pos:"F",ht:"6-7",cl:"Sophomore",from:"Munich, Germany",prev:"Bayern Munich",role:"Go-to scorer",rot:1,st:[8,34.1,21.3,7.3,5.4,2.1,0.1,3.4,.545,.440,.722],
+bg:["Joined Bayern Munich's program at 12 and debuted in the German top league at 16, the youngest player to score there since 1998.","Played 23 EuroLeague games for Bayern in 2024-25 as the club won the German title.","Started all 39 games as a freshman on the Final Four team: 10.4 points and 53 steals, sixth-most by an Arizona freshman."],
+hl:["Leads the team in scoring at 21.3, and in assists at 5.4.","Opener vs UCLA: career-high 38 points and 10 rebounds.","Vs No. 3 UConn: 20 points, 7 assists. Vs Colorado State: 24 points, 6 assists, 4 steals.","Hurt his right knee in the Maui final, came back and scored 13 more."],watch:"The knee. He sat against UNO as a precaution. Also turnovers: 3.4 a game is the most on the team."},
+{n:"13",name:"Motiejus Krivas",pos:"C",ht:"7-2",cl:"Senior",from:"Šiauliai, Lithuania",prev:"Žalgiris Kaunas II",role:"The anchor",rot:1,st:[9,28.1,19.6,9.9,2.2,0.6,2.7,2.4,.726,.500,.769],
+bg:["Played for Žalgiris' second team in Lithuania as a teenager.","Missed most of 2024-25 after a foot injury eight games in.","First-team All-Big 12 and All-Defensive in 2025-26: 10.4 points, 8.2 rebounds, 1.9 blocks. Opponents shot 36.7% with him on the floor, the lowest mark in the country.","A projected late first-round pick, he chose to come back for his senior year."],
+hl:["Shooting 72.6% from the field with 2.7 blocks a game.","Maui final: career-highs of 31 points and 17 rebounds on 11 of 13 shooting.","30 points on 10 of 13 vs Cal Poly. 18 and 12 with 4 blocks vs UConn.","Big 12 Player of the Week on Nov. 30. His 20 and 10 vs UNO was his 12th career double-double."],watch:"Defenses packing the paint. UCLA held him to 8 points in the opener."},
+{n:"3",name:"Caleb Holt",pos:"G",ht:"6-5",cl:"Freshman",from:"Huntsville, Ala.",prev:"Prolific Prep (Fla.)",role:"Five-star freshman",rot:1,st:[9,30.3,19.3,7.0,1.4,2.7,0.3,1.6,.545,.406,.830],
+bg:["Consensus five-star and the top shooting guard in the 2026 class. ESPN's No. 4 prospect, the highest-ranked recruit of Lloyd's Arizona tenure.","Played high school ball at Buckhorn (Ala.), Grayson (Ga.) and Prolific Prep. McDonald's All-American.","Played for Lloyd on USA Basketball's gold-medal U19 team. Chose Arizona over Houston, Alabama and Kentucky, citing a culture like Prolific Prep's."],
+hl:["Vs UNO: career-high 31 points and 8 steals, tying the Arizona freshman record Mike Bibby set in 1996.","At Auburn, his home state: 24 points, 9 rebounds, 5 steals.","21 vs Cal Poly, 21 vs Providence, 20 vs Colorado State.","Big 12 Freshman of the Week, Nov. 30."],watch:"His draft stock. Sports Illustrated projects him as a top-five to top-ten pick in 2027."},
+{n:"7",name:"Derek Dixon",pos:"G",ht:"6-5",cl:"Sophomore",from:"Vienna, Va.",prev:"North Carolina",role:"Lead guard",rot:1,st:[9,31.7,12.2,1.9,1.7,0.6,0.0,1.8,.396,.350,.929],
+bg:["Four-star and the No. 44 player in the 2025 class.","Started 16 games as a North Carolina freshman, averaging 6.5 points and 2.7 assists, and scored in double figures down the stretch.","Left after UNC fired Hubert Davis. Committed to Arizona on April 13."],
+hl:["Best free-throw shooter in the rotation at 92.9%.","18 points in the opener at UCLA, including five straight late.","16 vs UConn. 15 with three threes vs UNO."],watch:"His shot. He is at 39.6% from the field."},
+{n:"23",name:"JJ Mandaquit",pos:"G",ht:"6-1",cl:"Sophomore",from:"Hilo, Hawaii",prev:"Washington",role:"Steady hands",rot:1,st:[9,30.0,7.9,2.8,4.1,0.7,0.0,0.8,.463,.467,.905],
+bg:["Started high school at Iolani in Honolulu.","Averaged 5.2 points and 3.2 assists as a Washington freshman.","Three-time USA Basketball gold medalist, including the 2025 U19 team under Lloyd, alongside Holt."],
+hl:["Under one turnover a game, the best mark among the starters.","Vs UNO: 9 assists, 0 turnovers, the first Wildcat to do that since 2017.","Career-high 15 with four threes vs Colorado State, then held the Maui trophy at home in Hawaii."],watch:"Shooting 46.7% from three. Teams that leave him open pay for it."},
+{n:"2",name:"Cameron Holmes",pos:"G",ht:"6-6",cl:"Freshman",from:"Goodyear, Ariz.",prev:"Millennium High",role:"Wing off the bench",rot:1,st:[9,17.0,3.4,1.9,0.8,0.7,0.2,0.6,.343,.077,.750],
+bg:["Four-star wing, No. 29 nationally per 247Sports.","Lloyd's first commitment in the 2026 class, in November 2025.","High school teammate of 2027 signee Adan Diggs."],hl:["13 points on 5 of 9 shooting vs Cal Poly."],watch:"The outside shot: 1 of 13 from three so far."},
+{n:"35",name:"Maksim Brnovic",pos:"F",ht:"6-10",cl:"Freshman",from:"Podgorica, Montenegro",prev:"Žalgiris (Lithuania)",role:"Euro forward",rot:1,st:[9,12.8,2.9,2.4,0.8,0.2,0.0,0.6,.429,.400,.500],
+bg:["Signed in June from the Žalgiris program in Lithuania."],hl:["First career start vs UNO: 6 rebounds and 3 assists in a career-high 24 minutes."],watch:"Minutes when Kharchenkov needs rest."},
+{n:"6",name:"Bryce James",pos:"G",ht:"6-5",cl:"Sophomore",from:"Akron, Ohio",prev:"Sierra Canyon High",role:"Year two",rot:1,st:[6,10.5,2.3,0.5,0.8,1.0,0.2,0.3,.294,.308,null],
+bg:["Son of LeBron James.","Redshirted in 2025-26 and was on the bench for the Final Four run.","Lloyd has kept him away from extra scrutiny and praised his physical growth."],
+hl:["Started the opener and the Cal Poly game.","First college points: a corner three off a Holt pass vs Cal Poly. Finished with 5."],watch:"Defense. A highlight block against NAU set McKale off."},
+{n:"12",name:"Ugnius Jarusevicius",pos:"F",ht:"6-11",cl:"5th year",from:"Alytus, Lithuania",prev:"Nebraska",role:"Veteran big",rot:0,st:[6,7.8,1.7,1.8,0.2,0.3,0.2,0.2,.571,null,1.0],bg:["Fifth-year transfer from Nebraska."],hl:[],watch:"Backup minutes behind Krivas."},
+{n:"30",name:"Evan Otten",pos:"F",ht:"6-11",cl:"Senior",from:"Redmond, Ore.",prev:"Idaho State",role:"Depth big",rot:0,st:[7,6.6,1.0,1.7,0.6,0.1,0.7,0.1,1.0,null,.429],bg:["Transfer from Idaho State."],hl:[],watch:""},
+{n:"0",name:"RJ Godfrey",pos:"F",ht:"6-8",cl:"5th year",from:"Suwanee, Ga.",prev:"Clemson, Georgia",role:"Awaiting eligibility",rot:0,out:1,st:null,bg:["Helped Clemson reach the 2024 Elite Eight, a run that included a win over Arizona.","Averaged a career-high 12.0 points and 5.3 rebounds on 61.1% shooting for Clemson last season.","Seeking a fifth season under the NCAA's five-for-five rule. A court ordered Arizona to certify him; the NCAA has not cleared him."],hl:[],watch:"The Dec. 16 hearing. See Storylines."},
+{n:"20",name:"Mabil Mawut",pos:"F",ht:"6-11",cl:"Sophomore",from:"Bor, South Sudan",prev:"Our Savior Lutheran (N.Y.)",role:"Development",rot:0,st:[1,3.0,2.0,1.0,0,0,0,0,.5,null,null],bg:["A long-term prospect Arizona expects to grow into a role."],hl:[],watch:""},
+{n:"22",name:"Addison Arnold",pos:"G",ht:"6-3",cl:"Junior",from:"Simi Valley, Calif.",prev:"Royal High",role:"Depth",rot:0,st:[5,2.6,0.8,0.6,0.2,0.4,0,0.2,1.0,null,1.0],bg:[],hl:[],watch:""},
+{n:"14",name:"Endurance Aiyamenkhue",pos:"F",ht:"6-11",cl:"Freshman",from:"Amsterdam, Netherlands",prev:"Ratiopharm Ulm (Germany)",role:"Development",rot:0,st:[3,2.0,0,0,0,0,0,0,0,null,null],bg:["Signed in May from German club Ratiopharm Ulm."],hl:[],watch:""},
+{n:"11",name:"Jackson Cook",pos:"G",ht:"6-3",cl:"Senior",from:"Oxford, England",prev:"Montverde Academy",role:"Walk-on",rot:0,st:[1,0.0,0,0,0,0,0,0,null,null,null],bg:[],hl:[],watch:""},
+{n:"21",name:"Joaquin Rigdon",pos:"G",ht:"6-3",cl:"Freshman",from:"Costa Mesa, Calif.",prev:"",role:"Walk-on",rot:0,st:[1,0.0,0,0,0,0,0,0,null,null,null],bg:[],hl:[],watch:""}
+];
+const COACH_URL="https://arizonawildcats.com/sports/mens-basketball/coaches";
+const STAFF=[
+{id:"lloyd",grp:"coach",head:1,em:"📋",name:"Tommy Lloyd",role:"Head Coach",ini:"TL",line:"Sixth season. Two-time national Coach of the Year. Turned down North Carolina in April.",
+ facts:[["Hometown","Kelso, Wash."],["Born","Dec. 21, 1974"],["College","Walla Walla CC, Whitman"],["Hired","April 14, 2021"]],
+ big:[["156-37","Arizona record"],["148","Wins in first five seasons, an NCAA record"],["2","National Coach of the Year awards"],["2030-31","Contract runs through"]],
+ rec:[["2021-22","Pac-12","33-4","Pac-12 regular season and tournament champions. Sweet 16."],["2022-23","Pac-12","28-7","Pac-12 tournament and Maui champions."],["2023-24","Pac-12","27-9","Pac-12 regular season champions. Sweet 16."],["2024-25","Big 12","24-13","Big 12 tournament final. Sweet 16."],["2025-26","Big 12","36-3","Big 12 double. Final Four. School record for wins."],["2026-27","Big 12","8-1","Maui champions. In progress."]],
+ path:[["1995","Walla Walla CC, All-NWAACC East"],["Later","Whitman College, biology degree"],["1997, 1999","Played pro in Brisbane and Düsseldorf"],["2000-01","Gonzaga, administrative assistant"],["2001-21","Gonzaga, assistant under Mark Few"],["April 2021","Arizona, head coach"]],
+ bg:["In 20 seasons at Gonzaga the Zags went 578-109 and made every NCAA Tournament, with two title-game trips.","Recruited Domantas Sabonis, Rui Hachimura, Kelly Olynyk, Ronny Turiaf and Kevin Pangos to Gonzaga.","Coached USA Basketball to U18 AmeriCup gold in 2024 and U19 World Cup gold in 2025, with Holt and Mandaquit on the 2025 team."],
+ lsu:["His son Liam is Arizona's director of video and scouting after playing his fifth season at Arizona.","His April 2026 deal averages $7.5 million and has him report to the university president."],
+ dyk:"Lloyd's 61 wins in his first two seasons are the most by any head coach in NCAA history.",
+ q:["I'm staying at Arizona.","Tommy Lloyd, April 3, 2026"],url:COACH_URL},
+{id:"murphy",grp:"coach",em:"📋",name:"Jack Murphy",role:"Associate Head Coach",ini:"JM",line:"Arizona alum who started as Lute Olson's team manager. Former Northern Arizona head coach.",
+ facts:[["Born","Las Vegas"],["Alma mater","Arizona"],["Joined staff","2019"],["Season","8th"]],
+ big:[["8","Years on Lute Olson's staff"],["7","Seasons as NAU head coach"]],
+ rec:[["Northern Arizona","2012-19","78-149","Tied the school record for wins in 2015."]],
+ path:[["Olson era","Arizona: manager, recruiting coordinator, video and operations"],["Later","Memphis and NBA assistant stints"],["2012-19","Northern Arizona, head coach"],["2019","Arizona, associate head coach under Sean Miller"],["2021","Retained by Lloyd"]],
+ bg:["Held practice pads against Loren Woods as a student manager.","Named to Silver Waves Media's 2026 list of the most impactful high-major assistants."],
+ lsu:["Introduced Brandon Chappell, his former NAU graduate assistant, to Lloyd at a recruiting event."],url:COACH_URL},
+{id:"benson",grp:"coach",em:"📋",name:"TJ Benson",role:"Assistant Coach & Recruiting Coordinator",ini:"TB",line:"Third season as an assistant. Came with Lloyd in 2021.",
+ facts:[["Played","Grand Canyon, Weber State"],["Pro","Brazil"],["Joined Arizona","2021"],["Assistant since","2024"]],
+ path:[["Earlier","Grand Canyon, assistant and director of operations, seven seasons"],["2021","Arizona, joins Lloyd's first staff"],["2024","Arizona, promoted to assistant coach"]],
+ bg:["Moved into the assistant role when Riccardo Fois left for the Sacramento Kings."],url:COACH_URL},
+{id:"chappell",grp:"coach",em:"📋",name:"Brandon Chappell",role:"Assistant Coach",ini:"BC",line:"Second season. Former Texas assistant. Key relationship in landing Holt.",
+ facts:[["Before","Texas, three seasons"],["Joined Arizona","2025"],["Replaced","Steve Robinson"],["Season","2nd"]],
+ path:[["Earlier","Northern Arizona, graduate assistant under Jack Murphy"],["2022-25","Texas, assistant under Rodney Terry"],["2025","Arizona, assistant coach"]],
+ bg:["Holt named his relationship with Chappell as part of choosing Arizona.","Named to Silver Waves Media's 2026 list of most impactful high-major assistants."],url:COACH_URL},
+{id:"manning",grp:"coach",em:"📋",name:"Evan Manning",role:"Assistant Coach",ini:"EM",line:"Second season as an assistant after running basketball operations.",
+ facts:[["Before","Director of basketball operations"],["Season","2nd as assistant"]],
+ path:[["Earlier","Arizona, director of basketball operations"],["2025","Arizona, promoted to assistant coach"]],bg:["Promoted from inside Lloyd's program."],url:COACH_URL},
+{id:"pangos",grp:"coach",em:"📋",name:"Kevin Pangos",role:"Assistant Coach",ini:"KP",line:"New this season. Former WCC Player of the Year at Gonzaga, then a EuroLeague career.",
+ facts:[["Played","Gonzaga"],["Recruited by","Tommy Lloyd"],["Joined","October 2026"],["Season","1st"]],
+ path:[["College","Gonzaga, while Lloyd was an assistant"],["Pro","Long European career, including the EuroLeague"],["Oct. 2026","Arizona, assistant coach"]],
+ bg:["Lloyd recruited him to Gonzaga, one of the international stars of that era."],url:COACH_URL}
+];
+STAFF.push(
+{id:"king",grp:"support",em:"🏢",name:"Matt King",role:"President of Basketball Operations",line:"Runs the business side of the program.",facts:[["Title","President of basketball ops"]],path:[["2024","Joins Lloyd's staff"]],bg:["Part of the front office that handles roster building in the revenue-sharing era."],url:COACH_URL},
+{id:"liam",grp:"support",em:"🎥",name:"Liam Lloyd",role:"Director of Video & Scouting",line:"The coach's son. Played at Grand Canyon, NAU and Arizona.",facts:[["Played","GCU, NAU, Arizona"],["Career games","110"]],path:[["2020-22","Grand Canyon, player"],["2022-24","Northern Arizona, player"],["Fifth year","Arizona, player"],["Now","Arizona, director of video and scouting"]],bg:["Scored 447 points in 110 college games with 57 starts."],url:COACH_URL},
+{id:"torres",grp:"support",em:"🗂️",name:"Austin Torres",role:"Director of Basketball Operations",line:"Travel, schedules and daily logistics.",facts:[["Title","Director of operations"]],path:[["Now","Arizona"]],bg:[],url:COACH_URL},
+{id:"rounds",grp:"support",em:"💪",name:"Christopher Rounds",role:"Performance Enhancement",line:"Strength and conditioning for the program.",facts:[["Title","Assoc. head director of performance enhancement"]],path:[["Now","Arizona"]],bg:[],url:COACH_URL},
+{id:"kokoskie",grp:"support",em:"🩺",name:"Justin Kokoskie",role:"Athletic Trainer",line:"Keeps the rotation healthy.",facts:[["Title","Athletic trainer"]],path:[["Now","Arizona"]],bg:[],url:COACH_URL},
+{id:"richards",grp:"support",em:"🎬",name:"Chris Richards",role:"Creative Director",line:"The program's video and social content.",facts:[["Title","Men's basketball creative director"]],path:[["Now","Arizona"]],bg:[],url:COACH_URL},
+{id:"drf",grp:"lead",em:"🏛️",name:"Desireé Reed-Francois",role:"Director of Athletics",line:"Closed the ALKEME naming deal and Lloyd's extension.",facts:[["Role","Athletic director"]],path:[["Feb. 2026","Announces McKale Center at ALKEME Arena"],["April 2026","Lloyd extension through 2030-31"]],bg:["Called Lloyd \"the best coach in college basketball\" when the extension was announced."],url:"https://arizonawildcats.com/"},
+{id:"garimella",grp:"lead",em:"🎓",name:"Suresh Garimella",role:"President, University of Arizona",line:"Lloyd now reports directly to him.",facts:[["Role","University president"]],path:[["April 2026","Lloyd's new deal moves his reporting line to the president"]],bg:[],url:"https://www.arizona.edu/"}
+);
+
+const TEAM={lsu:{pts:88.3,fg:51.6,tp:37.7,ft:77.6,reb:39.3,ast:17.0,stl:8.4,blk:4.1,tov:11.4},opp:{pts:73.3,fg:39.1,tp:32.9,ft:72.6,reb:33.4,ast:12.7,stl:6.7,blk:3.7,tov:11.9}};
+const KP=[["Overall rank","No. 6",""],["Net rating","+29.93",""],["Adjusted offense","125.8","4"],["Adjusted defense","95.9","20"],["Tempo","71.4","40"],["Luck","+.014","169"],["Schedule strength","+10.86","29"]];
+const TR=[["T-Rank","No. 5",""],["Adjusted offense","124.5","4"],["Adjusted defense","95.8","13"],["Effective FG%","58.4","20"],["Opponent eFG%","46.2","49"],["Turnover rate","15.7","71"],["Turnovers forced","16.3","245"],["Offensive rebound %","32.1","167"],["Opp. offensive rebound %","29.6","106"],["Free throw rate","43.1","66"],["2-point %","59.5","24"],["Opponent 2-point %","43.7","19"],["3-point %","37.7","47"],["Opponent 3-point %","32.9","189"],["3-point attempt rate","36.1","289"]];
+const MAKE=[["Bart Torvik",99.9,"Average seed 2.2. Includes a 16.1% chance of the Big 12 automatic bid."]];
+const ODDS=[{h:"Projected record",f:"25-7",s:"From KenPom ratings, with 13-5 in the Big 12. Torvik says 24-8."},{h:"Win the title",f:"+1600",s:"Best price, BetMGM and FanDuel. About a 5.9% implied chance."}];
+const PROJ=[["Bart Torvik","Seed 2.2 on average","Dec. 3"],["ESPN, Joe Lunardi","No. 1 seed","Mid-Aug."],["ESPN, Lunardi first look","No. 2 seed, West","April"]];
+const TITLE=[["BetMGM","+1600"],["FanDuel","+1600"],["Caesars","+1700"],["Bet365","+1800"],["DraftKings","+2300"]];
+const TERMS=[["Bear Down","Arizona's battle cry since 1926. Also the gym, the famous song and how fans say hello and goodbye."],["The Cats","What everyone in Tucson calls the team. Answer \"Bear Down\" with \"Go Cats.\""],["ZonaZoo","The student section, named in a 2002 contest. It stands all game."],["Five-for-five","The NCAA's new eligibility model: five years to play five seasons. At the center of the Godfrey case."],["The paint","The lane under the basket. Arizona scores most of its points there."],["Net rating","Points scored minus points allowed per 100 possessions, adjusted for opponent. KenPom and Torvik publish it."],["Effective FG%","Field goal percentage with threes counted as 1.5 makes."],["NET","The NCAA's official ranking, used by the selection committee to sort teams and quadrants."],["Quad 1 win","A win over a strong opponent, graded by location. The committee counts these."],["Opening Round","The 12 games that start the 76-team tournament."],["Transfer portal","How college players change schools. Dixon, Mandaquit and Godfrey came through it."],["ASU rivalry","Arizona vs Arizona State. The Territorial Cup is the football trophy. In basketball it means two games: Jan. 16 at McKale and Feb. 13 in Tempe."],["Hall of Fame Series","Neutral-site showcase games. Arizona plays three this season: Las Vegas, New York and Phoenix."],["McKale","The arena since 1973. Officially McKale Center at ALKEME Arena since February 2026."]];
+const LOG=[{v:"1.1",d:"Dec. 3, 2026",i:["KenPom first: game win chances now come from KenPom ratings, with Torvik as a second opinion.","Wildcat Hoops brand in one red. Paw and claw marks replace most cactus art; the cover keeps its light-blue saguaros.","New Inside the Den section: the WC, ZonaZoo rules, dirt sheets, Point Guard U, Rufus, Wilbur and Wilma, Tempe Normal, guarding the A.","Rumor Mill rebuilt from the Bear Down Wildcats board and On3 thread titles. New fan source list.","Fixes: official fight song, Bear Down Gym dedicated 1927, six honored jerseys, Godfrey subpoena ruling and Dec. 16 hearing, naming deal wording."]},{v:"1.0",d:"Dec. 3, 2026",i:["First edition, modeled on the LSU Hoops program: cover with Road to Kansas City and poll ride, schedule with Torvik odds and St. John's scouting report, roster and staff cards, stats, March odds, How Arizona plays, The Legend of Bear Down, storylines and Rumor Mill, Future Wildcats, Tradition, fan guide."]}];
+const SRCS=[["Results, box scores, player stats","Sports-Reference; Arizona Athletics recaps","Dec. 3"],["Schedule, times, TV","Arizona Athletics; CBS Sports; Wikipedia","Dec. 3"],["Win odds, projected scores","Our estimate from KenPom ratings; Torvik as second opinion","Dec. 3"],["KenPom ratings","KenPom home page","Dec. 3"],["T-Rank, bracket odds","Bart Torvik","Dec. 3"],["Bracket projections","Bart Torvik; ESPN Lunardi via On3 and Arizona Sports","Dec. 3"],["Title odds","VegasInsider","About Oct. 30"],["Roster and staff","Arizona Athletics; player bios; school releases","Dec. 3"],["Polls","AP Top 25 via Yahoo, Arizona Sports, Arizona Athletics","Nov. 30"],["Godfrey case","Arizona Daily Star; KVOA; AP; Daily Wildcat","Dec. 3"],["Opponent scouting","Sports-Reference; St. John's Athletics; AP","Dec. 3"],["Bear Down, McKale, rafters","University of Arizona; Alumni Association; Arizona Daily Star; Daily Wildcat; AllSportsTucson","Dec. 3"],["Rumor Mill","Bear Down Wildcats board; On3 thread titles; ESPN; Arizona Daily Star","Dec. 3"],["Inside the Den","University of Arizona; Daily Wildcat; Arizona Daily Star; AllSportsTucson","Dec. 3"]];
+
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+const posName={G:"Guard",F:"Forward",C:"Center"};
+const locName={H:"Home",A:"Away",N:"Neutral"};
+const li=a=>a&&a.length?`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:"";
+const jersey=n=>`<svg class="jersey" viewBox="0 0 64 72" aria-hidden="true"><use href="#i-jersey"/><text x="32" y="${n.length>1?50:51}" text-anchor="middle" font-family="Graduate,serif" font-size="${n.length>1?22:26}" fill="#fff">${esc(n)}</text></svg>`;
+const trail=(k,ic="cactus")=>Array.from({length:k},()=>ic==="paw"?'<svg viewBox="0 0 32 32"><use href="#i-paw"/></svg>':'<svg viewBox="0 0 22 34"><use href="#i-cactus"/></svg>').join("");
+const pct=v=>v==null?"–":(v>=1?"100.0":(v*100).toFixed(1));
+const tmFmt=t=>new Date(t).toLocaleTimeString("en-US",{hour:"numeric",minute:"2-digit",timeZone:TZ});
+const nextG=()=>{const now=Date.now();return todo.find(g=>g.t&&new Date(g.t).getTime()>now-3*3600e3)||todo[0];};
+const NX=nextG();
+const short=s=>s.replace(/^(at |vs )/,"").replace(/^No\. \d+ /,"");
+let PK={};try{PK=JSON.parse(localStorage.getItem("zonaPicks")||"{}")}catch(e){PK={}}
+const pjText=g=>(g.even?`KenPom ratings call it even, ${g.pj[0]}-${g.pj[1]}`:`KenPom ratings project Arizona ${g.pj[0]}, ${short(g.o)} ${g.pj[1]}`)+(g.tw!=null?`. Torvik: ${g.tw}%, ${g.tpj[0]}-${g.tpj[1]}`:"");
+
+/* header strip, cover */
+$("strip").innerHTML=`<span class="s-rec"><b>${W}-${L}</b> · AP ${esc(RANK.ap)}<span class="s-co"> · Coaches ${esc(RANK.coach)}</span></span><span class="s-ed">${esc(EDITION.label)} edition</span><span class="s-l5">Last 5</span><span class="form" aria-label="Last five games: ${done.slice(-5).map(g=>won(g)?"win":"loss").join(", ")}">${done.slice(-5).map(g=>`<i class="${won(g)?"":"l"}">${won(g)?"W":"L"}</i>`).join("")}</span><span class="s-nx">Next: <a href="#schedule" style="margin-left:6px">${esc(NX.o)}, ${esc(NX.d)}${NX.tv?", "+esc(NX.tv):""}</a></span>`;
+$("score").innerHTML=`<div><b>${W}-${L}</b><span>Record</span></div><div><b>${esc(RANK.ap)}</b><span>${esc(RANK.asof)}</span></div><div><b>No. 6</b><span>KenPom</span></div>`;
+$("tkO").textContent=short(NX.o).toUpperCase();$("tkD").textContent=NX.d+(NX.tv?" · "+NX.tv:"");$("tkV").textContent=NX.l==="H"?"McKALE":NX.l==="A"?"AWAY":"NEUTRAL";
+$("foot").textContent=`${EDITION.label} edition (version ${VERSION}). New editions every Monday; next one ${EDITION.nextLabel}. Built for personal use from Arizona Athletics, Sports-Reference, KenPom, Bart Torvik, AP, ESPN, CBS Sports, Sports Illustrated, the Arizona Daily Star, AllSportsTucson, Arizona Desert Swarm, the Daily Wildcat and the Bear Down Wildcats message board. Bear Down.`;
+
+{const nx=new Date(EDITION.next+"T23:59:00-07:00").getTime();if(Date.now()>nx+2*864e5){const el=$("stale");el.hidden=false;el.textContent=`This is the ${EDITION.label} edition. Scores, stats and polls since then are not in yet. Editions come out on Mondays.`;}}
+const gcal=g=>{if(!g.t)return"";const a=new Date(g.t),b=new Date(a.getTime()+2*3600e3);const f=x=>x.toISOString().replace(/[-:]/g,"").replace(/\.\d{3}/,"");return`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent("Arizona basketball: "+g.o)}&dates=${f(a)}/${f(b)}&details=${encodeURIComponent((g.tv?"TV: "+g.tv+". ":"")+(g.n||""))}`;};
+
+/* next game card + countdown */
+const drawNext=()=>{
+ const g=NX;let cd="";
+ if(g.t){const ms=new Date(g.t).getTime()-Date.now();if(ms>0){const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);cd=`<div class="cd" role="timer" aria-label="Tip-off in ${d} days ${h} hours ${m} minutes"><div><b>${d}</b><span>days</span></div><div><b>${h}</b><span>hours</span></div><div><b>${m}</b><span>min</span></div></div>`;}else cd=`<p><b>Tip-off time has passed.</b> Results update after the game.</p>`;}
+ $("nextCard").innerHTML=`<div class="next"><div><small>Next game · ${locName[g.l]}</small><h3>${esc(g.o)}</h3><small>${esc(g.d)} · ${g.t?tmFmt(g.t)+" Tucson time":"Time TBA"} · ${esc(g.tv||"TV TBA")}</small>${g.n?`<small>${esc(g.n)}</small>`:""}${cd}<p style="margin-top:8px">${g.t?`<a class="btn" href="${gcal(g)}">Add to calendar</a>`:""}</p></div><div>${g.wp!=null?`<small>Win chance, KenPom-based</small><b class="num" style="font-size:48px;color:#fff;display:block">${g.wp}%</b><div class="wp" style="background:#2c4c80"><i style="width:${g.wp}%;background:var(--red)"></i></div><small style="margin-top:8px">${esc(pjText(g))}</small>`:""}</div></div>`;
+};
+drawNext();setInterval(drawNext,60000);
+
+/* schedule summary */
+const odd=todo.filter(g=>g.wp!=null);
+const exp=odd.reduce((a,g)=>a+g.wp/100,0);
+const secExp=todo.filter(g=>g.sec).reduce((a,g)=>a+g.wp/100,0);
+const toss=odd.filter(g=>g.wp>=40&&g.wp<=60).length;
+const projW=Math.round(W+exp),projL=Math.round(L+odd.length-exp);
+$("schedSum").innerHTML=`<div><b>${W}-${L}</b><span>Record so far</span></div><div><b>${projW}-${projL}</b><span>Projected finish, from game odds</span></div><div><b>${Math.round(secExp)}-${18-Math.round(secExp)}</b><span>Projected Big 12 record</span></div><div><b>${toss}</b><span>Toss-up games (40-60%)</span></div>`;
+
+let view="U",sf="all";
+const FU=[["all","All"],["H","Home"],["A","Away and neutral"],["sec","Big 12"],["toss","Toss-ups"],["big","Must-watch"]];
+const FR=[["all","All"],["H","Home"],["A","Away and neutral"],["close","Close games"]];
+const drawFilters=()=>{const f=view==="U"?FU:FR;$("schedFilters").innerHTML=f.map(([k,l])=>`<button class="chip sf" data-k="${k}" aria-pressed="${k===sf}">${l}</button>`).join("");};
+const keep=g=>{if(sf==="all")return true;if(sf==="H")return g.l==="H";if(sf==="A")return g.l!=="H";if(sf==="sec")return g.sec;if(sf==="toss")return g.wp!=null&&g.wp>=40&&g.wp<=60;if(sf==="big")return g.big;if(sf==="close")return g.s&&(Math.abs(g.s[0]-g.s[1])<=6||g.ot);return true;};
+const mon=g=>g.t?new Date(g.t).toLocaleString("en-US",{month:"long",timeZone:TZ}):"March";
+const drawSched=()=>{
+ const list=(view==="U"?todo:done.slice().reverse()).filter(keep);
+ $("schedNote").textContent=view==="U"?`Win chance and projected score: our estimate from KenPom ratings (KenPom's own game picks are for subscribers). Torvik's number is in each game's details. Refreshed each Monday. Times are Tucson time. Results through ${EDITION.thru}. Tap a game for details and a calendar link.`:"Tap a game for its box score.";
+ if(!list.length){$("schedList").innerHTML=`<p style="text-align:center">No games match this filter.</p>`;return;}
+ let last="",h="";
+ list.forEach(g=>{const m=mon(g);if(view==="U"&&m!==last){h+=`<div class="month">${m}</div>`;last=m;}
+  const i=G.indexOf(g);
+  const played=!g.s&&g.t&&new Date(g.t).getTime()<Date.now()-3*3600e3;
+  const res=played?`<span class="r">Played<small>score next edition</small></span>`:g.s?`<span class="r ${won(g)?"w":"l"}">${won(g)?"W":"L"} ${g.s[0]}-${g.s[1]}${g.ot?` <small>${g.ot}</small>`:""}</span>`:`<span class="r">${g.wp!=null?g.wp+"%":"–"}<small>${g.wp!=null?"win chance":""}</small></span>`;
+  const mid=g.s?`<span class="wpw"><small style="color:var(--soft);font-size:14px">${esc(g.tv)}</small></span>`:(g.wp!=null?`<span class="wpw" aria-hidden="true"><span class="wp"><i style="width:${g.wp}%"></i><em></em></span></span>`:`<span class="wpw"></span>`);
+  h+=`<button class="gm${g.big?" big":""}" data-i="${i}" aria-label="${esc(g.d)}, ${esc(g.o)}, ${g.s?(won(g)?"won ":"lost ")+g.s[0]+" to "+g.s[1]:(g.wp!=null?g.wp+" percent win chance":"")}"><span class="d">${esc(g.d)}</span><span class="o"><b>${esc(g.o)}</b>${g.l==="H"?'<span class="tag">Home</span>':""}${g.sec?'<span class="tag sec">Big 12</span>':""}<small>${esc(g.n||(g.s?"":g.tv))}${!g.s&&g.n&&g.tv?" · "+esc(g.tv):""}</small>${PK[i]?`<span class="mypick">Your pick: ${PK[i]==="W"?"Arizona wins":"Arizona loses"}</span>`:""}</span>${mid}${res}</button>`;});
+ $("schedList").innerHTML=h;
+};
+const setView=v=>{view=v;sf="all";$("segU").setAttribute("aria-selected",v==="U");$("segR").setAttribute("aria-selected",v==="R");drawFilters();drawSched();};
+$("segU").addEventListener("click",()=>setView("U"));$("segR").addEventListener("click",()=>setView("R"));
+$("schedFilters").addEventListener("click",e=>{const b=e.target.closest(".sf");if(!b)return;sf=b.dataset.k;drawFilters();drawSched();});
+drawFilters();drawSched();
+
+/* weekly dose, polls, recruits, scout */
+$("doseWk").textContent=`${EDITION.label}. Results through ${EDITION.thru}. Next edition ${EDITION.nextLabel}.`;
+$("dose").innerHTML=NEWS.map(n=>`<div><b>${esc(n[0])}</b><span>${esc(n[1])}</span></div>`).join("");
+$("polls").innerHTML=POLLS.map(p=>{const r=(26-+p[1])/25*100;return`<div><b>${esc(p[1])}</b><i style="height:${Math.max(r,3)}%"></i><span>${esc(p[0])}</span></div>`;}).join("");
+$("polls").setAttribute("aria-label","AP rank by week: "+POLLS.map(p=>p[0]+" No. "+p[1]).join(", "));$("polls").setAttribute("role","img");
+$("recruits").innerHTML=RECRUITS.map(r=>`<div class="card"><b style="font:800 26px 'Big Shoulders Display',sans-serif;display:block">${esc(r[0])}</b><small style="color:var(--soft);display:block;font-size:15px">${esc(r[1])} · ${esc(r[2])} · ${esc(r[3])}</small><span style="display:inline-block;margin:8px 0;font:700 13px 'Source Sans 3';background:var(--red);color:#fff;padding:2px 8px">Five-star · Signed Nov. 16</span><p style="margin:0">${esc(r[4])}</p></div>`).join("");
+const WEEK=todo.filter(g=>g.t&&new Date(g.t)<new Date(EDITION.weekEnd));
+const ojersey=(sc,n)=>`<svg class="jersey" viewBox="0 0 64 72" aria-hidden="true"><path d="M20 2h24l4 6 14 8-6 16-8-4v42H16V28l-8 4-6-16 14-8z" fill="${sc.c1}" stroke="${sc.c3}" stroke-width="2.5" stroke-linejoin="round"/><path d="M24 2c2 7 14 7 16 0" fill="none" stroke="${sc.c3}" stroke-width="2.5"/><text x="32" y="${n.length>1?50:51}" text-anchor="middle" font-family="Graduate,serif" font-size="${n.length>1?22:26}" fill="${sc.c2}">${esc(n||"")}</text></svg>`;
+const scoutCard=(g,sc,k)=>`<article class="sc" style="--c1:${sc.c1};--c2:${sc.c2};--c3:${sc.c3}">
+ <header class="sch"><div><small>${esc(g.d)} · ${esc(g.tv)} · ${esc(g.n||"")}</small><h3>${esc(short(g.o))}</h3><small>${esc(sc.rec)} · ${esc(sc.conf)} · Coach ${esc(sc.coach)}</small></div><b class="scwp">${g.wp!=null?g.wp+"%":""}<small style="display:block">${g.wp!=null?"Arizona win chance":""}</small></b></header>
+ <div class="scteam">${sc.team.map(t=>`<div><span>${esc(t[0])}</span><b>${esc(t[1])}</b></div>`).join("")}</div>
+ <h4>${esc(sc.lineupLabel)} <span class="hint">Tap a player for more</span></h4>
+ <ul class="lineup">${sc.players.map((p,pi)=>`<li><button class="pl" aria-expanded="false" aria-controls="sp-${k}-${pi}">${ojersey(sc,p.n)}<span class="pln"><b>${esc(p.name)}</b><small>${esc([p.pos,p.cl,p.from].filter(Boolean).join(" · "))}</small></span><span class="pll">${esc(p.line)}</span><span class="chev" aria-hidden="true">＋</span></button><div class="pld" id="sp-${k}-${pi}" hidden>${p.st.length?`<div class="plst">${p.st.map(x=>`<div><span>${esc(x[0])}</span><b>${esc(x[1])}</b></div>`).join("")}</div>`:""}<p>${esc(p.note)}</p></div></li>`).join("")}</ul>
+ <p class="bench"><b>Bench and notes:</b> ${esc(sc.bench)}</p>
+ <h4>Keys to the game</h4>${li(sc.keys)}
+ <p class="src">Sources: ${esc(sc.src)}</p></article>`;
+$("scout").innerHTML=WEEK.length?`<h3 class="wkh">🐾 This Week: Scouting Report${WEEK.length>1?"s":""}</h3><div class="scs">${WEEK.map((g,k)=>{const sc=SCOUT.find(x=>x.o===short(g.o));return sc?scoutCard(g,sc,k):`<article class="sc"><header class="sch" style="--c1:#0C234B;--c2:#fff;--c3:#AB0520"><div><small>${esc(g.d)}</small><h3>${esc(g.o)}</h3></div></header><p style="padding:0 16px">Scouting report coming in the next edition.</p></article>`;}).join("")}</div>`:"";
+$("scout").addEventListener("click",e=>{const b=e.target.closest(".pl");if(!b)return;const d=document.getElementById(b.getAttribute("aria-controls"));const o=b.getAttribute("aria-expanded")!=="true";b.setAttribute("aria-expanded",o);d.hidden=!o;b.querySelector(".chev").textContent=o?"－":"＋";});
+
+$("rumors").innerHTML=RUMORS.slice().sort((a,b)=>b.h-a.h).slice(0,6).map(r=>`<article class="rm"><div class="heat" aria-label="Heat ${r.h} of 5">${[1,2,3,4,5].map(n=>`<i class="${n<=r.h?"on":""}"></i>`).join("")}<span style="margin-left:6px">Heat ${r.h}/5</span></div><h3>${esc(r.t)}</h3><p style="margin:0">${esc(r.c)}</p><p class="real"><b>Reality check:</b> ${esc(r.r)}</p><p class="src"><a href="${esc(r.u)}">${esc(r.src)}</a></p></article>`).join("");
+
+$("rafters").innerHTML=RAFTERS.map(r=>`<div class="raf"><svg viewBox="0 0 64 72" aria-hidden="true"><use href="#i-jersey"/><text x="32" y="50" text-anchor="middle" font-family="Graduate,serif" font-size="22" fill="#fff">${esc(r[0])}</text></svg><b>${esc(r[1])}</b><small>No. ${esc(r[0])} · ${esc(r[2])}</small><small style="margin-top:6px">${esc(r[3])}</small></div>`).join("");
+$("lgRec").innerHTML=`<div class="home">${ERAS.home.map(e=>`<div><b>${esc(e[1])}</b><span>${esc(e[0])}</span></div>`).join("")}</div><div class="road"><span>Final Fours:</span>${ERAS.ff.map(y=>`<b>${esc(y)}</b>`).join("")}</div>`;
+$("lgNav").innerHTML=SAGA.map((b,i)=>`<button type="button" data-k="${i}"><span class="e" aria-hidden="true">${b.ic}</span><span class="l">${esc(b.sh)}</span><span class="sr">: ${esc(b.t)}</span></button>`).join("");
+$("lgNav").onclick=e=>{const k=e.target.closest("button")?.dataset.k;if(k!=null){const el=$("bk"+k);el.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});el.focus({preventScroll:true})}};
+$("saga").innerHTML=SAGA.map((b,i)=>`<article class="bk${b.cls?" "+b.cls:""}" id="bk${i}" tabindex="-1"><div class="ic" aria-hidden="true">${b.ic}</div><span class="tagb${b.cls==="gold"?"":" blue"}">${esc(b.tg)}</span><div class="era">${esc(b.era)}</div><h3>${esc(b.t)}</h3><div class="when">${esc(b.w)}</div>${b.p.map(x=>`<p>${esc(x)}</p>`).join("")}${b.r?`<table class="szn"><caption class="sr">Records</caption><tbody>${b.r.map(r=>`<tr><th scope="row">${esc(r[0])}</th><td>${esc(r[1])}</td><td class="rc">${esc(r[2])}</td><td class="nt">${esc(r[3])}</td></tr>`).join("")}</tbody></table>`:""}${b.q?`<blockquote>💬 "${esc(b.q[0])}"<small>${esc(b.q[1])}</small></blockquote>`:""}${b.x?`<div class="wacky"><b>👀 Side note: </b>${esc(b.x)}</div>`:""}</article>`).join("");
+$("lore").innerHTML=LORE.map(l=>`<div><dt>${esc(l[0])}</dt><dd>${esc(l[1])}</dd></div>`).join("");
+$("trail1").innerHTML=trail(7);$("trail2").innerHTML=trail(7,"paw");
+
+/* fan picks, kept in this browser only */
+const savePK=()=>{try{localStorage.setItem("zonaPicks",JSON.stringify(PK))}catch(e){}};
+const drawPickSum=()=>{const v=Object.values(PK);const w=v.filter(x=>x==="W").length,l=v.filter(x=>x==="L").length;
+ $("pickSum").textContent=v.length?`Your picks: Arizona goes ${W+w}-${L+l} if you're right (${w} ${w===1?"win":"wins"} and ${l} ${l===1?"loss":"losses"} picked). Homer meter: ${Math.round(w/v.length*100)}%. KenPom-based projection: ${projW}-${projL}.`:"Make your own picks: tap any upcoming game. Picks stay on this device.";};
+
+/* dialog */
+const dlg=$("dlg");let opener=null;
+const show=()=>{opener=document.activeElement;try{dlg.showModal()}catch(e){dlg.setAttribute("open","")}$("dX").focus();};
+const close=()=>{dlg.close();};
+dlg.addEventListener("close",()=>{if(opener&&opener.focus)opener.focus();});
+$("dX").addEventListener("click",close);
+dlg.addEventListener("click",e=>{if(e.target===dlg)close();});
+
+const BOXH=["FG","3PT","FT","Off. reb","Rebounds","Assists","Steals","Blocks","Turnovers","Fouls"];
+const boxRows=g=>{const a=g.lsu,b=g.opp;const pr=(m,x)=>`${m}-${x}`;const r=[[pr(a[0],a[1])+` (${(a[0]/a[1]*100).toFixed(0)}%)`,pr(b[0],b[1])+` (${(b[0]/b[1]*100).toFixed(0)}%)`],[pr(a[2],a[3]),pr(b[2],b[3])],[pr(a[4],a[5]),pr(b[4],b[5])],[a[6],b[6]],[a[7],b[7]],[a[8],b[8]],[a[9],b[9]],[a[10],b[10]],[a[11],b[11]],[a[12],b[12]]];return r.map((x,i)=>`<tr><th scope="row">${BOXH[i]}</th><td>${x[0]}</td><td>${x[1]}</td></tr>`).join("");};
+const fourF=g=>{const a=g.lsu,b=g.opp;
+ const efg=x=>(x[0]+0.5*x[2])/x[1]*100, tov=x=>x[11]/(x[1]+0.44*x[5]+x[11])*100, ftr=x=>x[5]/x[1]*100;
+ const orb=(x,y)=>x[6]/(x[6]+(y[7]-y[6]))*100;
+ const R=[["Shooting (eFG%)",efg(a),efg(b),1,"40%"],["Turnover rate",tov(a),tov(b),-1,"25%"],["Off. rebound %",orb(a,b),orb(b,a),1,"20%"],["Free throw rate",ftr(a),ftr(b),1,"15%"]];
+ const w=R.filter(r=>r[3]*(r[1]-r[2])>0).length;
+ return`<h4>Four factors <span class="hint">Arizona won ${w} of 4</span></h4><div class="ff">${R.map(r=>{const lw=r[3]*(r[1]-r[2])>0;return`<div class="ffr"><span class="ffl">${r[0]}<small>weight ${r[4]}</small></span><span class="ffv${lw?" win":""}">${r[1].toFixed(1)}</span><span class="ffv${!lw?" win":""}">${r[2].toFixed(1)}</span></div>`;}).join("")}<div class="ffr ffh"><span></span><span>Arizona</span><span>${esc(short(g.o))}</span></div></div><p class="src" style="margin-top:4px">Dean Oliver's four factors explain most of who wins a game. Lower is better for turnovers. Computed from the box score.</p>`;};
+const openGame=i=>{
+ const g=G[i];$("dNum").innerHTML=`<svg class="ico" style="width:52px;height:52px" aria-hidden="true"><use href="#i-ball"/></svg>`;$("dName").textContent=g.o;
+ $("dSub").textContent=`${g.d} · ${locName[g.l]}${g.tv?" · "+g.tv:""}`;
+ let h="";
+ if(g.s){const m=g.s[0]-g.s[1];h+=`<div class="facts"><div><span>Arizona</span><b class="num" style="font-size:30px">${g.s[0]}</b></div><div><span>${esc(short(g.o))}</span><b class="num" style="font-size:30px">${g.s[1]}</b></div><div><span>Margin</span><b>${m>0?"+":""}${m}${g.ot?" ("+g.ot+")":""}</b></div><div><span>Record after</span><b>${(()=>{const k=done.slice(0,done.indexOf(g)+1);const w=k.filter(won).length;return w+"-"+(k.length-w);})()}</b></div></div>`
+  +(g.n?`<p class="src" style="margin-top:0">${esc(g.n)}</p>`:"")+`<p>${esc(g.rec)}</p><h4>Top performers</h4>${li(g.top)}`
+  +`<h4>Team box score</h4><div class="scroll"><table><caption class="sr">Team box score</caption><thead><tr><th scope="col">Stat</th><th scope="col">Arizona</th><th scope="col">${esc(short(g.o))}</th></tr></thead><tbody>${boxRows(g)}</tbody></table></div>`+fourF(g)
+  +`<p class="src">Team box score from Sports-Reference. <a href="https://www.sports-reference.com/cbb/schools/arizona/men/2027-gamelogs.html">Full game log</a> · <a href="https://www.youtube.com/results?search_query=${encodeURIComponent("Arizona vs "+short(g.o)+" basketball highlights 2026")}">Highlights</a></p>`;}
+ else{h+=`<div class="facts"><div><span>When</span><b>${g.t?tmFmt(g.t)+" MST":"TBA"}</b></div><div><span>Where</span><b>${locName[g.l]}</b></div><div><span>TV</span><b>${esc(g.tv||"TBA")}</b></div>${g.wp!=null?`<div><span>Win chance</span><b>${g.wp}% KenPom${g.tw!=null?` · ${g.tw}% Torvik`:""}</b></div>`:""}</div>`
+  +(g.n?`<p>${esc(g.n)}</p>`:"")
+  +(g.wp!=null?`<h4>Projection</h4><p>${esc(pjText(g))}. ${g.wp>=70?"Arizona should win this one.":g.wp>=40?"A true toss-up.":"Arizona is the underdog."}</p>`:"")
+  +(g.wp!=null?`<h4>Your pick</h4><div class="pick" role="group" aria-label="Your pick"><button data-p="W" aria-pressed="${PK[i]==="W"}">Wildcats win</button><button data-p="L" aria-pressed="${PK[i]==="L"}">Wildcats lose</button><button data-p="" aria-pressed="false">Clear</button></div>`:"")
+  +`<p style="margin-top:14px">${g.t?`<a class="btn" href="${gcal(g)}">Add to Google Calendar</a> `:""}${g.l==="H"?`<a class="btn line" href="https://arizonawildcats.evenue.net/list/BK?path=mbball">Tickets</a>`:""}</p>`;}
+ $("dBody").innerHTML=h;show();
+ $("dBody").querySelectorAll(".pick button").forEach(b=>b.addEventListener("click",()=>{if(b.dataset.p)PK[i]=b.dataset.p;else delete PK[i];savePK();$("dBody").querySelectorAll(".pick button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.p&&x.dataset.p===PK[i]));drawSched();drawPickSum();}));
+};
+$("schedList").addEventListener("click",e=>{const b=e.target.closest(".gm");if(b)openGame(+b.dataset.i);});
+drawPickSum();
+
+/* Road to Kansas City: every game in one grid */
+{const AB={"UCLA":"UCLA","Cal Poly":"Cal Poly","Northern Arizona":"NAU","Auburn":"Auburn","UConn":"UConn","Colorado State":"CSU","Providence":"PC","Ole Miss":"Ole Miss","LSU New Orleans":"UNO","St. John's":"SJU","Tennessee Tech":"TTU","Arkansas":"Ark.","Northern Illinois":"NIU","Incarnate Word":"UIW","Iowa State":"ISU","UCF":"UCF","Kansas State":"K-State","BYU":"BYU","Arizona State":"ASU","Texas Tech":"Tech","Utah":"Utah","West Virginia":"WVU","Cincinnati":"Cincy","Houston":"UH","TCU":"TCU","Oklahoma State":"OSU","Kansas":"KU","Baylor":"Baylor","Colorado":"CU","Big 12 Tournament":"Big 12"};
+ const ab=o=>{const k=short(o);return AB[k]||k;};
+ const sd=g=>g.d.replace(/^(Mon|Tue|Wed|Thu|Fri|Sat|Sun)\. /,"");
+ $("road").innerHTML=G.map((g,i)=>{if(g.s){const w=won(g);return`<button class="rg ${w?"w":"l"}${g.sec?" sec":""}" data-i="${i}" aria-label="${esc(g.d)}, ${esc(g.o)}, ${w?"won":"lost"} ${g.s[0]} to ${g.s[1]}"><small>${esc(sd(g))}</small><b>${esc(ab(g.o))}</b><em>${w?"W":"L"}</em></button>`;}
+  const p=g.wp==null?null:g.wp;const bg=p==null?"var(--panel)":`color-mix(in srgb,var(--pur) ${Math.round(10+p*0.6)}%,var(--panel))`;const fg=p!=null&&p>=55?"#fff":"var(--ink)";
+  return`<button class="rg${g.sec?" sec":""}${g===NX?" nx":""}" data-i="${i}" style="background:${bg};color:${fg}" aria-label="${esc(g.d)}, ${esc(g.o)}${p!=null?", "+p+" percent win chance":""}"><small>${esc(sd(g))}</small><b>${esc(ab(g.o))}</b><em>${p!=null?p+"%":"Tourney"}</em></button>`;}).join("");
+ const dog=odd.filter(g=>g.wp<50).length;
+ $("roadSum").textContent=`${W}-${L} so far. KenPom-based game odds add up to ${projW}-${projL}, with Arizona the underdog in ${dog} of the ${odd.length} games left. Tap any game.`;
+ $("road").addEventListener("click",e=>{const b=e.target.closest(".rg");if(b)openGame(+b.dataset.i);});}
+
+/* roster */
+let filt="all";
+const sline=p=>p.st?`${p.st[2]} pts · ${p.st[3]} reb · ${p.st[4]} ast`:"Not yet cleared to play";
+const drawRoster=()=>{
+ const list=P.filter(p=>filt==="all"||(filt==="rot"?p.rot:p.pos===filt));
+ $("rosterGrid").innerHTML=list.map(p=>`<button class="pc${p.out?" out":""}" data-n="${esc(p.n)}" aria-label="Number ${esc(p.n)}, ${esc(p.name)}, ${posName[p.pos]}, ${esc(sline(p))}">${jersey(p.n)}<span><b>${esc(p.name)}</b><small>${posName[p.pos]} · ${esc(p.ht)} · ${esc(p.cl)}</small><small>${esc(p.prev||p.from||"Arizona")}</small><span class="line">${esc(sline(p))}</span><span class="role">${esc(p.role)}</span></span></button>`).join("");
+};
+drawRoster();
+document.querySelectorAll(".pf").forEach(b=>b.addEventListener("click",()=>{filt=b.dataset.f;document.querySelectorAll(".pf").forEach(c=>c.setAttribute("aria-pressed",c===b));drawRoster();}));
+const tile=c=>`<button type="button" class="cc ${c.grp}${c.head?" head":""}" data-c="${c.id}"><span class="cb" aria-hidden="true">${c.grp==="coach"?c.ini:c.em}</span><span class="ct"><small class="cr">${c.grp==="coach"?c.em+" ":""}${esc(c.role)}</small><b>${esc(c.name)}</b><small>${esc(c.line)}</small><em>Open card →</em></span></button>`;
+$("staff").innerHTML=STAFF.filter(c=>c.grp==="coach").map(tile).join("");
+$("staffSup").innerHTML=STAFF.filter(c=>c.grp==="support").map(tile).join("");
+$("staffLead").innerHTML=STAFF.filter(c=>c.grp==="lead").map(tile).join("");
+const openC=id=>{const c=STAFF.find(x=>x.id===id);if(!c)return;
+ $("dNum").innerHTML=`<span class="cb big ${c.grp}" aria-hidden="true">${c.grp==="coach"?c.ini:c.em}</span>`;
+ $("dName").innerHTML=`<a class="plink" href="${c.url}" title="Official page">${esc(c.name)}<span aria-hidden="true"> ↗</span><span class="sr"> (official page)</span></a>`;$("dSub").textContent=c.em+" "+c.role;
+ $("dBody").innerHTML=(c.facts?`<div class="facts">${c.facts.map(f=>`<div><span>${esc(f[0])}</span><b>${esc(f[1])}</b></div>`).join("")}</div>`:"")
+ +(c.big?`<div class="cbig n${c.big.length}">${c.big.map(x=>`<div><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join("")}</div>`:"")
+ +(c.rec?`<h4>${c.head?"Arizona Record":"Head Coaching Record"}</h4><div class="scroll"><table class="crec"><caption class="sr">Record</caption><thead><tr><th scope="col">${c.head?"Season":"School"}</th><th scope="col">${c.head?"League":"Years"}</th><th scope="col">Record</th><th scope="col">Notes</th></tr></thead><tbody>${c.rec.map(r=>`<tr><th scope="row">${esc(r[0])}</th><td>${esc(r[1])}</td><td class="num">${esc(r[2]||"")}</td><td>${esc(r[3])}</td></tr>`).join("")}</tbody></table></div>`:"")
+ +(c.path?`<h4>${c.grp==="coach"?"Career Path":"Path"}</h4><ol class="cpath">${c.path.map(p=>`<li><b>${esc(p[0])}</b><span>${esc(p[1])}</span></li>`).join("")}</ol>`:"")
+ +(c.bg&&c.bg.length?`<h4>Background</h4>${li(c.bg)}`:"")
+ +(c.lsu?`<h4>🐾 Arizona Connections</h4>${li(c.lsu)}`:"")
+ +(c.q?`<blockquote class="cq">"${esc(c.q[0])}"<small>${esc(c.q[1])}</small></blockquote>`:"")
+ +(c.dyk?`<div class="dyk"><b>Did You Know?</b> ${esc(c.dyk)}</div>`:"")
+ +`<p class="src">Sources: Arizona Athletics bios and releases, AP, ESPN, Sports Illustrated, Arizona Daily Star, Arizona Sports, Eurohoops.</p>`
+ +`<p style="margin-top:12px"><a class="btn" href="${c.url}">${c.grp==="lead"?"Official Page":"Official Arizona Staff Page"}</a></p>`;
+ show();};
+["staff","staffSup","staffLead"].forEach(k=>$(k).addEventListener("click",e=>{const b=e.target.closest("button.cc");if(b)openC(b.dataset.c);}));
+const openP=n=>{
+ const p=P.find(x=>x.n===n);if(!p)return;
+ $("dNum").innerHTML=jersey(p.n);$("dName").innerHTML=`<a class="plink" href="https://arizonawildcats.com/sports/mens-basketball/roster" title="Official Arizona photo and bio">${esc(p.name)}<span aria-hidden="true"> ↗</span><span class="sr"> (official Arizona photo and bio)</span></a>`;$("dSub").textContent=posName[p.pos]+" · "+p.role;
+ const s=p.st;
+ $("dBody").innerHTML=`<div class="facts"><div><span>Height</span><b>${esc(p.ht)}</b></div><div><span>Class</span><b>${esc(p.cl)}</b></div>${p.from?`<div><span>From</span><b>${esc(p.from)}</b></div>`:""}${p.prev?`<div><span>Before Arizona</span><b>${esc(p.prev)}</b></div>`:""}</div>`
+ +(s?`<h4>2026-27 per game</h4><div class="facts"><div><span>Points</span><b>${s[2]}</b></div><div><span>Rebounds</span><b>${s[3]}</b></div><div><span>Assists</span><b>${s[4]}</b></div><div><span>Steals</span><b>${s[5]}</b></div><div><span>Blocks</span><b>${s[6]}</b></div><div><span>Minutes</span><b>${s[1]}</b></div><div><span>FG%</span><b>${pct(s[8])}</b></div><div><span>3P%</span><b>${pct(s[9])}</b></div><div><span>FT%</span><b>${pct(s[10])}</b></div></div><p class="src">${s[0]} games, through Dec. 1.</p>`:"")
+ +(p.bg.length?`<h4>Background</h4>${li(p.bg)}`:"")
+ +(p.hl.length?`<h4>2026-27 highlights</h4>${li(p.hl)}`:"")
+ +(p.watch?`<h4>Watch for</h4><p>${esc(p.watch)}</p>`:"")
+ +`<p style="margin-top:16px"><a class="btn" href="https://www.youtube.com/results?search_query=${encodeURIComponent(p.name+" Arizona basketball highlights")}">Watch highlights on YouTube</a></p>`;
+ show();
+};
+$("rosterGrid").addEventListener("click",e=>{const b=e.target.closest(".pc");if(b)openP(b.dataset.n);});
+
+/* stats */
+$("statSum").innerHTML=`<div><b>+${(TEAM.lsu.pts-TEAM.opp.pts).toFixed(1)}</b><span>Point margin per game</span></div><div><b>+29.93</b><span>KenPom net rating, No. 6</span></div><div><b>No. 5</b><span>Bart Torvik T-Rank</span></div><div><b>No. 11</b><span>Sports-Reference SRS (25.32)</span></div>`;
+const VS=[["Points","pts",""],["FG %","fg","%"],["3-point %","tp","%"],["Free throw %","ft","%"],["Rebounds","reb",""],["Assists","ast",""],["Steals","stl",""],["Blocks","blk",""],["Turnovers","tov",""]];
+$("vsBars").innerHTML=VS.map(([l,k,u])=>{const a=TEAM.lsu[k],b=TEAM.opp[k],m=Math.max(a,b);return`<div class="r"><span>${l}</span><span class="bars" aria-hidden="true"><i style="width:${a/m*100}%"></i><i class="op" style="width:${b/m*100}%"></i></span><b>${a.toFixed(1)}${u}</b><span>${b.toFixed(1)}${u}</span></div>`;}).join("");
+const mrow=r=>`<tr><th scope="row">${esc(r[0])}</th><td>${esc(r[1])}</td><td>${r[2]?"No. "+esc(r[2]):""}</td></tr>`;
+$("kp").innerHTML=KP.map(mrow).join("");$("tr").innerHTML=TR.map(mrow).join("");
+$("advNote").textContent="KenPom and Bart Torvik, checked Dec. 3. Opponents grab 29.6% of their misses, so Arizona gets about 70% of the defensive boards.";
+$("insights").innerHTML=[["Elite offense","KenPom ranks the offense fourth nationally (Torvik too). Effective FG% of 58.4 ranks 20th, and Arizona makes 59.5% of its twos."],["Real schedule","KenPom's schedule strength ranks 29th. Arizona is 3-1 in Torvik's top-tier games: wins at Auburn and over UConn and Ole Miss, and the loss to UCLA."],["The weak spot","Arizona forces turnovers on just 16.3% of possessions, 245th in the country, and opponents shoot 32.9% from three. Good shooting teams can hang around."]].map(x=>`<div class="card"><h3>${x[0]}</h3><p>${x[1]}</p></div>`).join("");
+const PC=[["name","Player"],["g","G"],["min","Min"],["pts","Pts"],["reb","Reb"],["ast","Ast"],["stl","Stl"],["blk","Blk"],["tov","TO"],["fg","FG%"],["tp","3P%"],["ft","FT%"]];
+const rows=P.filter(p=>p.st).map(p=>({name:p.name,n:p.n,g:p.st[0],min:p.st[1],pts:p.st[2],reb:p.st[3],ast:p.st[4],stl:p.st[5],blk:p.st[6],tov:p.st[7],fg:p.st[8],tp:p.st[9],ft:p.st[10]}));
+let sk="pts",sdir=-1;
+const drawP=()=>{
+ $("phead").innerHTML=PC.map(([k,l])=>`<th scope="col"${k===sk?` aria-sort="${sdir>0?"ascending":"descending"}"`:""}><button data-k="${k}">${l}</button></th>`).join("");
+ const r=rows.slice().sort((a,b)=>{const x=a[sk],y=b[sk];if(typeof x==="string")return sdir*x.localeCompare(y);return sdir*((x??-1)-(y??-1));});
+ $("pbody").innerHTML=r.map(p=>`<tr><th scope="row">${esc(p.name)}</th><td>${p.g}</td><td>${p.min.toFixed(1)}</td><td>${p.pts.toFixed(1)}</td><td>${p.reb.toFixed(1)}</td><td>${p.ast.toFixed(1)}</td><td>${p.stl.toFixed(1)}</td><td>${p.blk.toFixed(1)}</td><td>${p.tov.toFixed(1)}</td><td>${pct(p.fg)}</td><td>${pct(p.tp)}</td><td>${pct(p.ft)}</td></tr>`).join("");
+};
+$("phead").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const k=b.dataset.k;if(k===sk)sdir=-sdir;else{sk=k;sdir=k==="name"||k==="tov"?1:-1;}drawP();const nb=$("phead").querySelector(`[data-k="${k}"]`);if(nb)nb.focus();});
+drawP();
+$("expAll").addEventListener("click",()=>document.querySelectorAll("details.sec").forEach(d=>d.open=true));
+$("colAll").addEventListener("click",()=>document.querySelectorAll("details.sec").forEach(d=>d.open=false));
+
+/* tourney */
+$("oddsCards").innerHTML=`<div class="card make"><span style="font-size:15px;color:var(--soft)">Make the tournament</span><b class="bn">${MAKE[0][1]}%</b><span style="font-size:14px;color:var(--soft)">${MAKE.length>1?"Average of "+MAKE.length+" models":"Bart Torvik's model"}</span>${MAKE.map(m=>`<div class="mk"><span><b>${esc(m[0])}</b><b>${m[1]}%</b></span><div class="gauge" aria-hidden="true"><i style="width:${m[1]}%"></i></div><small>${esc(m[2])}</small></div>`).join("")}</div>`+ODDS.map(o=>`<div class="card"><span style="font-size:15px;color:var(--soft)">${esc(o.h)}</span><b class="bn">${esc(o.f)}</b><p class="src" style="margin:4px 0 0">${esc(o.s)}</p></div>`).join("");
+$("proj").innerHTML=PROJ.map(r=>`<tr><th scope="row">${esc(r[0])}</th><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join("");
+$("title").innerHTML=TITLE.map(r=>{const o=+r[1].replace("+","");return`<tr><th scope="row">${esc(r[0])}</th><td>${esc(r[1])}</td><td>${(100/(o+100)*100).toFixed(1)}%</td></tr>`;}).join("");
+
+/* guide, about */
+$("terms").innerHTML=TERMS.map(t=>`<div><b>${esc(t[0])}</b>${esc(t[1])}</div>`).join("");
+$("log").innerHTML=LOG.map(e=>`<div><b>Version ${esc(e.v)} · ${esc(e.d)}</b>${li(e.i)}</div>`).join("");
+$("srcs").innerHTML=SRCS.map(r=>`<tr><th scope="row">${esc(r[0])}</th><td style="white-space:normal">${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join("");
+
+/* Title Case for titles */
+const SMALL=new Set(["a","an","the","and","or","but","nor","of","in","on","at","to","for","by","vs","via","from","with","as"]);
+const tc=str=>str.replace(/[A-Za-z][A-Za-z'’]*(?:-[A-Za-z'’]+)*/g,(w,off)=>{const lw=w.toLowerCase();if(/[A-Z].*[A-Z]|[a-z][A-Z]/.test(w))return w;if(off>0&&SMALL.has(lw)&&!/[:.!?]\s*$/.test(str.slice(0,off)))return lw;return w.split("-").map(p=>p.charAt(0).toUpperCase()+p.slice(1)).join("-");});
+const TSEL="summary,h2,h3,h4,.month,.topnav a.t,.more a,.kicker,.btn,caption,.chip,.seg button,.pick button,.role,.bottom a,.bottom button";
+const tcAll=root=>{root.querySelectorAll(TSEL).forEach(el=>{const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){if(n.parentElement&&n.parentElement.closest(".hint"))continue;const v=tc(n.nodeValue);if(v!==n.nodeValue)n.nodeValue=v;}});};
+tcAll(document);
+const tcObs=new MutationObserver(ms=>{for(const m of ms)for(const nd of m.addedNodes){if(nd.nodeType===1){if(nd.matches&&nd.matches(TSEL))tcAll(nd.parentNode||document);else tcAll(nd);}}});tcObs.observe(document.body,{childList:true,subtree:true});
+
+/* routing */
+const pages=["cover","schedule","roster","stats","tourney","style","legend","story","future","history","guide","about"];
+const names={cover:"Cover",schedule:"Schedule",roster:"Roster",stats:"Stats",tourney:"March odds",style:"How we play",legend:"Bear Down 100",story:"Storylines",future:"Future Wildcats",history:"Tradition",guide:"Fan guide",about:"About"};
+const more=$("moreMenu"),mb=$("moreBtn");
+const setMore=o=>{more.classList.toggle("open",o);mb.setAttribute("aria-expanded",o);if(o)document.querySelector(".bottom").classList.remove("compact");};
+mb.addEventListener("click",()=>setMore(!more.classList.contains("open")));
+{const hd=document.querySelector("header"),bt=document.querySelector(".bottom");let lastY=scrollY,tick=false;
+ const upd=()=>{tick=false;const y=scrollY,small=matchMedia("(max-width:900px)").matches;
+  hd.classList.toggle("compact",small&&y>60);
+  if(!small||y<60||more.classList.contains("open"))bt.classList.remove("compact");
+  else if(y>lastY+6)bt.classList.add("compact");
+  else if(y<lastY-6)bt.classList.remove("compact");
+  if(Math.abs(y-lastY)>6)lastY=y;};
+ addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(upd);}},{passive:true});
+ addEventListener("hashchange",()=>{bt.classList.remove("compact");lastY=0;});}
+let first=true;
+const route=()=>{
+ let h=location.hash.slice(1);if(h==="desk-z7k2")h="about";else if(h==="about"||!pages.includes(h))h="cover";
+ pages.forEach(p=>$("p-"+p).classList.toggle("on",p===h));
+ document.querySelectorAll(".topnav a.t,.bottom a").forEach(a=>a.getAttribute("href")==="#"+h&&h!=="about"?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+ const inMore=["tourney","style","legend","story","future","history","guide","about"].includes(h);
+ inMore?mb.setAttribute("aria-current","page"):mb.removeAttribute("aria-current");
+ setMore(false);
+ window.scrollTo(0,0);
+ if(!first){const t=$("h-"+h);if(t)t.focus({preventScroll:true});$("announce").textContent=names[h]+" page";}
+ first=false;
+};
+window.addEventListener("hashchange",route);route();
+document.addEventListener("keydown",e=>{if(e.key==="Escape")setMore(false);});
+}
+
+(()=>{const M=["auto","dark","light"],E={auto:"🌓",dark:"🌙",light:"☀️"},N={auto:"Auto",dark:"Dark",light:"Light"};
+const get=()=>{try{return localStorage.getItem("zona-theme")||"auto"}catch(e){return "auto"}};
+const set=m=>{if(m==="auto")delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=m;try{m==="auto"?localStorage.removeItem("zona-theme"):localStorage.setItem("zona-theme",m)}catch(e){}
+ document.querySelectorAll("[data-thm]").forEach(b=>{b.innerHTML=`<span aria-hidden="true">${E[m]}</span> <span class="tl">${N[m]}</span>`;b.title="Theme: "+N[m];b.setAttribute("aria-label","Theme: "+m+". Tap to change.")})};
+document.querySelectorAll("[data-thm]").forEach(b=>b.addEventListener("click",()=>set(M[(M.indexOf(get())+1)%3])));set(get())})();
+</script>
+</body>
+</html>
