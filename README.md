@@ -3,7 +3,7 @@
 A living gameday program for the 2026-27 Arizona men's basketball season. It is one self-contained page (`index.html`), hosted on Vercel from this repo and also published as a Claude artifact. A new edition comes out every Monday afternoon, after the AP and Coaches polls. It is the sister app of the [LSU Hoops program](https://github.com/bperret/lsu-hoops-program), and the scheduled tasks update both apps in the same run.
 
 - **Cadence:** weekly, Mondays, plus a morning result patch on game days
-- **Current version:** 1.1
+- **Current version:** 1.1.1
 - **Data as of:** Dec. 3, 2026 (8-1, AP No. 6, KenPom No. 6, next game at St. John's on Dec. 5)
 - **Claude artifact:** slug `a9fc1a1d-e731-4612-807a-0da81f444a48`
 

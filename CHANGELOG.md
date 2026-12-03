@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 (Dec. 3, 2026)
+
+- Copy pass: cover headline "The Encore: Year 100 of Bear Down", "How Good Are We?", "How We Play", tighter text on every page. KenPom added to Follow Along.
+
 ## 1.1 (Dec. 3, 2026)
 
 - KenPom first. Game win chances and projected scores now come from KenPom ratings (our estimate; method in `tools/kenpom_odds.py`). Torvik is the second opinion in game details. Cover shows KenPom No. 6.
