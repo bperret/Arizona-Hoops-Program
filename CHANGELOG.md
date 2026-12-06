@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.3 (Dec. 5, 2026)
+
+- Result patch: St. John's L 62-64. Arizona is 8-2.
+- Tennessee Tech scouting report added to This Week (Dec. 12, McKale).
+
+## 1.1.2 (Dec. 5, 2026)
+
+- Theme button: crisp sun, moon and half-circle icons replace the emoji, centered with the word and evenly spaced.
+- Cover ticket: the venue word on the stub (McKALE, AWAY or NEUTRAL) now shrinks to fit the stub.
+
 ## 1.1.1 (Dec. 3, 2026)
 
 - Copy pass: cover headline "The Encore: Year 100 of Bear Down", "How Good Are We?", "How We Play", tighter text on every page. KenPom added to Follow Along.
