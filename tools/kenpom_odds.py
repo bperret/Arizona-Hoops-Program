@@ -28,7 +28,7 @@ RATINGS = {  # team: (AdjO, AdjD, AdjT), KenPom home page, Dec. 3, 2026
     "Colorado": (112.2, 101.4, 68.6),
 }
 GAMES = [  # (opponent, H/A/N) for every game not yet played, in order
-    ("St. John's", "A"), ("Tennessee Tech", "H"), ("Arkansas", "N"),
+    ("Tennessee Tech", "H"), ("Arkansas", "N"),
     ("Northern Illinois", "H"), ("Incarnate Word", "H"), ("Iowa State", "A"),
     ("UCF", "H"), ("Kansas State", "A"), ("BYU", "H"), ("Arizona State", "H"),
     ("Texas Tech", "A"), ("Utah", "H"), ("West Virginia", "A"),

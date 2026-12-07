@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2 (Dec. 7, 2026)
+
+- Monday edition: AP No. 13, Coaches No. 12; `POLLS` row; `NEWS`.
+- St. John's box rows filled from Sports-Reference; its `note` removed. `TEAM` is now computed from all `G` box rows.
+- `SCOUT`: Tennessee Tech kept, Arkansas added, St. John's removed. `EDITION.weekEnd` is Dec. 21 so Arkansas shows in This Week.
+- `tools/kenpom_odds.py`: St. John's removed from `GAMES`.
+- Run without a browser: KenPom, Torvik, `wp`/`pj`/`tw`/`tpj`, `MAKE`, `PROJ`, `TITLE`, `P[].st` and the Bear Down Wildcats board read were not refreshed. Refresh them first next Monday.
+
 ## 1.1.3 (Dec. 5, 2026)
 
 - Result patch: St. John's L 62-64. Arizona is 8-2.
