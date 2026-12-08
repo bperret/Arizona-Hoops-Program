@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4 (Dec. 8, 2026)
+
+- Torvik ratings from `https://barttorvik.com/2027_team_results.csv` (WebFetch reads it; no browser needed): `TR` efficiencies, quality games, Wins Above Bubble. New `tools/torvik_odds.py` recomputes `tw` and `tpj`.
+- Insight cards rewritten (Real Schedule now 3-2 in quality games); 2-point % from box scores.
+- Monday checklist: refresh `tools/torvik_odds.py` ratings from the CSV and paste `tw`/`tpj` into `G`. KenPom still needs a browser or an approved fetch.
+
 ## 1.3 (Dec. 8, 2026)
 
 - Copy pass after St. John's: cover headline and cards, new Storylines lead (the Garden loss), timeline, `RUMORS`, `P[].hl` and `watch`, Ironmen and offense cards, `SAGA` Now chapter, `NEWS`.
