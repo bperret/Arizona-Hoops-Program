@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3 (Dec. 8, 2026)
+
+- Copy pass after St. John's: cover headline and cards, new Storylines lead (the Garden loss), timeline, `RUMORS`, `P[].hl` and `watch`, Ironmen and offense cards, `SAGA` Now chapter, `NEWS`.
+- `P[].st` from Arizona Athletics season stats (10 games through Dec. 5).
+- Every Monday edition rewrites the cover, Storylines and Rumor Mill, not just the data constants.
+
 ## 1.2 (Dec. 7, 2026)
 
 - Monday edition: AP No. 13, Coaches No. 12; `POLLS` row; `NEWS`.
