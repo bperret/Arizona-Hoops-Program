@@ -3,22 +3,22 @@
 A living gameday program for the 2026-27 Arizona men's basketball season. It is one self-contained page (`index.html`), hosted on Vercel from this repo and also published as a Claude artifact. A new edition comes out every Monday afternoon, after the AP and Coaches polls. It is the sister app of the [LSU Hoops program](https://github.com/bperret/lsu-hoops-program), and the scheduled tasks update both apps in the same run.
 
 - **Cadence:** weekly, Mondays, plus a morning result patch on game days
-- **Current version:** 1.4.1
-- **Data as of:** Dec. 7, 2026 (8-2, AP No. 13, Coaches No. 12, next game vs. Tennessee Tech on Dec. 12). KenPom (No. 6), Torvik and win chances as of Dec. 3; not refreshed Dec. 7
+- **Current version:** 2.0
+- **Data as of:** Dec. 8, 2026 (8-2, AP No. 13, Coaches No. 12, NET No. 8, Torvik No. 5; next game vs. Tennessee Tech on Dec. 12)
 - **Claude artifact:** slug `a9fc1a1d-e731-4612-807a-0da81f444a48`
 
-## KenPom first
+## Ratings: NET and Torvik
 
-Arizona fans read KenPom, so the program leads with it. KenPom's own game predictions (FanMatch) are for subscribers, so the win chances and projected scores are **our estimate from KenPom's free home-page ratings**. `tools/kenpom_odds.py` does the math and explains the method. Torvik stays on the page as a second opinion: in each game's details, in the four-factors table, and for bracket odds (KenPom publishes no bracket odds).
+KenPom is no longer used: it blocks automated reads and its data is paid. The stats page leads with the NCAA NET (the committee's own ranking, with quadrant records) and Torvik's free ratings file. Win chances and projected scores are **our estimate from Torvik's ratings** (`tools/torvik_odds.py`), labeled that way on the page.
 
 ## Pages
 
 | Page | What it holds |
 |---|---|
-| Cover | Record, AP rank, KenPom rank, ticket stub for the next game, Road to Kansas City grid, weekly dose, poll ride |
-| Schedule | Next-game card with countdown, This Week scouting, upcoming and results views, filters, KenPom-based win odds (Torvik in details), box scores, calendar links, fan picks |
+| Cover | Record, AP rank, NET rank, ticket stub for the next game, Road to Kansas City grid, weekly dose, poll ride |
+| Schedule | Next-game card with countdown, This Week scouting, upcoming and results views, filters, Torvik-based win odds, box scores, calendar links, fan picks |
 | Roster | Player cards and sheets; coaching staff, support staff and leadership cards |
-| Stats | Team vs opponents, KenPom table first, Torvik four factors, sortable player table |
+| Stats | Team vs opponents, NCAA NET table, Torvik ratings and four factors, sortable player table |
 | March odds | Tournament odds, seed projections, title odds, how the 76-team field works |
 | How we play | Half-court diagram and style notes |
 | Bear Down 100 | The Legend of Bear Down (`SAGA`, `LORE`, `ERAS`) |
@@ -37,9 +37,9 @@ All content is in plain arrays at the top of the script in `index.html`. Times a
 | `EDITION` | Weekly edition label, dates, results-through date, end of the coming week |
 | `VERSION`, `RANK`, `POLLS` | Version, AP and Coaches rank, weekly AP rank history |
 | `NEWS` | Weekly dose headlines, newest first |
-| `G` | Every game. Finished games have `s`, `lsu` (Arizona's box row; the name is shared with the LSU app), `opp`, `top`, `rec`. Upcoming games have `t`, `tv`, `wp` and `pj` (KenPom-based), `tw` and `tpj` (Torvik), `even:1` when the KenPom projection is tied |
+| `G` | Every game. Finished games have `s`, `lsu` (Arizona's box row; the name is shared with the LSU app), `opp`, `top`, `rec`. Upcoming games have `t`, `tv`, `wp` and `pj` (Torvik-based), `even:1` when the projection is tied |
 | `P`, `STAFF` | Players (per-game `st`) and staff cards |
-| `TEAM`, `KP`, `TR` | Team per-game stats, KenPom, Torvik |
+| `TEAM`, `KP`, `TR` | Team per-game stats, NCAA NET (the `KP` name is kept), Torvik |
 | `MAKE`, `ODDS`, `PROJ`, `TITLE` | Tournament odds, projected record, bracket projections, title odds |
 | `RECRUITS`, `SCOUT` | 2027 signees; scouting report for each opponent in the coming week |
 | `RAFTERS` | Honored jerseys (six) |
@@ -49,20 +49,11 @@ All content is in plain arrays at the top of the script in `index.html`. Times a
 
 Box rows are FG, FGA, 3P, 3PA, FT, FTA, ORB, TRB, AST, STL, BLK, TOV, PF. Record, projected finish, next game, countdown and the status strip all come from `G`. Do not hard-code them.
 
-## Monday edition checklist (about 30 minutes)
+## Monday edition
 
-Set `EDITION` first. Breaking news midweek waits for Monday unless it changes the schedule.
+Follow [MONDAY.md](MONDAY.md). It updates this app and the LSU app in one run, uses only sources a plain web fetch can read (no browser), and lists each source's freshness check. Every edition rewrites the cover, Storylines and Rumor Mill, not just the data. Godfrey case: check for a ruling every week.
 
-1. In `G`, add `s`, `lsu`, `opp`, `top` and `rec` to each finished game. Delete its `wp`, `pj`, `tw`, `tpj`. Source: Sports-Reference (`/cbb/schools/arizona/men/2027-gamelogs.html`).
-2. Update `RANK` and add a `POLLS` row after the Monday AP poll.
-3. Refresh `P[].st` and `TEAM` from Sports-Reference.
-4. **KenPom first.** Read the KenPom home page (free; open it in Chrome). Update `KP`, then update `RATINGS` and the averages in `tools/kenpom_odds.py`, run it, and paste `wp`/`pj` into `G`. Update the cover, stats and March odds lines that quote KenPom.
-5. Torvik (`barttorvik.com/team.php?team=Arizona&year=2027`, needs Chrome): update `TR`, `MAKE`, `tw`/`tpj`, and the bracket line in `PROJ`.
-6. `NEWS`: 4 to 6 headlines. `SCOUT`: every opponent in the coming week, sourced numbers only.
-7. Rumor Mill and fan pulse (see fan sources below). Godfrey case: check for a ruling.
-8. `ODDS`, `PROJ`, `TITLE`. Add NET when the NCAA publishes it.
-9. Bump `VERSION`, add a `LOG` entry, update `SRCS` dates, and add a line to `CHANGELOG.md`.
-10. Syntax check, phone and desktop screenshots, push, republish the artifact.
+Tools: `tools/torvik_odds.py` (win chances), `tools/team_avg.js` (team averages from the box rows).
 
 ## Fan sources
 
@@ -76,12 +67,12 @@ Set `EDITION` first. Breaking news midweek waits for Monday unless it changes th
 
 ## News and stats sources
 
-Sports-Reference, KenPom, Bart Torvik, Arizona Athletics, Arizona Daily Star (Bruce Pascoe), AllSportsTucson, Arizona Sports, Arizona Wildcats On SI, Daily Wildcat, ESPN, CBS Sports, AP, VegasInsider, University of Arizona.
+Sports-Reference, NCAA NET, Bart Torvik (ratings file), Arizona Athletics, Arizona Daily Star (Bruce Pascoe), AllSportsTucson, Arizona Sports, Arizona Wildcats On SI, Daily Wildcat, ESPN, CBS Sports, AP, VegasInsider, University of Arizona.
 
 ## Accuracy rules
 
 - Every number comes from a named source with the date checked (`SRCS`).
-- Win chances are labeled as our KenPom-based estimate, never as KenPom's own prediction.
+- Win chances are labeled as our estimate from Torvik's ratings, never as Torvik's own prediction.
 - Known traps already fixed: the official fight song is "Fight! Wildcats! Fight!" (1929); "Bear Down, Arizona!" (Jack Lee, 1952) is the famous song. Bear Down Gym was dedicated Jan. 21, 1927. Arizona honors jerseys, not numbers; six men's jerseys hang, and only Elliott's 32 has not been worn since 1989. The Territorial Cup is a football trophy. ALKEME is the "largest publicly known" Big 12 arena naming deal.
 
 ## Design
@@ -93,7 +84,7 @@ Navy `#0C234B`, red `#AB0520`, sky `#81D3EB`, bloom red `#EF4056` for the brand.
 The two scheduled tasks that maintain the LSU program now update both apps in one run:
 
 - **Daily result patch** (6:47 a.m. Central, every day but Monday): adds any finished game's score and a one-line recap.
-- **Monday edition** (2:39 p.m. Central): the full checklist above.
+- **Monday edition** (2:39 p.m. Central): follows MONDAY.md.
 
 Each run pushes to GitHub (Vercel deploys from `main`) and republishes the Claude artifact.
 

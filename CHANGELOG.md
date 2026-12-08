@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0 (Dec. 8, 2026)
+
+- KenPom dropped. Win chances and projected scores now come from Torvik's ratings (`tools/torvik_odds.py`); `tw`/`tpj` removed. `tools/kenpom_odds.py` removed.
+- Stats page leads with the NCAA NET (rank, quadrant records, Wins Above Bubble). Cover score box shows NET. Every KenPom line in the copy now cites NET or Torvik.
+- New `MONDAY.md`: the browser-free Monday workflow. New `tools/team_avg.js`.
+
 ## 1.4 (Dec. 8, 2026)
 
 - Torvik ratings from `https://barttorvik.com/2027_team_results.csv` (WebFetch reads it; no browser needed): `TR` efficiencies, quality games, Wins Above Bubble. New `tools/torvik_odds.py` recomputes `tw` and `tpj`.
