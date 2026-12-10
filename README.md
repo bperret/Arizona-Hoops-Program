@@ -7,6 +7,29 @@ A living gameday program for the 2026-27 Arizona men's basketball season. It is 
 - **Data as of:** Dec. 8, 2026 (8-2, AP No. 13, Coaches No. 12, NET No. 8, Torvik No. 5; next game vs. Tennessee Tech on Dec. 12)
 - **Claude artifact:** slug `a9fc1a1d-e731-4612-807a-0da81f444a48`
 
+## At A Glance
+
+| Item | Detail |
+|---|---|
+| App | Live site: https://arizona-hoops-program.vercel.app. Claude artifact: https://claude.ai/artifact/MzSrcR8rY13wZZX7suZi7h |
+| Status | Seasonal (2026-27 season) |
+| Users and access | Live site public; Claude artifact owner only. Benton edits. |
+| Hosting | GitHub (`main`) deployed by Vercel, plus the Claude artifact |
+| Code | `index.html` (the whole site); `tools/` for odds and team averages |
+| Data | Plain constants at the top of the script in `index.html` (see Where the data lives) |
+| Automation | The same two scheduled tasks as the LSU app (see Scheduled updates) |
+| Changelog | `CHANGELOG.md`, plus the page's `LOG` constant |
+| Version | In the bullet list above (the scheduled tasks update it) |
+| Related docs | [MONDAY.md](MONDAY.md), sister app [LSU Hoops](https://github.com/bperret/lsu-hoops-program), [App Documentation Standard](https://claude.ai/artifact/UFpn4v3AfbNLw3tGeZheRZ) |
+
+## Making Changes
+
+Follow the shared checklist in the [App Documentation Standard](https://claude.ai/artifact/UFpn4v3AfbNLw3tGeZheRZ). Specific to this app:
+
+- The scheduled tasks edit the version and data-date bullets at the top of this README and `CHANGELOG.md`. Keep those names, or update both scheduled tasks and MONDAY.md in the same change.
+- Edit data, not styles, in routine updates. Never hard-code what is derived from `G`. Times in `G` are Tucson time.
+- Run `node --check` on the last script block and the Playwright check at 390 and 1280 wide before every push.
+
 ## Ratings: NET and Torvik
 
 KenPom is no longer used: it blocks automated reads and its data is paid. The stats page leads with the NCAA NET (the committee's own ranking, with quadrant records) and Torvik's free ratings file. Win chances and projected scores are **our estimate from Torvik's ratings** (`tools/torvik_odds.py`), labeled that way on the page.
