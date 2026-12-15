@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.1 (Dec. 14, 2026)
+
+- Edition: week of Dec. 14. AP No. 11, Coaches No. 10, NET No. 8 (through Dec. 13).
+- Tennessee Tech W 132-101 with the full box score (ESPN, individual rebounds to match the earlier rows). Player averages from Arizona Athletics through Dec. 12.
+- Torvik ratings, win chances and Wins Above Bubble from the Dec. 14 file.
+- Full Arkansas scouting report. New cover, storylines, Rumor Mill, news, player notes, insight and How We Play cards.
+- Stats page boxes now read NET and T-Rank from the data; Wins Above Bubble replaces the Sports-Reference SRS box.
+- Not refreshed: Torvik four factors and bracket odds (Dec. 3), bracket projections, most title odds. The fan boards could not be read, so one Rumor Mill card is carried over.
+
 ## 2.0 (Dec. 8, 2026)
 
 - KenPom dropped. Win chances and projected scores now come from Torvik's ratings (`tools/torvik_odds.py`); `tw`/`tpj` removed. `tools/kenpom_odds.py` removed.

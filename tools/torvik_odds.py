@@ -13,20 +13,29 @@ most land within a few points.
 Usage: python3 tools/torvik_odds.py  -> prints one line per remaining game.
 """
 import math
-AVG_O, AVG_T, HCA, SD = 107.11, 68.32, 3.2, 11.0  # Dec. 7, 2026: averages over 363 of 365 teams
+AVG_O, AVG_T, HCA, SD = 107.11, 68.32, 3.2, 11.0  # Division I averages from the Dec. 7 file (363 of 365 teams); they move by hundredths a week
 ME = "Arizona"
-R={ # team: (AdjOE, AdjDE, adjt) from the Torvik file, retrieved Dec. 7, 2026 (stored copy 23:16 UTC)
-"Houston":(124.17,90.34,66.57),"High Point":(113.62,99.10,69.54),"Louisiana":(98.13,108.26,65.02),"Washington State":(110.14,109.27,65.62),
-"South Carolina":(111.59,99.27,66.73),"Alabama":(119.53,101.32,74.21),"Tennessee":(116.77,94.96,67.20),"Kentucky":(118.50,103.62,66.54),
-"Texas A&M":(117.10,96.75,77.16),"Texas":(119.77,95.83,71.41),"Auburn":(118.90,98.56,67.04),"Arkansas":(118.75,100.55,67.14),
-"Georgia":(116.87,101.88,69.92),"Vanderbilt":(120.97,93.62,68.81),"Ole Miss":(114.82,92.81,69.57),"Oklahoma":(111.36,102.43,66.38),
-"Florida":(124.56,97.21,65.70),"Mississippi State":(115.47,101.26,67.34),"Missouri":(117.73,100.63,68.07),"LSU":(119.01,98.69,70.45),
-"Arizona":(122.11,93.98,71.46),"Tennessee Tech":(113.24,108.58,75.65),"Northern Illinois":(113.81,116.05,63.26),"Incarnate Word":(95.65,112.22,68.81),
-"Iowa State":(115.04,91.52,67.30),"UCF":(116.76,104.83,70.17),"Kansas State":(109.27,103.75,70.70),"BYU":(122.50,100.02,71.19),
-"Arizona State":(114.45,101.64,65.22),"Texas Tech":(118.50,93.71,65.98),"Utah":(106.10,103.12,65.75),"West Virginia":(117.65,96.72,65.79),
-"Cincinnati":(118.82,98.28,67.10),"TCU":(118.08,100.32,68.41),"Oklahoma State":(121.55,99.40,69.88),"Kansas":(122.13,91.95,72.43),
-"Baylor":(117.59,98.67,68.75),"Colorado":(109.89,100.06,69.10)}
-GAMES = [("Tennessee Tech", "H"), ("Arkansas", "N"), ("Northern Illinois", "H"), ("Incarnate Word", "H"), ("Iowa State", "A"), ("UCF", "H"), ("Kansas State", "A"), ("BYU", "H"), ("Arizona State", "H"), ("Texas Tech", "A"), ("Utah", "H"), ("West Virginia", "A"), ("Cincinnati", "A"), ("Houston", "H"), ("TCU", "H"), ("Arizona State", "A"), ("Oklahoma State", "A"), ("Kansas", "H"), ("BYU", "A"), ("Baylor", "H"), ("Colorado", "H"), ("Houston", "A")]  # (opponent, "H"/"A"/"N") for every game not yet played, in order
+R={ # team: (AdjOE, AdjDE, adjt) from the Torvik file, retrieved Dec. 14, 2026 (stored copy 14:09 UTC)
+"Arizona":(123.95,94.94,71.58),
+"Arkansas":(119.42,100.53,67.38),
+"Northern Illinois":(112.05,114.96,63.72),
+"Incarnate Word":(95.90,110.69,68.82),
+"Iowa State":(115.26,90.67,67.44),
+"UCF":(117.67,104.60,70.01),
+"Kansas State":(108.71,102.35,70.94),
+"BYU":(121.51,98.59,71.60),
+"Arizona State":(114.02,100.74,65.93),
+"Texas Tech":(116.79,92.32,66.43),
+"Utah":(106.40,105.86,66.30),
+"West Virginia":(120.82,96.04,64.79),
+"Cincinnati":(118.64,98.11,67.57),
+"Houston":(123.05,91.25,66.06),
+"TCU":(116.90,98.46,68.47),
+"Oklahoma State":(120.70,99.26,70.61),
+"Kansas":(122.24,92.51,72.68),
+"Baylor":(117.13,98.13,69.16),
+"Colorado":(109.45,100.61,68.74)}
+GAMES = [("Arkansas", "N"), ("Northern Illinois", "H"), ("Incarnate Word", "H"), ("Iowa State", "A"), ("UCF", "H"), ("Kansas State", "A"), ("BYU", "H"), ("Arizona State", "H"), ("Texas Tech", "A"), ("Utah", "H"), ("West Virginia", "A"), ("Cincinnati", "A"), ("Houston", "H"), ("TCU", "H"), ("Arizona State", "A"), ("Oklahoma State", "A"), ("Kansas", "H"), ("BYU", "A"), ("Baylor", "H"), ("Colorado", "H"), ("Houston", "A")]  # (opponent, "H"/"A"/"N") for every game not yet played, in order
 def phi(x): return 0.5 * (1 + math.erf(x / math.sqrt(2)))
 def game(opp, loc):
     a, b = R[ME], R[opp]

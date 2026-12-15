@@ -1,10 +1,10 @@
 # Arizona Wildcat Hoops Gameday Program
 
-A living gameday program for the 2026-27 Arizona men's basketball season. It is one self-contained page (`index.html`), hosted on Vercel from this repo and also published as a Claude artifact. A new edition comes out every Monday afternoon, after the AP and Coaches polls. It is the sister app of the [LSU Hoops program](https://github.com/bperret/lsu-hoops-program), and the scheduled tasks update both apps in the same run.
+A living gameday program for the 2026-27 Arizona men's basketball season. It is one self-contained page (`index.html`), hosted on Vercel from this repo and also published as a Claude artifact. A new edition comes out every Monday afternoon, after the AP and Coaches polls. It is the sister app of the [LSU Hoops program](https://github.com/bperret/lsu-hoops-program).
 
-- **Cadence:** weekly, Mondays, plus a morning result patch on game days
-- **Current version:** 2.0
-- **Data as of:** Dec. 8, 2026 (8-2, AP No. 13, Coaches No. 12, NET No. 8, Torvik No. 5; next game vs. Tennessee Tech on Dec. 12)
+- **Cadence:** weekly, Mondays, when Benton asks for it in a chat
+- **Current version:** 2.1
+- **Data as of:** Dec. 14, 2026 (9-2, AP No. 11, Coaches No. 10, NET No. 8, Torvik No. 5; next game vs. Arkansas in Phoenix on Dec. 19)
 - **Claude artifact:** slug `a9fc1a1d-e731-4612-807a-0da81f444a48`
 
 ## At A Glance
@@ -17,16 +17,16 @@ A living gameday program for the 2026-27 Arizona men's basketball season. It is 
 | Hosting | GitHub (`main`) deployed by Vercel, plus the Claude artifact |
 | Code | `index.html` (the whole site); `tools/` for odds and team averages |
 | Data | Plain constants at the top of the script in `index.html` (see Where the data lives) |
-| Automation | The same two scheduled tasks as the LSU app (see Scheduled updates) |
+| Automation | None since Dec. 12, 2026. Benton asks for the Monday edition in a chat and Claude follows [MONDAY.md](MONDAY.md) |
 | Changelog | `CHANGELOG.md`, plus the page's `LOG` constant |
-| Version | In the bullet list above (the scheduled tasks update it) |
+| Version | In the bullet list above (each edition updates it) |
 | Related docs | [MONDAY.md](MONDAY.md), sister app [LSU Hoops](https://github.com/bperret/lsu-hoops-program), [App Documentation Standard](https://claude.ai/artifact/UFpn4v3AfbNLw3tGeZheRZ) |
 
 ## Making Changes
 
 Follow the shared checklist in the [App Documentation Standard](https://claude.ai/artifact/UFpn4v3AfbNLw3tGeZheRZ). Specific to this app:
 
-- The scheduled tasks edit the version and data-date bullets at the top of this README and `CHANGELOG.md`. Keep those names, or update both scheduled tasks and MONDAY.md in the same change.
+- Each edition updates the version and data-date bullets at the top of this README and `CHANGELOG.md`.
 - Edit data, not styles, in routine updates. Never hard-code what is derived from `G`. Times in `G` are Tucson time.
 - Run `node --check` on the last script block and the Playwright check at 390 and 1280 wide before every push.
 
@@ -102,13 +102,8 @@ Sports-Reference, NCAA NET, Bart Torvik (ratings file), Arizona Athletics, Arizo
 
 Navy `#0C234B`, red `#AB0520`, sky `#81D3EB`, bloom red `#EF4056` for the brand. Graduate for numbers, Big Shoulders Display for headlines, Source Sans 3 for body text, Rye on the legend page. Wildcat paws and claw marks; the light-blue saguaros stay only on the cover. Centered layout, Title Case titles (applied by script, so write data in sentence case). Theme setting saved as `zona-theme`; fan picks as `zonaPicks`.
 
-## Scheduled updates
+## Updates
 
-The two scheduled tasks that maintain the LSU program now update both apps in one run:
-
-- **Daily result patch** (6:47 a.m. Central, every day but Monday): adds any finished game's score and a one-line recap.
-- **Monday edition** (2:39 p.m. Central): follows MONDAY.md.
-
-Each run pushes to GitHub (Vercel deploys from `main`) and republishes the Claude artifact.
+There are no scheduled tasks. Benton turned them off on Dec. 12, 2026 and asks for the Monday edition in a chat. Each edition pushes to GitHub (Vercel deploys from `main`) and republishes the Claude artifact.
 
 See `CHANGELOG.md` for version history.
