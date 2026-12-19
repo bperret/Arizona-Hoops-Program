@@ -30,6 +30,15 @@ Follow the shared checklist in the [App Documentation Standard](https://claude.a
 - Edit data, not styles, in routine updates. Never hard-code what is derived from `G`. Times in `G` are Tucson time.
 - Run `node --check` on the last script block and the Playwright check at 390 and 1280 wide before every push.
 
+### App Checks
+
+How to work on any app is in the App Roster's [Working Rules](https://claude.ai/artifact/MoJ2Mh1nVe2FQgY1GtHzTu#sheet-sht_8mncjj2z5r.0). Unique to this app:
+
+- **Run:** `node --check` on the last script block, then the Playwright check at 390 and 1280 wide. The repo has no saved check script.
+- **Test as:** a first-time visitor on a phone, then at 1280 wide. There are no logins.
+- **Broke before:** a Monday refresh changed the numbers but left the old writing (Dec 7).
+- **Not checked:** box scores, averages, missing results and repeated writing. LSU's `tools/check.js` covers the first two there; this repo has no copy.
+
 ## Ratings: NET and Torvik
 
 KenPom is no longer used: it blocks automated reads and its data is paid. The stats page leads with the NCAA NET (the committee's own ranking, with quadrant records) and Torvik's free ratings file. Win chances and projected scores are **our estimate from Torvik's ratings** (`tools/torvik_odds.py`), labeled that way on the page.

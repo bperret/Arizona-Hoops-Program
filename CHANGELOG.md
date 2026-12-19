@@ -1,5 +1,9 @@
 # Changelog
 
+## Docs (Dec. 19, 2026)
+
+- README: App Checks added under Making Changes. No page or data change.
+
 ## 2.1 (Dec. 14, 2026)
 
 - Edition: week of Dec. 14. AP No. 11, Coaches No. 10, NET No. 8 (through Dec. 13).
