@@ -1,5 +1,11 @@
 # Changelog
 
+## Docs and checks (Dec. 20, 2026)
+
+- New `tools/check.js`. Vercel runs it before every deploy and a failure stops the deploy (`vercel.json`). The page did not change.
+- `MONDAY.md` now covers Arizona only. LSU steps and links removed.
+- Known gap it warns about: the Dec. 19 Arkansas result is not in yet.
+
 ## Docs (Dec. 19, 2026)
 
 - README: App Checks added under Making Changes. No page or data change.

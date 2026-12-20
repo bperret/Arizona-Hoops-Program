@@ -1,6 +1,6 @@
 # Arizona Wildcat Hoops Gameday Program
 
-A living gameday program for the 2026-27 Arizona men's basketball season. It is one self-contained page (`index.html`), hosted on Vercel from this repo and also published as a Claude artifact. A new edition comes out every Monday afternoon, after the AP and Coaches polls. It is the sister app of the [LSU Hoops program](https://github.com/bperret/lsu-hoops-program).
+A living gameday program for the 2026-27 Arizona men's basketball season. It is one self-contained page (`index.html`), hosted on Vercel from this repo and also published as a Claude artifact. A new edition comes out every Monday afternoon, after the AP and Coaches polls.
 
 - **Cadence:** weekly, Mondays, when Benton asks for it in a chat
 - **Current version:** 2.1
@@ -15,12 +15,12 @@ A living gameday program for the 2026-27 Arizona men's basketball season. It is 
 | Status | Seasonal (2026-27 season) |
 | Users and access | Live site public; Claude artifact owner only. Benton edits. |
 | Hosting | GitHub (`main`) deployed by Vercel, plus the Claude artifact |
-| Code | `index.html` (the whole site); `tools/` for odds and team averages |
+| Code | `index.html` (the whole site); `tools/` for checks, odds and team averages |
 | Data | Plain constants at the top of the script in `index.html` (see Where the data lives) |
 | Automation | None since Dec. 12, 2026. Benton asks for the Monday edition in a chat and Claude follows [MONDAY.md](MONDAY.md) |
 | Changelog | `CHANGELOG.md`, plus the page's `LOG` constant |
 | Version | In the bullet list above (each edition updates it) |
-| Related docs | [MONDAY.md](MONDAY.md), sister app [LSU Hoops](https://github.com/bperret/lsu-hoops-program), [App Documentation Standard](https://claude.ai/artifact/UFpn4v3AfbNLw3tGeZheRZ) |
+| Related docs | [MONDAY.md](MONDAY.md), [App Documentation Standard](https://claude.ai/artifact/UFpn4v3AfbNLw3tGeZheRZ) |
 
 ## Making Changes
 
@@ -28,16 +28,17 @@ Follow the shared checklist in the [App Documentation Standard](https://claude.a
 
 - Each edition updates the version and data-date bullets at the top of this README and `CHANGELOG.md`.
 - Edit data, not styles, in routine updates. Never hard-code what is derived from `G`. Times in `G` are Tucson time.
-- Run `node --check` on the last script block and the Playwright check at 390 and 1280 wide before every push.
+- Run `node tools/check.js` and the Playwright check at 390 and 1280 wide before every push.
 
 ### App Checks
 
 How to work on any app is in the App Roster's [Working Rules](https://claude.ai/artifact/MoJ2Mh1nVe2FQgY1GtHzTu#sheet-sht_8mncjj2z5r.0). Unique to this app:
 
-- **Run:** `node --check` on the last script block, then the Playwright check at 390 and 1280 wide. The repo has no saved check script.
+- **Run:** `npm install` once, then `node tools/check.js`. Vercel runs the same check before every deploy; a failure stops the deploy and the old version stays live. Then the Playwright check at 390 and 1280 wide, by hand.
 - **Test as:** a first-time visitor on a phone, then at 1280 wide. There are no logins.
 - **Broke before:** a Monday refresh changed the numbers but left the old writing (Dec 7).
-- **Not checked:** box scores, averages, missing results and repeated writing. LSU's `tools/check.js` covers the first two there; this repo has no copy.
+- **Checked:** box scores add up, team averages, typed records, scouting for this week's games, missing scores, news order, copy repeated from the last edition, and that all 11 pages open without an error.
+- **Not checked:** layout, player averages, and whether a rank, quote or rating is right or current. A game finished after the edition date only warns.
 
 ## Ratings: NET and Torvik
 
@@ -83,9 +84,9 @@ Box rows are FG, FGA, 3P, 3PA, FT, FTA, ORB, TRB, AST, STL, BLK, TOV, PF. Record
 
 ## Monday edition
 
-Follow [MONDAY.md](MONDAY.md). It updates this app and the LSU app in one run, uses only sources a plain web fetch can read (no browser), and lists each source's freshness check. Every edition rewrites the cover, Storylines and Rumor Mill, not just the data. Godfrey case: check for a ruling every week.
+Follow [MONDAY.md](MONDAY.md). It covers this app only, uses only sources a plain web fetch can read (no browser), and lists each source's freshness check. Every edition rewrites the cover, Storylines and Rumor Mill, not just the data. Godfrey case: check for a ruling every week.
 
-Tools: `tools/torvik_odds.py` (win chances), `tools/team_avg.js` (team averages from the box rows).
+Tools: `tools/check.js` (checks; `--save` once per edition), `tools/torvik_odds.py` (win chances), `tools/team_avg.js` (team averages from the box rows).
 
 ## Fan sources
 

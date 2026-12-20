@@ -1,0 +1,6 @@
+{
+  "name": "arizona-hoops-program",
+  "private": true,
+  "scripts": { "check": "node tools/check.js" },
+  "devDependencies": { "jsdom": "26.1.0" }
+}

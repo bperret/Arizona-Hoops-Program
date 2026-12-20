@@ -1,0 +1,38 @@
+{
+ "2026-12-07": {
+  "copy": {
+   "headline": "45b441e038",
+   "deck": "f973499e56",
+   "card 1": "5321754f62",
+   "card 2": "2ee9739956",
+   "card 3": "d2c1eff71b",
+   "lead story": "066b9a092b"
+  },
+  "rumors": [
+   "32045bc040",
+   "9d09315ab3",
+   "3a8eaedb50",
+   "c3d8a8aabc",
+   "b756b17e94",
+   "bd615071ab"
+  ]
+ },
+ "2026-12-14": {
+  "copy": {
+   "headline": "c0dba88267",
+   "deck": "a7d3092185",
+   "card 1": "49a4a0b44b",
+   "card 2": "aed2b53bc7",
+   "card 3": "bcc030125f",
+   "lead story": "44ad0381e3"
+  },
+  "rumors": [
+   "ce434d1e5f",
+   "11d5bea423",
+   "9d09315ab3",
+   "9d01abcafc",
+   "e12b87b26d",
+   "b225f9ba6f"
+  ]
+ }
+}
