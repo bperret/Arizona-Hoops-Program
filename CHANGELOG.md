@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.2 (Dec. 26, 2026)
+
+- Edition: week of Dec. 21, published late. AP No. 11, Coaches No. 10, NET No. 6 (through Dec. 23).
+- Arkansas W 81-72 and Northern Illinois W 91-60 with full box scores (ESPN, individual rebounds to match the earlier rows). Player averages from Arizona Athletics through Dec. 21.
+- Torvik ratings, win chances and Wins Above Bubble from the Dec. 26 file. The Division I averages in `tools/torvik_odds.py` are still Dec. 7.
+- Godfrey: the Dec. 18 ruling against him and the Dec. 22 NCAA memo.
+- Scouting reports for Incarnate Word and Iowa State. `EDITION.weekEnd` is Jan. 4 so Iowa State shows in This Week.
+- New cover, storylines, Rumor Mill, news, player notes, insight and How We Play cards.
+- Fixed: Iowa State tip time (now 10 a.m. Tucson), seven TV listings, and long opponent names running into the stub on the cover ticket. The Wins Above Bubble box now reads from the data.
+- Not refreshed: Torvik four factors and bracket odds (Dec. 3), bracket projections, title odds.
+
 ## Docs and checks (Dec. 20, 2026)
 
 - New `tools/check.js`. Vercel runs it before every deploy and a failure stops the deploy (`vercel.json`). The page did not change.

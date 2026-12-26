@@ -15,27 +15,25 @@ Usage: python3 tools/torvik_odds.py  -> prints one line per remaining game.
 import math
 AVG_O, AVG_T, HCA, SD = 107.11, 68.32, 3.2, 11.0  # Division I averages from the Dec. 7 file (363 of 365 teams); they move by hundredths a week
 ME = "Arizona"
-R={ # team: (AdjOE, AdjDE, adjt) from the Torvik file, retrieved Dec. 14, 2026 (stored copy 14:09 UTC)
-"Arizona":(123.95,94.94,71.58),
-"Arkansas":(119.42,100.53,67.38),
-"Northern Illinois":(112.05,114.96,63.72),
-"Incarnate Word":(95.90,110.69,68.82),
-"Iowa State":(115.26,90.67,67.44),
-"UCF":(117.67,104.60,70.01),
-"Kansas State":(108.71,102.35,70.94),
-"BYU":(121.51,98.59,71.60),
-"Arizona State":(114.02,100.74,65.93),
-"Texas Tech":(116.79,92.32,66.43),
-"Utah":(106.40,105.86,66.30),
-"West Virginia":(120.82,96.04,64.79),
-"Cincinnati":(118.64,98.11,67.57),
-"Houston":(123.05,91.25,66.06),
-"TCU":(116.90,98.46,68.47),
-"Oklahoma State":(120.70,99.26,70.61),
-"Kansas":(122.24,92.51,72.68),
-"Baylor":(117.13,98.13,69.16),
-"Colorado":(109.45,100.61,68.74)}
-GAMES = [("Arkansas", "N"), ("Northern Illinois", "H"), ("Incarnate Word", "H"), ("Iowa State", "A"), ("UCF", "H"), ("Kansas State", "A"), ("BYU", "H"), ("Arizona State", "H"), ("Texas Tech", "A"), ("Utah", "H"), ("West Virginia", "A"), ("Cincinnati", "A"), ("Houston", "H"), ("TCU", "H"), ("Arizona State", "A"), ("Oklahoma State", "A"), ("Kansas", "H"), ("BYU", "A"), ("Baylor", "H"), ("Colorado", "H"), ("Houston", "A")]  # (opponent, "H"/"A"/"N") for every game not yet played, in order
+R={ # team: (AdjOE, AdjDE, adjt) from the Torvik file, retrieved Dec. 26, 2026 (games through Dec. 23)
+"Arizona":(124.41,95.11,72.08),
+"Incarnate Word":(95.35,109.87,68.11),
+"Iowa State":(114.47,90.87,67.95),
+"UCF":(117.94,104.74,68.99),
+"Kansas State":(110.34,103.52,70.62),
+"BYU":(120.92,97.72,71.07),
+"Arizona State":(114.55,101.04,65.89),
+"Texas Tech":(117.27,94.01,65.10),
+"Utah":(106.42,106.55,66.32),
+"West Virginia":(122.43,98.00,64.65),
+"Cincinnati":(116.84,97.54,69.05),
+"Houston":(123.52,91.87,66.11),
+"TCU":(118.30,100.37,69.01),
+"Oklahoma State":(120.64,99.89,71.39),
+"Kansas":(123.50,93.87,72.37),
+"Baylor":(117.55,98.57,69.46),
+"Colorado":(113.41,103.16,67.82)}
+GAMES = [("Incarnate Word", "H"), ("Iowa State", "A"), ("UCF", "H"), ("Kansas State", "A"), ("BYU", "H"), ("Arizona State", "H"), ("Texas Tech", "A"), ("Utah", "H"), ("West Virginia", "A"), ("Cincinnati", "A"), ("Houston", "H"), ("TCU", "H"), ("Arizona State", "A"), ("Oklahoma State", "A"), ("Kansas", "H"), ("BYU", "A"), ("Baylor", "H"), ("Colorado", "H"), ("Houston", "A")]  # (opponent, "H"/"A"/"N") for every game not yet played, in order
 def phi(x): return 0.5 * (1 + math.erf(x / math.sqrt(2)))
 def game(opp, loc):
     a, b = R[ME], R[opp]
