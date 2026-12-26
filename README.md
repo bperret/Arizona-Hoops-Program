@@ -3,7 +3,7 @@
 A living gameday program for the 2026-27 Arizona men's basketball season. It is one self-contained page (`index.html`), hosted on Vercel from this repo and also published as a Claude artifact. A new edition comes out every Monday afternoon, after the AP and Coaches polls.
 
 - **Cadence:** weekly, Mondays, when Benton asks for it in a chat
-- **Current version:** 2.2
+- **Current version:** 2.2.1
 - **Data as of:** Dec. 26, 2026 (11-2, AP No. 11, Coaches No. 10, NET No. 6, Torvik No. 5; next game vs. Incarnate Word at McKale on Dec. 28)
 - **Claude artifact:** slug `a9fc1a1d-e731-4612-807a-0da81f444a48`
 

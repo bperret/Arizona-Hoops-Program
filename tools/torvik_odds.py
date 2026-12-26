@@ -13,7 +13,7 @@ most land within a few points.
 Usage: python3 tools/torvik_odds.py  -> prints one line per remaining game.
 """
 import math
-AVG_O, AVG_T, HCA, SD = 107.11, 68.32, 3.2, 11.0  # Division I averages from the Dec. 7 file (363 of 365 teams); they move by hundredths a week
+AVG_O, AVG_T, HCA, SD = 107.70, 68.44, 3.2, 11.0  # Division I averages from the Dec. 26 file (363 of 365 teams). Refresh them each week: offense rose 0.59 from Dec. 7
 ME = "Arizona"
 R={ # team: (AdjOE, AdjDE, adjt) from the Torvik file, retrieved Dec. 26, 2026 (games through Dec. 23)
 "Arizona":(124.41,95.11,72.08),

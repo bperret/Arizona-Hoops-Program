@@ -25,7 +25,10 @@ The fetch tool often returns a stored copy instead of the live page (we have see
 | Player season stats | Sports-Reference team page `/cbb/schools/arizona/men/2027.html?v=DATE` | Games played equals games on the schedule | `arizonawildcats.com/sports/mens-basketball/stats/2026-27` (official; AST, STL, BLK, TO are totals, divide by GP) |
 | Team ratings | Torvik ratings CSV `https://barttorvik.com/2027_team_results.csv?v=DATE` | Records in the file match this week's records | None. Mark `TR` dated |
 | NET | `https://www.ncaa.com/rankings/basketball-men/d1/ncaa-mens-basketball-net-rankings?v=DATE` | "Through Games" date is Saturday or Sunday | None. Mark dated |
-| Bracketology | Web search: Lunardi bracketology this week; Bleacher Report bracket projections | Article date this week | Keep last week's with its date |
+| Bracketology | Bracket Matrix `http://www.bracketmatrix.com/` (average seed, bracket count, each bracket's date) | Newest bracket dates are this week | Web search: ESPN, CBS, On3, Bleacher Report, FOX bracket stories |
+| Tournament odds (`MAKE`) | `https://www.teamrankings.com/ncaa-tournament/bracketology/` | Arizona's record matches | Keep last week's with its date |
+| Team stat ranks (`TR` rows 4 on) | `https://www.teamrankings.com/ncaa-basketball/team/arizona-wildcats/stats` | Points per game match `TEAM` | Mark dated |
+| Title odds (`TITLE`) | `https://www.vegasinsider.com/college-basketball/odds/futures/` | Update date on the page | FOX Sports title odds story (DraftKings prices). If the two disagree on DraftKings, use FOX |
 | Opponent scouting | Sports-Reference opponent page with `?v=DATE`; opponent athletics recaps; AP game stories via web search | Games played matches | ESPN game summary JSON for the opponent's last game |
 | News | Web search: Arizona Sports, Arizona Desert Swarm, On3 article pages, AP | Dated this week | Skip the item |
 | Fan chatter | Arizona Desert Swarm, the Bleacher Report Arizona page ("What's Buzzing" quotes X posts), AllSportsTucson | Post dates this week | Carry over at most two board cards with updated reality checks |

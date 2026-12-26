@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.2.1 (Dec. 26, 2026)
+
+- Refreshed the parts 2.2 left dated: bracket projections, tournament odds, title odds and team stat ranks.
+- New sources: Bracket Matrix (55 brackets), TeamRankings (bracket odds, team stats), FOX Sports (DraftKings title price). Torvik's team pages still refuse automated reads.
+- TeamRankings counts turnovers per play and free throws per shot, so those rows do not compare directly with the old Torvik ones.
+- `tools/torvik_odds.py`: Division I averages recomputed from the Dec. 26 file (offense 107.70, tempo 68.44; two teams' rows were cut at the read boundary). Offense had risen 0.59 since Dec. 7. Win chances and projected scores updated.
+- `MONDAY.md`: the new sources added to the source table.
+
 ## 2.2 (Dec. 26, 2026)
 
 - Edition: week of Dec. 21, published late. AP No. 11, Coaches No. 10, NET No. 6 (through Dec. 23).
