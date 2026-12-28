@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.3 (Dec. 28, 2026)
+
+- Edition: week of Dec. 28, published Monday morning. No games since Dec. 21, so results, box rows and player averages stand.
+- Polls not refreshed: the Dec. 28 AP and Coaches polls were not out. `RANK` and `POLLS` are still Dec. 21. Next step: add the `POLLS` row and update `RANK`.
+- NET No. 6 (through Dec. 26; Quads 2 to 4 through Dec. 23). Torvik ratings from the Dec. 28 file, Division I averages held from Dec. 26 (no rating moved more than 0.05). Three projected scores moved a point.
+- Bracket Matrix (Dec. 26) moves Arizona to the No. 1 seed line. CBS date is now Dec. 21.
+- Godfrey: motion to reconsider (NCAA answer due noon Dec. 28) and the signing now tentatively Jan. 4.
+- Scouting refreshed for Incarnate Word and Iowa State (Killyan Toure). New cover, storylines, Rumor Mill, news, player notes, insight and How We Play cards.
+- Still dated: title odds (Dec. 21 to 25). VegasInsider now refuses automated reads.
+- `MONDAY.md`: poll timing, a NET backup and the VegasInsider block.
+
 ## 2.2.1 (Dec. 26, 2026)
 
 - Refreshed the parts 2.2 left dated: bracket projections, tournament odds, title odds and team stat ranks.
