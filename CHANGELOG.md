@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.3.1 (Dec. 28, 2026)
+
+- Polls: Arizona stays No. 10 in the Dec. 28 Coaches poll. The AP released no poll on Dec. 28, so No. 11 from Dec. 21 stands and `POLLS` gets no new row. The Poll ride note says so; take that line out with the next AP poll.
+
 ## 2.3 (Dec. 28, 2026)
 
 - Edition: week of Dec. 28, published Monday morning. No games since Dec. 21, so results, box rows and player averages stand.
