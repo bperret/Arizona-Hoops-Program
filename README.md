@@ -4,7 +4,7 @@ A living gameday program for the 2026-27 Arizona men's basketball season. It is 
 
 - **Cadence:** weekly, Mondays, when Benton asks for it in a chat
 - **Current version:** 2.3.1
-- **Data as of:** Dec. 28, 2026 (11-2, AP No. 11 and Coaches No. 10 from Dec. 21, NET No. 6, Torvik No. 5; next game vs. Incarnate Word at McKale on Dec. 28)
+- **Data as of:** Dec. 28, 2026 (11-2, AP No. 11 from Dec. 21, Coaches No. 10 from Dec. 28, NET No. 6, Torvik No. 5; next game vs. Incarnate Word at McKale on Dec. 28)
 - **Claude artifact:** slug `a9fc1a1d-e731-4612-807a-0da81f444a48`
 
 ## At A Glance
